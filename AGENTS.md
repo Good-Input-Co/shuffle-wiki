@@ -58,3 +58,7 @@ Merging into `main` publishes. Cloudflare Workers Builds watches this repository
 `npm run build`, then `npx wrangler deploy`, and the change is live at wiki.shuffleplasma.com
 within a minute or two (product owner's choice, 26 Nov 2026). Nothing to run by hand;
 `npm run deploy` does the same from a computer if a publish ever has to be forced.
+
+## Git history
+
+Commits and pull requests carry no AI-assistant credit lines or footers.
