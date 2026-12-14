@@ -1,29 +1,77 @@
 ---
-// Starlight's own header, with the wiki's areas as tabs underneath it on wide screens.
-// On a phone the areas list at the top of the menu instead (the sidebar topics plugin draws it).
+// shuffleplasma.com's own top bar on top, with Wiki lit, so the wiki reads as part of the site and the
+// way back is always there (J, 10 Dec site map; 14 Dec). Then one wiki row: the wiki's areas as tabs
+// on the left (wide screens) and search on the right. The wiki's own mark and title are gone from view
+// (J, 14 Dec: one name at the top). On a phone the areas list at the top of the menu instead (the
+// sidebar topics plugin draws it), and the site bar keeps the Shuffle for Plasma mark and Wiki. No Buy button here (J, 14 Dec): the wiki is for help.
 import Default from "@astrojs/starlight/components/Header.astro";
 
 const topics = Astro.locals.starlightSidebarTopics?.topics ?? [];
 const home = Astro.url.pathname === "/";
+const SITE_URL = "https://shuffleplasma.com/";
+const SITE = [
+  ["workspace", "Your workspace"],
+  ["find", "Find anything"],
+  ["yours", "Make it yours"],
+  ["care", "Looks after itself"],
+];
 ---
 
 <div class="sw-header">
-  <div class="sw-row"><Default /></div>
+  <div class="sw-site">
+    <div class="sw-site-in">
+      <a class="sw-mark" href={SITE_URL}><span class="sw-dot" aria-hidden="true"></span>Shuffle for Plasma</a>
+      <nav class="sw-site-tabs" aria-label="Shuffle for Plasma">
+        {SITE.map(([h, t]) => <a class="sw-pill sw-topic" href={SITE_URL + h}>{t}</a>)}
+        <a class="sw-pill" href="/" aria-current="page">Wiki</a>
+      </nav>
+    </div>
+  </div>
+  <div class="sw-wiki">
   <nav class="sw-tabs" aria-label="Wiki areas">
     <a href="/" aria-current={home ? "page" : undefined}>Home</a>
     {topics.map((t) => (
       <a href={t.link} aria-current={t.isCurrent ? "page" : undefined}>{t.label}</a>
     ))}
   </nav>
+  <div class="sw-row"><Default /></div>
+  </div>
 </div>
+
+<script is:inline>
+  // A link from another page (the home tiles, the Most asked list) opens at the top of the page it names
+  // (J, 27 Nov). Some browsers kept part of the last page's scroll; a link to a #section is left alone, and
+  // so is going back or forward.
+  (function () {
+    var nav = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
+    if (location.hash || (nav && nav.type === "back_forward")) return;
+    var top = function () { if (!location.hash) window.scrollTo(0, 0); };
+    document.addEventListener("DOMContentLoaded", top, { once: true });
+    window.addEventListener("load", top, { once: true });
+  })();
+</script>
 
 <style>
   .sw-header { display: flex; flex-direction: column; height: 100%; }
-  .sw-row { flex: 1; min-height: 0; }
+  .sw-site { flex: none; height: 3.5rem; margin-inline-start: calc(-1 * var(--sl-nav-pad-x)); width: 100vw; box-sizing: border-box; background: var(--sw-chrome); border-bottom: 1px solid var(--sl-color-hairline); }
+  .sw-site-in { max-width: 1180px; height: 100%; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; gap: 12px; }
+  .sw-mark { display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 700; letter-spacing: -0.01em; white-space: nowrap; text-decoration: none; color: var(--sl-color-white); margin-right: auto; }
+  .sw-dot { width: 28px; height: 28px; display: grid; place-items: center; }
+  .sw-dot::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--sl-color-white); }
+  .sw-site-tabs { display: flex; gap: 4px; flex: 1; min-width: 0; }
+  .sw-pill { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 999px; font-size: 14px; font-weight: 600; white-space: nowrap; text-decoration: none; color: var(--sl-color-gray-2); }
+  .sw-pill:hover { background: var(--sw-hover); color: var(--sl-color-white); }
+  .sw-pill[aria-current="page"] { background: var(--sw-selected); color: var(--sl-color-white); }
+  .sw-wiki { flex: 1; min-height: 0; display: flex; align-items: stretch; }
+  .sw-row { flex: 1 0 auto; display: flex; align-items: center; }
+  .sw-row :global(.header) { display: flex; align-items: center; justify-content: flex-end; gap: 1rem; }
+  .sw-row :global(.title-wrapper) { flex: none; width: 0; overflow: hidden; }
+  .sw-row > :global(*) { flex: 1; }
   .sw-tabs { display: none; }
+  @media (max-width: 67.5rem) { .sw-topic { display: none; } .sw-site-tabs { flex: none; } .sw-row :global(site-search kbd) { display: none; } }
   @media (min-width: 50rem) {
-    .sw-tabs { display: flex; gap: 0.25rem; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--sl-nav-pad-x)); padding-inline: var(--sl-nav-pad-x); border-top: 1px solid var(--sl-color-hairline); }
-    .sw-tabs a { flex: none; padding: 0.6rem 0.75rem; font-size: var(--sl-text-sm); font-weight: 600; color: var(--sl-color-gray-2); text-decoration: none; border-bottom: 2px solid transparent; }
+    .sw-tabs { display: flex; flex: 0 1 auto; min-width: 0; gap: 0.25rem; overflow-x: auto; scrollbar-width: none; margin-inline-start: -0.75rem; }
+    .sw-tabs a { flex: none; display: flex; align-items: center; padding: 0 0.75rem; font-size: var(--sl-text-sm); font-weight: 600; color: var(--sl-color-gray-2); text-decoration: none; border-bottom: 2px solid transparent; }
     .sw-tabs a:hover { color: var(--sl-color-white); }
     .sw-tabs a[aria-current="page"] { color: var(--sl-color-white); border-bottom-color: var(--sl-color-white); }
   }
