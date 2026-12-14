@@ -50,8 +50,8 @@
 header.header { padding-top: 0 !important; padding-bottom: 0 !important; }
 button.sl-menu-button { top: calc(3.5rem + (3.5rem - var(--sl-menu-button-size)) / 2) !important; }
 @media (min-width: 50rem) {
-  :root { --sl-nav-height: 10.1rem; }
-  button.sl-menu-button { top: calc(3.5rem + (4rem - var(--sl-menu-button-size)) / 2) !important; }
+  :root { --sl-nav-height: 7rem; }
+  button.sl-menu-button { top: calc(3.5rem + (3.5rem - var(--sl-menu-button-size)) / 2) !important; }
   .starlight-sidebar-topics { display: none; }
 }
 
@@ -124,3 +124,8 @@ h1#_top { font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; }
 @media (min-width: 50rem) {
   site-search button[data-open-modal] { max-width: 40rem; }
 }
+
+/* One name at the top (J, 14 Dec): the site bar already says Shuffle for Plasma with Wiki lit, so the
+   wiki's own mark and "Shuffle Wiki" title leave the second row. The title stays for screen readers, and
+   the Home tab under it is the way to the wiki's front page. */
+header.header .site-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
