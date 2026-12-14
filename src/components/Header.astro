@@ -17,6 +17,19 @@ const home = Astro.url.pathname === "/";
   </nav>
 </div>
 
+<script is:inline>
+  // A link from another page (the home tiles, the Most asked list) opens at the top of the page it names
+  // (J, 27 Nov). Some browsers kept part of the last page's scroll; a link to a #section is left alone, and
+  // so is going back or forward.
+  (function () {
+    var nav = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
+    if (location.hash || (nav && nav.type === "back_forward")) return;
+    var top = function () { if (!location.hash) window.scrollTo(0, 0); };
+    document.addEventListener("DOMContentLoaded", top, { once: true });
+    window.addEventListener("load", top, { once: true });
+  })();
+</script>
+
 <style>
   .sw-header { display: flex; flex-direction: column; height: 100%; }
   .sw-row { flex: 1; min-height: 0; }
