@@ -44,11 +44,15 @@
   --sl-color-hairline-light: #dcdce0;
   --sw-fill: rgba(20, 20, 20, 0.07);
 }
-/* Room for the area tabs under the header on wide screens. */
+/* The site's top bar (3.5rem) sits above Starlight's row, and on wide screens the area tabs sit under it. */
+:root { --sl-nav-height: 7rem; --sw-chrome: #1c1c1c; --sw-hover: rgba(255,255,255,.12); --sw-selected: rgba(255,255,255,.24); }
+:root[data-theme="light"] { --sw-chrome: #f0f0f4; --sw-hover: rgba(20,20,20,.12); --sw-selected: rgba(20,20,20,.24); }
+header.header { padding-top: 0 !important; padding-bottom: 0 !important; }
+button.sl-menu-button { top: calc(3.5rem + (3.5rem - var(--sl-menu-button-size)) / 2) !important; }
 @media (min-width: 50rem) {
-  :root { --sl-nav-height: 6.6rem; }
+  :root { --sl-nav-height: 10.1rem; }
+  button.sl-menu-button { top: calc(3.5rem + (4rem - var(--sl-menu-button-size)) / 2) !important; }
   .starlight-sidebar-topics { display: none; }
-  header.header { padding-bottom: 0; }
 }
 
 /* Links read as ink, underlined, like the site's Help. */
