@@ -48,16 +48,16 @@
 @media (min-width: 50rem) {
   :root { --sl-nav-height: 6.6rem; }
   .starlight-sidebar-topics { display: none; }
+  header.header { padding-bottom: 0; }
 }
-header.header { padding-bottom: 0; }
 
 /* Links read as ink, underlined, like the site's Help. */
 .sl-markdown-content a { color: var(--sl-color-white); text-underline-offset: 3px; }
 .sl-markdown-content strong { font-weight: 700; }
 
 /* Keys: a small raised mark; the Meta key links to its own page. */
-kbd { font-family: var(--sl-font-mono); font-size: 0.86em; padding: 1px 6px; border-radius: 4px; background: var(--sl-color-accent-low); border: 1px solid var(--sl-color-hairline); white-space: nowrap; }
-kbd a { color: inherit !important; text-decoration: none; }
+.sl-markdown-content kbd { font-family: var(--sl-font-mono); font-size: 0.86em; padding: 1px 6px; border-radius: 4px; background: var(--sl-color-accent-low); border: 1px solid var(--sl-color-hairline); white-space: nowrap; }
+.sl-markdown-content kbd a { color: inherit !important; text-decoration: none; }
 
 /* The current page and sidebar group headings. */
 .sidebar-content a[aria-current="page"] { background: var(--sl-color-white); color: var(--sl-color-black); font-weight: 600; }
@@ -107,4 +107,16 @@ h1#_top { font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; }
 @media (min-width: 50rem) {
   mobile-starlight-toc { display: none; }
   :root { --sl-mobile-toc-height: 0rem; }
+}
+
+/* The header (J's held list, 26 Nov): one quiet hairline under it instead of a near-black edge, a plain
+   menu button the size of the search icon instead of a white disc, and the search bar takes the room
+   the top bar has free, until more links fill it. Ctrl K in the search bar is Starlight's own two keys;
+   the page's key style above stays inside pages so it no longer draws a box around them. */
+:root, :root[data-theme="light"] { --sl-color-hairline-shade: var(--sl-color-hairline); --sl-menu-button-size: 2.5rem; }
+.sl-menu-button { background: transparent !important; color: var(--sl-color-white) !important; box-shadow: none !important; border-radius: 999px; }
+.sl-menu-button:hover { background: var(--sw-fill) !important; }
+.sl-menu-button svg { font-size: 1.25rem; }
+@media (min-width: 50rem) {
+  site-search button[data-open-modal] { max-width: 40rem; }
 }
