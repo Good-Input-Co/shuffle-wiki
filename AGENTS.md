@@ -43,7 +43,7 @@ These come from the product owner and are not open to reinterpretation.
 
 ## Who edits
 
-Claude threads write pages and open a pull request; the product owner approves. Readers suggest
+Authorized agents write pages and open a pull request; the product owner approves. Readers suggest
 changes with "Suggest a change to this page", which opens the file on GitHub. There is no open
 editing and no human support.
 
