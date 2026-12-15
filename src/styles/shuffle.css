@@ -139,3 +139,21 @@ header.header .site-title { position: absolute; width: 1px; height: 1px; overflo
   }
   site-search button[data-open-modal] > span[aria-hidden] { display: block; }
 }
+
+/* Part icons in the open parts table */
+.sl-markdown-content .part-name {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.sl-markdown-content .part-name > * {
+  margin: 0;
+}
+.sl-markdown-content .part-name img.part-icon {
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+}
+.sl-markdown-content tr:has(.part-name) td {
+  vertical-align: middle;
+}

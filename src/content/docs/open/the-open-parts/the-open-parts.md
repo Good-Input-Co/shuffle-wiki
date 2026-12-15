@@ -10,12 +10,12 @@ You don't need a Shuffle key to use them. Each one has its own project on GitHub
 
 | On your screen | Project | What it does |
 | --- | --- | --- |
-| Cards | [Kadunce](https://github.com/Good-Input-Co/kadunce) | Arranges windows as cards and Stacks |
-| Search | [Tettegouche](https://github.com/Good-Input-Co/tettegouche) | Finds apps, files and Helpers |
-| Status | [Temperance](https://github.com/Good-Input-Co/temperance) | The status bar along the top |
-| Notes | [Gooseberry](https://github.com/Good-Input-Co/gooseberry) | Notes on the desktop |
-| Shuffle Keyboard | [shuffle-keyboard](https://github.com/Good-Input-Co/shuffle-keyboard) | The on-screen keyboard |
-| Helpers | [Split Rock](https://github.com/Good-Input-Co/split-rock) | Looks after the computer: updates, space, health checks and Ask |
+| <span class="part-name"><img class="part-icon" src="/parts/cards.svg" alt="" width="32" height="32" /><span>Cards</span></span> | [Kadunce](https://github.com/Good-Input-Co/kadunce) | Arranges windows as cards and Stacks |
+| <span class="part-name"><img class="part-icon" src="/parts/search.svg" alt="" width="32" height="32" /><span>Search</span></span> | [Tettegouche](https://github.com/Good-Input-Co/tettegouche) | Finds apps, files and Helpers |
+| <span class="part-name"><img class="part-icon" src="/parts/status.svg" alt="" width="32" height="32" /><span>Status</span></span> | [Temperance](https://github.com/Good-Input-Co/temperance) | The status bar along the top |
+| <span class="part-name"><img class="part-icon" src="/parts/notes.svg" alt="" width="32" height="32" /><span>Notes</span></span> | [Gooseberry](https://github.com/Good-Input-Co/gooseberry) | Notes on the desktop |
+| <span class="part-name"><img class="part-icon" src="/parts/keyboard.svg" alt="" width="32" height="32" /><span>Shuffle Keyboard</span></span> | [shuffle-keyboard](https://github.com/Good-Input-Co/shuffle-keyboard) | The on-screen keyboard |
+| <span class="part-name"><img class="part-icon" src="/parts/helpers.svg" alt="" width="32" height="32" /><span>Helpers</span></span> | [Split Rock](https://github.com/Good-Input-Co/split-rock) | Looks after the computer: updates, space, health checks and Ask |
 
 Kadunce, Tettegouche, Temperance, Gooseberry and Split Rock are licensed under the GPL, version 2 or later. The Shuffle Keyboard carries KDE's licence, as the keyboard it grew from does.
 
