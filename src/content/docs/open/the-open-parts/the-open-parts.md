@@ -1,7 +1,7 @@
 ---
 title: The open parts of Shuffle
-description: Five parts of Shuffle are open source. Anyone can read, change, build and run them.
-keywords: open source github code kadunce tettegouche temperance gooseberry keyboard gpl license free
+description: Six parts of Shuffle are open source. Anyone can read, change, build and run them.
+keywords: open source github code kadunce tettegouche temperance gooseberry split rock helpers keyboard gpl license free
 sidebar:
   order: 1
 ---
@@ -15,8 +15,9 @@ You don't need a Shuffle key to use them. Each one has its own project on GitHub
 | Status | [Temperance](https://github.com/Good-Input-Co/temperance) | The status bar along the top |
 | Notes | [Gooseberry](https://github.com/Good-Input-Co/gooseberry) | Notes on the desktop |
 | Shuffle Keyboard | [shuffle-keyboard](https://github.com/Good-Input-Co/shuffle-keyboard) | The on-screen keyboard |
+| Helpers | [Split Rock](https://github.com/Good-Input-Co/split-rock) | Looks after the computer: updates, space, health checks and Ask |
 
-Kadunce, Tettegouche, Temperance and Gooseberry are licensed under the GPL, version 2 or later. The Shuffle Keyboard carries KDE's licence, as the keyboard it grew from does.
+Kadunce, Tettegouche, Temperance, Gooseberry and Split Rock are licensed under the GPL, version 2 or later. The Shuffle Keyboard carries KDE's licence, as the keyboard it grew from does.
 
 ## What a Shuffle key adds
 
