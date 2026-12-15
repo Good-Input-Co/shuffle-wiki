@@ -27,6 +27,15 @@ Check for updates stops or warns you before it starts when:
 - Arch, the system Shuffle runs on, has posted a notice since your last update. Read it first.
 - The list changed since you looked. Read it again before updating.
 
+## When part of an update has to wait
+
+Sometimes an update brings a new piece of KDE Plasma before Shuffle's matching build is out. Then the card doesn't fail. It says some updates are waiting for Shuffle, and splits the list in two:
+
+- **Waiting for Shuffle's build** lists what has to wait. **Show what's waiting** shows each package and the version it would go to.
+- **Ready now** lists what can go ahead.
+
+**Update apps only** updates your apps on their own. **Update the rest** installs everything that can go ahead. It shows only when that brings none of the waiting updates, and it checks again before changing anything. Afterwards the card says how many updates are still waiting. Open **Check for updates** again once Shuffle's build is out.
+
 ## When it is done
 
 It says whether you need to restart:

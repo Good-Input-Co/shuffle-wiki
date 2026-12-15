@@ -13,6 +13,7 @@ sidebar:
 - Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>S</kbd>. Press it again to go back to where you were.
 - On a touchscreen, swipe up from the bottom edge of the screen. A quick flick opens it fully.
 - Put three fingers down on a touchscreen, or four on a touchpad.
+- Tap or click the name of the card you are in, in the Context Panel along the top.
 - To leave without choosing, press <kbd>Esc</kbd>, or tap or click an empty space.
 
 ## Use Spread

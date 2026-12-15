@@ -8,6 +8,8 @@ sidebar:
 
 A **workspace** is a separate set of cards, such as one for work and one for home. **Table** shows your workspaces as tabs along the top, with each one's cards hanging under it.
 
+When a workspace has many cards, their names shorten to fit, then the row shows icons only. If even the icons don't fit, the row slides to keep the card you pick in view. Drag it, turn the mouse wheel or use the arrow keys to move along it.
+
 ## Open Table
 
 - Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>W</kbd>. Press it again to close it.

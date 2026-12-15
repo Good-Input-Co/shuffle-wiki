@@ -6,7 +6,7 @@ sidebar:
   order: 3
 ---
 
-**Islands** are the small pills beside Search's dot on the [Actions Panel](/shuffle/around-the-screen/actions-panel/). Each one shows one thing that is going on, and leaves when it is over.
+**Islands** are the small pills beside the dock on the [Actions Panel](/shuffle/around-the-screen/actions-panel/). Each one shows one thing that is going on, and leaves when it is over.
 
 ## Use an island
 
@@ -27,18 +27,19 @@ When there is not room for every island, the ones that cannot fit fold into a ro
 - **Something a Helper wants you to know,** such as the disk filling up. Tap it to open the [Helper](/shuffle/helpers/helpers/) that deals with it. Some ask a question, such as whether to bring back your apps from last time, and open with the answers. Set aside, a Helper stays quiet about it until it gets worse.
 - **What came in during [Do not disturb](/shuffle/around-the-screen/do-not-disturb/).** Tap it to open your notifications.
 
-## The quick note and Layouts
+## Notes, Layouts and Show desktop
 
-Two islands stay even when nothing is going on, because they are doors rather than news.
+Three islands stay even when nothing is going on, because they are doors rather than news.
 
-- **The quick note.** Tap the **+** to write a quick note, then tap **Done**. **Open in Notes** moves it to Notes. A note you pin in Notes shows here too, and tapping it opens it. When the window in front has [notes stuck to it](/shuffle/notes/window-notes/), a dot shows on the island; tap it to bring those notes up.
+- **Notes.** Tap the **+** to open the [quick note](/shuffle/notes/notes/), ready to type. A note you pin in Notes shows here too, and tapping it opens it. When the window in front has [notes stuck to it](/shuffle/notes/window-notes/), a dot shows on the island; tap it to bring those notes up.
 - **Layouts.** The disc opens your saved [Layouts](/shuffle/cards-and-workspaces/layouts/). Tap **Open** beside one to open it, or **Save what's open** to keep what is on screen now as a new Layout. Tap a saved Layout off its **Open** pill for **Pin to dock** and **Remove**. It shows only while you have a Layout that fits the displays you have connected.
+- **Show desktop.** Tap the disc and every window steps aside so you can see the desktop. The disc stays lit while the desktop shows. Tap it again, or bring any window forward, and everything comes back.
 
 ## Change which islands show
 
-Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open Shuffle Settings, choose **Actions**, then **Islands**.
+Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings**, choose **Actions**, then **Islands**.
 
 - **Islands**, **Show** or **Hide**, turns them all on or off. Hidden, Search's dot stands alone.
-- **Notes island** and **Layouts island** show or hide those two.
+- **Notes island**, **Layouts island** and **Show desktop island** show or hide those three. Drag them to set their order beside the dock. Notes always comes last, so its notes' dots end the row.
 - **Each island sits** chooses **In a pill** or **On the panel**, and **Spacing** how far apart they are.
 - **Islands show** chooses **Everything**, **Music only** or **All but music**, and **Islands gather** where they sit. When your panels are set up with Search's dot in two places, **Music sits before the dock, the rest after it** shows in their place instead.

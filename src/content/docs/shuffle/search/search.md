@@ -23,7 +23,7 @@ You can add a second key, such as <kbd><a href="/start/first-steps/meta-key/">Me
 
 Search finds:
 
-- Your apps. An app that is already open is marked **OPEN**, and choosing it brings it forward.
+- Your apps. An app that is already open is marked **OPEN**, and choosing it brings its window to you, even from another workspace, instead of starting a second copy. In Spread, it brings that app's card to the front.
 - Settings, such as **Wi-Fi** or **Sound**.
 - Your files and folders, and documents that contain the words you typed.
 - Your [notes](/shuffle/notes/notes/).

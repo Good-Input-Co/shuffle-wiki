@@ -46,14 +46,17 @@ Drag a window from another display onto a pane, and rest it where you want it:
 | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> and an arrow key | Moves to the pane that way, or past the edge to the next display. |
 | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Left</kbd> or <kbd>Right</kbd> | Swaps the pane with the one beside it, takes the empty room there, or goes to the next display. |
 | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>[</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>]</kbd> | Moves the pane's divider. |
-| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Up</kbd> | Makes the pane fill the screen. Its layout waits in Spread. |
-| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Down</kbd> | Puts a pane that fills the screen back where it was. On a pane in a Stack, takes it out into a pane of its own. |
+| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Up</kbd> | Makes the pane fill the screen. Its layout waits in Spread. A card standing on its own steps up the screen's corners first, then fills the screen. |
+| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Down</kbd> | Puts a pane that fills the screen back where it was. A card on its own steps back down its corners. |
+| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>U</kbd> | Takes a pane out of its Stack into a pane of its own. |
 | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> | Stacks the pane onto the pane you used before it. |
 | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Tab</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd> | Steps through the pane's Stack, in place. |
 
 ## Change the sizes
 
 Drag the line between two panes. Where lines meet, drag the crossing to change both at once.
+
+A card standing on its own on a monitor sizes like a window: drag any edge or corner, and it stays at that size and place. Turning the mouse wheel while you drag a card also resizes it where it is.
 
 ## Stacks in a pane
 

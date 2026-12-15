@@ -14,6 +14,10 @@ On a touchscreen, the **Shuffle Keyboard** comes up when you tap a text field, a
 - Or tap **Keyboard** in [Control Center](/shuffle/around-the-screen/control-center/) or the [system tray](/shuffle/around-the-screen/system-tray/), or the keyboard pearl on the Actions Panel. Tap it again to put the keys away.
 - Tap **Hide** on the keys to put them away.
 
+The keys come up only for a field you tap. Tapping the dock or another window doesn't bring them. Tapping a field that already has the cursor brings them back.
+
+After you type on a real keyboard, tapping a field doesn't bring the keys for 10 minutes. **Keyboard** in Control Center brings them at any time.
+
 The keys also come up on the lock screen and the sign-in screen, where they are always dark. In a terminal, tap the window to bring them up.
 
 ## Type
