@@ -1,18 +1,19 @@
 ---
 title: "Find your way around"
-description: "The dock is along the bottom. Search opens with the Meta key."
-keywords: "start menu taskbar dock search launcher where how open app find around new first time"
+description: "Search opens with the Meta key. The Actions Panel is along the bottom, the Context Panel along the top."
+keywords: "start menu taskbar dock actions panel context panel top bar search launcher where how open app find around new first time"
 tableOfContents: false
 sidebar:
   order: 1
 ---
 
-There's no Start menu. Everything starts from the dock, the bar along the bottom of the screen.
+There's no Start menu. Two bars frame the screen: the **Context Panel** along the top, with the time, the name of the app you're in and Control Center, and the **Actions Panel** along the bottom, with the dock and Search.
 
-1. To open an app that's in the dock, tap or click its icon.
-2. To open any other app, use Search. Press the <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> key, or tap the dot at the left end of the dock along the bottom of the screen. Search opens. Type the app's name, such as **Konsole** or **System Settings**, and tap it in the list.
-3. To see every open app at once, swipe up from the bottom edge, or press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>S</kbd>.
+1. To open any app, use Search. Press the <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> key, or tap the dot at the left end of the Actions Panel. Search opens. Type the app's name, such as **Konsole** or **Settings**, and tap it in the list. If the app is already open, Search brings it to you instead of starting a second copy.
+2. To see every open app at once, swipe up from the bottom edge, or press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>S</kbd>. This is [Spread](/shuffle/cards-and-workspaces/spread/).
+3. To see your workspaces, pull down from the top edge, or press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>W</kbd>. This is [Table](/shuffle/cards-and-workspaces/table/).
+4. For Wi-Fi, sound and brightness, tap the network icon in the Context Panel to open [Control Center](/shuffle/around-the-screen/control-center/).
 
 :::note
-Search also finds files and Shuffle's Helpers, such as **Free up space**.
+Search also finds files, notes and Shuffle's Helpers, such as **Free up space**.
 :::

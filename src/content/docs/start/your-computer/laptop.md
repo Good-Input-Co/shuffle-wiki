@@ -13,7 +13,7 @@ sidebar:
 | See your cards in [Spread](/shuffle/cards-and-workspaces/spread/) | Swipe four fingers down on the touchpad, or press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>S</kbd>. |
 | See your workspaces in [Table](/shuffle/cards-and-workspaces/table/) | Swipe four fingers up, or press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>W</kbd>. |
 | Open [Search](/shuffle/search/search/) | Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>. |
-| Open Shuffle Settings | Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd>. |
+| Open Settings | Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd>. |
 
 See [Every keyboard shortcut](/shuffle/keys-and-touch/shortcuts/) for the rest.
 
@@ -21,7 +21,7 @@ See [Every keyboard shortcut](/shuffle/keys-and-touch/shortcuts/) for the rest.
 
 The battery and how much charge is left sit at the right end of the Context Panel. Tap or click it for the **Power and Battery** page.
 
-Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open Shuffle Settings and choose **Power and battery**:
+Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings** and choose **Power and battery**:
 
 - **Power mode** chooses **Quiet**, **Balanced** or **Performance**.
 - **Settings for** has its own set of choices for **Plugged in**, on battery and **Low battery**: when to **Dim the screen**, **Turn the screen off**, what happens **When you step away**, and the brightness.

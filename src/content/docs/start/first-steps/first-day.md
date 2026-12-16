@@ -10,14 +10,13 @@ Once Shuffle is [installed](/start/first-steps/install/), the **Set up Shuffle**
 
 ## What Set up asks
 
-Each step has a picture of your Shuffle that changes as you choose. You can skip any step and change it later in **Settings**.
+Before the questions, a quick look around shows where the Context Panel and the Actions Panel are. Each step has a picture of your Shuffle that changes as you choose. **Skip the rest** leaves everything else as it is, and you can change any of it later in **Settings**.
 
-- **Your look:** light or dark, a highlight colour, and a wallpaper.
-- **The buttons on the Actions Panel:** Spread, Table and the keyboard.
-- **Search:** what it shows before you type, and the key that opens it.
-- **The Context Panel:** the clock, the weather and the islands.
-- **An app store,** on a computer that has none. It adds Discover only if you press **Add and finish**.
-- **Shuffle picks:** apps Shuffle recommends. They are all switched off to start, and nothing is installed unless you switch it on.
+- **Your look:** the **Theme** (**Dark**, **Light** or **Follow the sun**), a **Look** from Shuffle's wallpapers or a picture of your own, and its two colours, **Primary** and **Highlight**.
+- **Your dock:** the pearls at the start of the Actions Panel. **Search** is always there; **Spread**, **Table** and **Keyboard** are up to you.
+- **Your Search:** what it shows before you type (**Recent apps**, **Recent files** and **Notes in search results**), and **Opens with**, the key that opens it.
+- **A few more:** the clock and the weather at the top, and the islands beside the dock.
+- **Add to this computer,** only when there is something to add. **App store** is switched on when the computer has none. **Shuffle picks**, such as **Ghostty** and **ONLYOFFICE**, start switched off. Where Ask is installed, **The model for Ask** is offered too. Nothing is added until you press **Add and finish**, and your password is asked for once.
 
 ## What Set up changes for you
 
@@ -32,7 +31,7 @@ Each step has a picture of your Shuffle that changes as you choose. You can skip
 1. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> and type the name of an app. Tap or click it to open it. It opens as a [card](/shuffle/cards-and-workspaces/cards/).
 2. Open a second app. Then swipe up from the bottom edge, or press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>S</kbd>, to see both in [Spread](/shuffle/cards-and-workspaces/spread/).
 3. Drag a window by its title bar to the left edge of the screen to [put two apps side by side](/shuffle/cards-and-workspaces/side-by-side/).
-4. Tap the network icon at the top right to open [Control Center](/shuffle/around-the-screen/control-center/) for Wi-Fi, sound and brightness.
+4. Tap the network icon in the Context Panel along the top to open [Control Center](/shuffle/around-the-screen/control-center/) for Wi-Fi, sound and brightness.
 5. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Check for updates**, and open it. [Helpers](/shuffle/helpers/helpers/) like this one look after the computer.
 6. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>/</kbd> to see [every keyboard shortcut](/shuffle/keys-and-touch/shortcuts/).
 

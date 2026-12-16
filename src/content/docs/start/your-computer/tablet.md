@@ -28,15 +28,15 @@ On the tablet's own screen, the Actions Panel along the bottom comes with Spread
 
 With no keyboard attached, tap a text field and the [on-screen keys](/shuffle/keys-and-touch/on-screen-keyboard/) come up. The keyboard pearl on the Actions Panel raises and lowers them too. Hold the space bar to [move the cursor](/shuffle/keys-and-touch/keyboard-trackpad/).
 
-**Tablet mode**, in **Keyboard, mouse and touch** in Shuffle Settings, makes touch targets bigger and brings the keys up. **When needed** turns it on when the keyboard is folded away or detached. See [Change the keyboard](/shuffle/keys-and-touch/keyboard-settings/).
+**Tablet mode**, in **Keyboard, mouse and touch** in **Settings**, makes touch targets bigger and brings the keys up. **When needed** turns it on when the keyboard is folded away or detached. See [Change the keyboard](/shuffle/keys-and-touch/keyboard-settings/).
 
 ## Turn the screen
 
-In Shuffle Settings, choose **Screens**. **Turn by itself** turns the screen as you turn the tablet, **In tablet mode** or always. **Turn** sets it by hand.
+In **Settings**, choose **Screens**. **Turn by itself** turns the screen as you turn the tablet, **In tablet mode** or always. **Turn** sets it by hand.
 
 ## One card at a time
 
-On a small screen, a card you open fills the screen, and Spread shows one card at a time. To keep cards side by side instead, open Shuffle Settings, choose **Workspace**, then **Spread**, and set **The screen shows** to **Side by side**.
+On a small screen, a card you open fills the screen, and Spread shows one card at a time. To keep cards side by side instead, open **Settings**, choose **Workspace**, then **Spread**, and set **The screen shows** to **Side by side**.
 
 ## With a monitor plugged in
 
@@ -45,4 +45,4 @@ The touchscreen is where Spread lives, and [Table](/shuffle/cards-and-workspaces
 ## Battery
 
 - [Keep awake](/shuffle/around-the-screen/keep-awake/) stops the screen from dimming while you read or watch.
-- **Power and battery**, in Shuffle Settings, sets when the screen dims and the tablet sleeps. See [Use Shuffle on a laptop](/start/your-computer/laptop/).
+- **Power and battery**, in **Settings**, sets when the screen dims and the tablet sleeps. See [Use Shuffle on a laptop](/start/your-computer/laptop/).
