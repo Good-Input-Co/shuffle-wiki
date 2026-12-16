@@ -61,4 +61,5 @@ within a minute or two (product owner's choice, 26 Nov 2026). Nothing to run by 
 
 ## Git history
 
-Commits and pull requests carry no AI-assistant credit lines or footers.
+Commits carry no AI-assistant author, committer or credit lines; the
+`Commit credit` check enforces it.
