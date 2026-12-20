@@ -41,5 +41,5 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> 
 
 - **Islands**, **Show** or **Hide**, turns them all on or off. When they're hidden, only Search's dot is left.
 - **Notes island**, **Layouts island** and **Show desktop island** show or hide those three. Drag them to reorder them. Notes always stays last.
-- **Each island sits** chooses **In a pill** or **On the panel**. **Spacing** sets how far apart they are.
-- **Islands show** chooses **Everything**, **Music only** or **All but music**. **Islands gather** chooses where they go. If your panels have Search's dot in two places, you'll see **Music sits before the dock, the rest after it** there instead.
+- **Island style** chooses **In a pill** or **On the panel**. **Spacing** sets how far apart they are.
+- **Islands show** chooses **Everything**, **Music only** or **All but music**. **Island position** chooses where they go. If your panels have Search's dot in two places, you'll see **Music on the left of the dock, the rest on the right** there instead.

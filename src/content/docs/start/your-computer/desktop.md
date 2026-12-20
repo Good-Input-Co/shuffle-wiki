@@ -22,7 +22,7 @@ On a monitor, both panels stay on screen unless you change that under **Monitors
 
 ## Cards on several displays
 
-Each display has its own Spread and cards. To move a card to another display, see [Use cards on more than one display](/shuffle/cards-and-workspaces/several-displays/). When you unplug a display, its cards move to the display you choose with **Where cards gather** in **Settings**, under **Workspace**, then **Spread**. By default, that's the touchscreen, or else the largest display.
+Each display has its own Spread and cards. To move a card to another display, see [Use cards on more than one display](/shuffle/cards-and-workspaces/several-displays/). When you unplug a display, its cards move to the display you choose with **Where cards go** in **Settings**, under **Workspace**, then **Spread**. By default, that's the touchscreen, or else the largest display.
 
 ## A big monitor
 

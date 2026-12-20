@@ -22,7 +22,7 @@ A card always moves with its Stack. If a display has only one half of a layout f
 
 ## The primary display
 
-The primary display is where cards go when they don't fit anywhere else. To choose it, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings**, choose **Workspace**, then **Spread**, then **Primary display**. **Automatically** picks the touchscreen if there is one, otherwise the largest display.
+The primary display is where cards go when they don't fit anywhere else. To choose it, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings**, choose **Workspace**, then **Spread**, then **Where cards go**. **Automatically** picks the touchscreen if there is one, otherwise the largest display.
 
 ## Unplugging a display
 

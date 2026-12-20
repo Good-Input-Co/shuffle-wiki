@@ -49,8 +49,8 @@ An app appears under **Each app** after it sends its first notification. **KDE's
 
 On the same page:
 
-- **Waiting shows as** chooses whether the bell shows a **Count** of unread notifications, or just the **Bell**.
-- **Ticker** chooses whether the line beside the bell **Scrolls** or stays **Still**.
-- **Urgent banner** turns the banners on or off, and **Banner stays** sets how long one stays, from one second to two minutes, or **Until dismissed**.
+- **Unread notifications show as** chooses whether the bell shows a **Count** of unread notifications, or just the **Bell**.
+- **Ticker** chooses whether the line beside the bell **Scrolls** or stays **Fixed**.
+- **Urgent banner** turns the banners on or off, and **Banner time** sets how long one stays, from one second to two minutes, or **Until dismissed**.
 - **Quiet while sharing** hides notifications while an app shares your screen. See [Do not disturb](/shuffle/around-the-screen/do-not-disturb/).
 - **Show volume and brightness changes on screen** turns the small pop-up for those changes on or off.

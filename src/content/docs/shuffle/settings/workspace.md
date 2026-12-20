@@ -12,7 +12,7 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> 
 
 - **Hide title bars** removes the bar, name and buttons from every window, and gives the space to the app. To close a window, use the close gesture, its icon on the Actions Panel, or <kbd>Alt</kbd> + <kbd>F4</kbd>. Some apps have a built-in title bar and keep it.
 - **Window names in title bars** shows each window's name. When it's off, the Context Panel shows the name of the app you're using, and title bars show only their buttons.
-- **Buttons sit** on the **Right** or the **Left**. **Buttons shown** chooses **Close and size** or **All three**. **Your own order** lets you arrange each button, including **Keep on top**.
+- **Button side** puts the buttons on the **Right** or the **Left**. **Buttons shown** chooses **Close and size** or **All three**. **Your own order** lets you arrange each button, including **Keep on top**.
 - **Height** sets how tall the title bars are.
 
 ## Cards
@@ -20,7 +20,7 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> 
 - **Space between** sets the gap between cards and around them. Below 10 px, swipes from the screen's edge may not always work.
 - **Corners** and **Shadows** set how round the cards are and how deep their shadows go.
 - **Arrange windows** on each monitor **Automatically** or **In my zones**. See [zones](/shuffle/cards-and-workspaces/zones/).
-- **Apps open on another workspace** chooses what happens when you open an app that is already open elsewhere: **Bring here**, **Go to it**, or **Leave it**.
+- **Apps open on another workspace** chooses what happens when you open an app that is already open elsewhere: **Bring here**, **Go to it**, or **Don't change**.
 - **Apps that size themselves** lists apps that set their own window size, such as games. Tap one to remove it from the list.
 
 ## Stacks
@@ -30,9 +30,9 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> 
 
 ## Spread
 
-- **Primary display** chooses where the cards go when you unplug a display. Each display has its own Spread.
+- **Where cards go** chooses where the cards go when you unplug a display. Each display has its own Spread.
 - **The screen shows** chooses **One card at a time** or **Side by side**, or the automatic choice: one at a time on a small screen, side by side on a big one.
-- **Neighbors show** sets how much you see of the cards beside the Active one, from **A sliver** to **The most**.
+- **Show neighbors** sets how much you see of the cards beside the Active one, from **A little** to **The most**.
 - **Sleeping cards in Spread** shows cards that are asleep **Dimmed** or at **Full strength**.
 
 ## Layouts
