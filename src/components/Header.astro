@@ -1,9 +1,9 @@
 ---
 // shuffleplasma.com's own top bar on top, with Wiki lit, so the wiki reads as part of the site and the
-// way back is always there (J, 10 Dec site map; 14 Dec). Then one wiki row: the wiki's areas as tabs
-// on the left (wide screens) and search on the right. The wiki's own mark and title are gone from view
-// (J, 14 Dec: one name at the top). On a phone the areas list at the top of the menu instead (the
-// sidebar topics plugin draws it), and the site bar keeps the Shuffle for Plasma mark and Wiki. No Buy button here (J, 14 Dec): the wiki is for help.
+// way back is always there. Then one wiki row: the wiki's areas as tabs
+// on the left (wide screens) and search on the right. The wiki's own mark and title are gone from view.
+// On a phone the areas list at the top of the menu instead (the
+// sidebar topics plugin draws it), and the site bar keeps the Shuffle for Plasma mark and Wiki. No Buy button here: the wiki is for help.
 import Default from "@astrojs/starlight/components/Header.astro";
 
 const topics = Astro.locals.starlightSidebarTopics?.topics ?? [];
@@ -40,7 +40,7 @@ const SITE = [
 
 <script is:inline>
   // A link from another page (the home tiles, the Most asked list) opens at the top of the page it names
-  // (J, 27 Nov). Some browsers kept part of the last page's scroll; a link to a #section is left alone, and
+  // Some browsers kept part of the last page's scroll; a link to a #section is left alone, and
   // so is going back or forward.
   (function () {
     var nav = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
