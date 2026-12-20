@@ -12,7 +12,7 @@ Find what you see, then follow its link. Each page starts with the quickest fix.
 
 | What you see | Where to go |
 | --- | --- |
-| After signing in, Shuffle does not start, or the screen stays black | [Shuffle won't start after sign-in](/shuffle/when-something-goes-wrong/shuffle-wont-start/) |
+| After signing in, Shuffle doesn't start, or the screen stays black | [Shuffle won't start after sign-in](/shuffle/when-something-goes-wrong/shuffle-wont-start/) |
 | An app, or the whole screen, stopped responding | [An app or the screen stopped responding](/shuffle/when-something-goes-wrong/frozen-app/) |
 | Windows are ordinary windows instead of cards | [Turn Cards off and use ordinary windows](/shuffle/cards-and-workspaces/plasma-desktop/) shows how to turn Cards back on. If it happened after an update, see [Cards are off after an update](/shuffle/when-something-goes-wrong/cards-off-after-update/). |
 | Notifications don't appear, or the bell has a line through it | [Do not disturb](/shuffle/around-the-screen/do-not-disturb/) is on. To quiet or allow one app, see [See and manage notifications](/shuffle/around-the-screen/notifications/). |
@@ -44,6 +44,6 @@ Find what you see, then follow its link. Each page starts with the quickest fix.
 
 ## Still stuck
 
-The [Health check](/shuffle/helpers/health-check/) Helper is the next stop: press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Health check**, and open it. It looks the computer over and says what needs a look.
+Try the [Health check](/shuffle/helpers/health-check/) Helper next. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Health check**, and open it. It checks the computer and shows what needs attention.
 
-If you want to keep a record of the problem, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings**, choose **About**, then **Save a problem report**. It puts the versions of everything and this session's messages into one file in your **Downloads** folder. Nothing is sent anywhere.
+To keep a record of the problem, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings**, choose **About**, then **Save a problem report**. It saves your versions and today's system log in one file in your **Downloads** folder. Nothing is sent anywhere.

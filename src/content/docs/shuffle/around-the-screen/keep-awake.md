@@ -6,7 +6,7 @@ sidebar:
   order: 7
 ---
 
-**Keep awake** stops the screen from dimming or locking, and stops the computer from going to sleep on its own. Closing the lid, the power button and **Sleep** still work as usual.
+**Keep awake** stops the screen from dimming or locking, and stops the computer from going to sleep when you're not using it. Closing the lid, the power button and **Sleep** still work as usual.
 
 ## Turn it on or off
 
@@ -22,7 +22,7 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search,
 - **keep awake until 5**
 - **keep awake for 20 minutes**
 
-Press <kbd>Enter</kbd>, or tap **Turn on**. In Control Center, the time it ends shows under **Keep awake**, such as **Until 5:00 PM**, and it turns itself off then. To undo it at once, press <kbd>Ctrl</kbd> + <kbd>Z</kbd> or tap **Undo**. See [quick actions](/shuffle/search/quick-actions/).
+Press <kbd>Enter</kbd>, or tap **Turn on**. In Control Center, the end time shows under **Keep awake**, such as **Until 5:00 PM**, and it turns off automatically then. To undo it right away, press <kbd>Ctrl</kbd> + <kbd>Z</kbd> or tap **Undo**. See [quick actions](/shuffle/search/quick-actions/).
 
 ## If Keep awake is not in Control Center
 

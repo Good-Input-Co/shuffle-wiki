@@ -6,7 +6,7 @@ sidebar:
   order: 4
 ---
 
-A reminder is a note that tells you about itself at a time you choose. It also goes on the [notes board's planner](/shuffle/notes/board/) for that day.
+A reminder is a note that alerts you at a time you choose. It also goes on the [notes board's planner](/shuffle/notes/board/) for that day.
 
 ## From Search
 
@@ -18,22 +18,22 @@ A reminder is a note that tells you about itself at a time you choose. It also g
 
 Open the note and tap **Remind**. Choose one of the times it offers:
 
-- **Later today**, two hours from now, rounded to the hour. It shows until the evening.
-- **This evening**, at 7 PM. It shows until 6 PM.
+- **Later today**, two hours from now, rounded to the hour. You'll see it until the evening.
+- **This evening**, at 7 PM. You'll see it until 6 PM.
 - **Tomorrow**, at 9 AM.
-- **Next time this opens**, on a note [stuck to a window](/shuffle/notes/window-notes/). It reminds you the next time that document opens, so it has no day.
+- **Next time this opens**, on a note [attached to a window](/shuffle/notes/window-notes/). It reminds you the next time that document opens, so it has no date.
 - **Pick a time**. Use the arrows to choose the day, and the hour or quarter hour, then tap **Set**.
 
-**Remind** then shows when. The cross beside it takes the reminder off. Tap **Remind** again and choose another time to change it.
+**Remind** then shows the time. The cross beside it removes the reminder. To change the time, tap **Remind** again and choose another.
 
-Naming a day in the note, such as **friday** or **tonight**, also offers a reminder just under the note. Tap the offer to set it.
+If you name a day in the note, such as **friday** or **tonight**, a reminder is suggested just under the note. Tap the suggestion to set it.
 
-## When it is due
+## When it's due
 
-The reminder shows as a [notification](/shuffle/around-the-screen/notifications/) with the note's first words, when it was for, and the note's window or folder.
+The reminder shows as a [notification](/shuffle/around-the-screen/notifications/) with the note's first words, the time it was set for, and the note's window or folder.
 
 - Tap it to open the note.
 - **Done** marks the note done on the planner.
 - **In 10 minutes** reminds you once more, ten minutes later.
 
-If you miss it, it waits in the list under the bell. A reminder that comes due while the computer is asleep shows when it wakes.
+If you miss it, it stays in the list under the bell. If the computer is asleep when a reminder is due, it shows when the computer wakes up.

@@ -9,7 +9,7 @@ sidebar:
 
 Set up offers the app store as its last step. If you skipped it, or it couldn't be added, searching for Discover finds nothing. Add it this way.
 
-1. Open Konsole and paste the first line below (see [Paste a line into Konsole](/apps/devices-and-files/konsole/)). Type your password when asked; it stays invisible as you type. Wait until it finishes.
+1. Open Konsole and paste the first line below (see [Paste a line into Konsole](/apps/devices-and-files/konsole/)). Type your password when asked. It doesn't show as you type. Wait until it finishes.
 2. Paste the second line. The computer restarts, and Discover is ready, with the apps on Flathub.
 
 ```sh frame="terminal" title="Konsole"

@@ -10,18 +10,18 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> 
 
 ## Title bars
 
-- **Hide title bars** takes the bar, name and buttons off every window, and gives the room to the app. Close a window then with the close gesture, from its icon on the Actions Panel, or with <kbd>Alt</kbd> + <kbd>F4</kbd>. Some apps draw a bar of their own and keep it.
-- **Window names in title bars** shows each window's name. Off, the Context Panel names the app in use, and each title bar keeps only its buttons.
-- **Buttons sit** on the **Right** or the **Left**. **Buttons shown** chooses **Close and size** or **All three**. **Your own order** lets you place each button, **Keep on top** too.
+- **Hide title bars** removes the bar, name and buttons from every window, and gives the space to the app. To close a window, use the close gesture, its icon on the Actions Panel, or <kbd>Alt</kbd> + <kbd>F4</kbd>. Some apps have a built-in title bar and keep it.
+- **Window names in title bars** shows each window's name. When it's off, the Context Panel shows the name of the app you're using, and title bars show only their buttons.
+- **Buttons sit** on the **Right** or the **Left**. **Buttons shown** chooses **Close and size** or **All three**. **Your own order** lets you arrange each button, including **Keep on top**.
 - **Height** sets how tall the title bars are.
 
 ## Cards
 
-- **Space between** sets the gap between cards and around them. Below 10 px, swipes from the screen's edge may not always register.
+- **Space between** sets the gap between cards and around them. Below 10 px, swipes from the screen's edge may not always work.
 - **Corners** and **Shadows** set how round the cards are and how deep their shadows go.
 - **Arrange windows** on each monitor **Automatically** or **In my zones**. See [zones](/shuffle/cards-and-workspaces/zones/).
 - **Apps open on another workspace** chooses what happens when you open an app that is already open elsewhere: **Bring here**, **Go to it**, or **Leave it**.
-- **Apps that size themselves** lists apps that keep their own size, such as games. Tap one to forget the choice.
+- **Apps that size themselves** lists apps that set their own window size, such as games. Tap one to remove it from the list.
 
 ## Stacks
 
@@ -30,13 +30,13 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> 
 
 ## Spread
 
-- **Primary display** chooses where cards from a display you unplug go. Each display has its own Spread.
+- **Primary display** chooses where the cards go when you unplug a display. Each display has its own Spread.
 - **The screen shows** chooses **One card at a time** or **Side by side**, or the automatic choice: one at a time on a small screen, side by side on a big one.
-- **Neighbors show** sets how much of the cards beside the Active one you see, from **A sliver** to **The most**.
+- **Neighbors show** sets how much you see of the cards beside the Active one, from **A sliver** to **The most**.
 - **Sleeping cards in Spread** shows cards that are asleep **Dimmed** or at **Full strength**.
 
 ## Layouts
 
 See [Layouts](/shuffle/cards-and-workspaces/layouts/).
 
-The line around the window you type into, **Active window outline**, is in **Appearance**, under **Colors**. To turn the Workspace off, see [About](/shuffle/settings/about/).
+The line around the window you're typing in, **Active window outline**, is in **Appearance**, under **Colors**. To turn the Workspace off, see [About](/shuffle/settings/about/).

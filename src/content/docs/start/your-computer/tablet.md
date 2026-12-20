@@ -16,23 +16,23 @@ Shuffle is built for touch first. On a tablet, or a laptop that folds or detache
 | See your workspaces in [Table](/shuffle/cards-and-workspaces/table/) | Pull down from the top edge, or swipe three fingers up. |
 | Open [Search](/shuffle/search/search/) | Tap the dot at the left end of the Actions Panel. |
 | Close an app | In Spread, flick its card up. |
-| Open an app's sheet | Touch and hold its icon on the Actions Panel. |
+| Open an app's menu | Touch and hold its icon on the Actions Panel. |
 
-A swipe in from the left or right edge can do whatever you choose. See [Touch and touchpad gestures](/shuffle/keys-and-touch/touch/).
+You can choose what a swipe in from the left or right edge does. See [Touch and touchpad gestures](/shuffle/keys-and-touch/touch/).
 
 ## The panels on a tablet
 
-On the tablet's own screen, the Actions Panel along the bottom comes with Spread and Table, so your apps have the whole screen. Tap the bottom edge to bring it for a moment. The Context Panel along the top stays on screen, as a phone keeps the time in sight. To change either, see [Hide the panels or keep them showing](/shuffle/settings/panels/).
+On the tablet screen, the Actions Panel along the bottom only shows with Spread and Table, so your apps get the whole screen. Tap the bottom edge to show it for a moment. The Context Panel along the top always shows, so the time is always in view. To change either, see [Hide the panels or keep them showing](/shuffle/settings/panels/).
 
 ## Type
 
-With no keyboard attached, tap a text field and the [on-screen keys](/shuffle/keys-and-touch/on-screen-keyboard/) come up. The keyboard pearl on the Actions Panel raises and lowers them too. Hold the space bar to [move the cursor](/shuffle/keys-and-touch/keyboard-trackpad/).
+With no keyboard attached, tap a text field and the [on-screen keyboard](/shuffle/keys-and-touch/on-screen-keyboard/) opens. The keyboard button on the Actions Panel opens and closes it too. Hold the space bar to [move the cursor](/shuffle/keys-and-touch/keyboard-trackpad/).
 
-**Tablet mode**, in **Keyboard, mouse and touch** in **Settings**, makes touch targets bigger and brings the keys up. **When needed** turns it on when the keyboard is folded away or detached. See [Change the keyboard](/shuffle/keys-and-touch/keyboard-settings/).
+**Tablet mode**, in **Keyboard, mouse and touch** in **Settings**, makes buttons easier to tap and opens the on-screen keyboard. **When needed** turns it on when the keyboard is folded away or detached. See [Change the keyboard](/shuffle/keys-and-touch/keyboard-settings/).
 
 ## Turn the screen
 
-In **Settings**, choose **Screens**. **Turn by itself** turns the screen as you turn the tablet, **In tablet mode** or always. **Turn** sets it by hand.
+In **Settings**, choose **Screens**. **Turn by itself** rotates the screen when you turn the tablet, either **In tablet mode** or always. **Turn** lets you rotate it yourself.
 
 ## One card at a time
 
@@ -40,7 +40,7 @@ On a small screen, a card you open fills the screen, and Spread shows one card a
 
 ## With a monitor plugged in
 
-The touchscreen is where Spread lives, and [Table](/shuffle/cards-and-workspaces/table/) opens on the touchscreen when you call it with a finger. See [Use Shuffle with monitors](/start/your-computer/desktop/).
+Spread opens on the touchscreen, and so does [Table](/shuffle/cards-and-workspaces/table/) when you open it with a finger. See [Use Shuffle with monitors](/start/your-computer/desktop/).
 
 ## Battery
 

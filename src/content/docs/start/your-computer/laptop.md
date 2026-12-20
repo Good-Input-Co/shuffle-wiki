@@ -19,20 +19,20 @@ See [Every keyboard shortcut](/shuffle/keys-and-touch/shortcuts/) for the rest.
 
 ## The battery
 
-The battery and how much charge is left sit at the right end of the Context Panel. Tap or click it for the **Power and Battery** page.
+The battery and how much charge is left are at the right end of the Context Panel. Tap or click it to open the **Power and Battery** page.
 
 Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings** and choose **Power and battery**:
 
 - **Power mode** chooses **Quiet**, **Balanced** or **Performance**.
-- **Settings for** has its own set of choices for **Plugged in**, on battery and **Low battery**: when to **Dim the screen**, **Turn the screen off**, what happens **When you step away**, and the brightness.
-- **Battery care** has **Limit charging**, which keeps the battery healthy when the laptop is plugged in most of the time. **Stop charging at** sets where it stops.
+- **Settings for** lets you choose separately for **Plugged in**, on battery and **Low battery**: when to **Dim the screen**, when to **Turn the screen off**, what happens **When you step away**, and the brightness.
+- **Battery care** has **Limit charging**, which keeps the battery healthy when the laptop is plugged in most of the time. **Stop charging at** sets the level where charging stops.
 - **Battery health** shows how much the battery holds, compared with new.
 
-On laptops that support it, Control Center also has the [performance profile](/shuffle/around-the-screen/control-center/), with its own charge limit.
+On laptops that support it, Control Center also has the [performance profile](/shuffle/around-the-screen/control-center/), with a separate charge limit.
 
 ## Closing the lid
 
-Under **Lid and button**, **Closing the lid** chooses what happens, such as **Sleep** or **Lock**. **Even with a monitor plugged in** chooses whether that holds while a monitor is plugged in. Off, closing the lid only turns off the laptop's own screen, and you carry on on the monitor.
+Under **Lid and button**, **Closing the lid** chooses what happens, such as **Sleep** or **Lock**. **Even with a monitor plugged in** chooses whether that still happens when a monitor is connected. When it's off, closing the lid only turns off the laptop screen, and you keep working on the monitor.
 
 **The power button** chooses what pressing it does.
 

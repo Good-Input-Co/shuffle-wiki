@@ -10,23 +10,23 @@ sidebar:
 
 Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings** and choose **Screens**.
 
-1. Drag each display in the picture to where it sits on your desk. **Identify displays** shows which is which.
+1. Drag each display in the picture to match where it is on your desk. **Identify displays** shows which is which.
 2. **Main display** chooses where the dock, the top bar and new windows go.
 3. Choose a display to tune it: **Resolution**, **Size of everything**, **Refresh rate**, **Adaptive sync**, **HDR** and **Brightness**.
 
-After a change, Shuffle asks **Keep these display settings?** Choose **Keep**. If you cannot see the screen, it goes back by itself after a few seconds.
+After a change, Shuffle asks **Keep these display settings?** Choose **Keep**. If you can't see the screen, the old settings come back automatically after a few seconds.
 
 ## The panels on monitors
 
-On a monitor, both panels stay on screen unless you change that under **Monitors** in **Panels**. **Context Panel on**, in the same place, chooses **Every display**, where each screen has its own top bar with its own clock, or **Main display only**. Notifications show on the main screen. See [Hide the panels or keep them showing](/shuffle/settings/panels/).
+On a monitor, both panels stay on screen unless you change that under **Monitors** in **Panels**. On the same page, **Context Panel on** chooses **Every display**, which gives each screen a top bar and clock, or **Main display only**. Notifications show on the main screen. See [Hide the panels or keep them showing](/shuffle/settings/panels/).
 
 ## Cards on several displays
 
-Each display has its own Spread and its own cards. To move a card to another display, see [Use cards on more than one display](/shuffle/cards-and-workspaces/several-displays/). Cards from a display you unplug go to one display, which you choose with **Where cards gather** in **Settings**, under **Workspace**, then **Spread**. Left to itself, that is the touchscreen, or else the largest display.
+Each display has its own Spread and cards. To move a card to another display, see [Use cards on more than one display](/shuffle/cards-and-workspaces/several-displays/). When you unplug a display, its cards move to the display you choose with **Where cards gather** in **Settings**, under **Workspace**, then **Spread**. By default, that's the touchscreen, or else the largest display.
 
 ## A big monitor
 
-On a big display, cards you open sit side by side instead of filling the screen. You can also divide a monitor into your own [zones](/shuffle/cards-and-workspaces/zones/). See [Cards on a big display](/shuffle/cards-and-workspaces/big-displays/).
+On a big display, cards you open go side by side instead of filling the screen. You can also divide a monitor into [zones](/shuffle/cards-and-workspaces/zones/). See [Cards on a big display](/shuffle/cards-and-workspaces/big-displays/).
 
 ## Keys to remember
 

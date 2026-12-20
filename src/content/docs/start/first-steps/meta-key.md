@@ -8,7 +8,7 @@ sidebar:
 
 ## Where it is
 
-On most keyboards it sits at the bottom left, between <kbd>Ctrl</kbd> and <kbd>Alt</kbd>, and shows the Windows logo. On a Mac keyboard it's the <kbd>Command</kbd> key. Some keyboards print a different logo there, but it's the same key.
+On most keyboards it's at the bottom left, between <kbd>Ctrl</kbd> and <kbd>Alt</kbd>, and shows the Windows logo. On a Mac keyboard it's the <kbd>Command</kbd> key. Some keyboards print a different logo there, but it's the same key.
 
 ## Other names for the same key
 

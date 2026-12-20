@@ -11,11 +11,11 @@ This wiki explains how to use Shuffle, one task per page. Each page starts with 
 ## Find a page
 
 - **Search.** Type what you want into the search box at the top of every page, such as **printer** or **turn off cards**, and choose a result. Search finds words a page uses and the everyday words people use for the same thing, so **hotkeys** finds [Every keyboard shortcut](/shuffle/keys-and-touch/shortcuts/).
-- **Areas.** The tabs under the search box split the wiki into areas: **Get started**, **Shuffle**, **Apps and devices**, **Releases** and **Open source**. **Home** goes back to the wiki's front page. Choose an area to see its own list on the left. On a phone, the areas are at the top of the menu.
+- **Areas.** The tabs under the search box split the wiki into areas: **Get started**, **Shuffle**, **Apps and devices**, **Releases** and **Open source**. **Home** goes back to the wiki's front page. Choose an area to see its pages in the list on the left. On a phone, the areas are at the top of the menu.
 - **Groups.** In the list on the left, each area is split into groups, such as **Cards and workspaces** or **Notes**. Tap or click a group's name to open it and see its pages.
 - **On this page.** Longer pages list their sections at the right, or under **On this page** at the top on a phone or tablet. Choose one to jump to it.
 
-On a narrow screen, the list on the left folds into the menu button at the top right. The bar at the very top belongs to the Shuffle site: **Shuffle for Plasma** goes back to it.
+On a narrow screen, the list on the left moves into the menu button at the top right. The bar at the very top is part of the Shuffle site. **Shuffle for Plasma** takes you back there.
 
 ## How the pages are written
 

@@ -1,6 +1,6 @@
 ---
 title: "Update the computer with Check for updates"
-description: "Type Check for updates in Search. It lists every update, takes a restore point, then installs them."
+description: "Type Check for updates in Search. It lists every update, makes a restore point, then installs them."
 keywords: "check for updates update upgrade system update pacman flatpak kernel plasma restore point restart after update arch news"
 sidebar:
   order: 2
@@ -11,39 +11,39 @@ sidebar:
 ## Update
 
 1. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search, type **Check for updates**, and tap it.
-2. Read the list. **Big pieces in this update** names the large ones, such as a new Linux kernel, KDE Plasma or graphics drivers, with the version they go from and to. **Show what's included** opens the full list.
+2. Read the list. **Big pieces in this update** lists the large ones, such as a new Linux kernel, KDE Plasma or graphics drivers, with the old and new versions. **Show what's included** opens the full list.
 3. Tap **Update**. Type your password in the system's prompt when it asks.
 
-Before anything is installed, it takes a **restore point**, so the computer can go back to how it was. See [Restore points](/shuffle/helpers/restore-points/).
+Before anything is installed, it makes a **restore point**, so you can put the computer back the way it was. See [Restore points](/shuffle/helpers/restore-points/).
 
 ## What it checks first
 
-Check for updates stops or warns you before it starts when:
+Check for updates stops or warns you before it starts if:
 
 - Something else is installing at the same time.
-- There is too little free space for the update to unpack. See [Free up space](/apps/devices-and-files/free-up-space/).
+- There isn't enough free space for the update. See [Free up space](/apps/devices-and-files/free-up-space/).
 - The battery is low. Plug in first.
-- The update brings a new KDE Plasma or KWin. It tells you to check that Shuffle has its update for that version first.
+- The update includes a new version of KDE Plasma. It tells you to check that Shuffle has an update for that version first.
 - Arch, the system Shuffle runs on, has posted a notice since your last update. Read it first.
 - The list changed since you looked. Read it again before updating.
 
 ## When part of an update has to wait
 
-Sometimes an update brings a new piece of KDE Plasma before Shuffle's matching build is out. Then the card doesn't fail. It says some updates are waiting for Shuffle, and splits the list in two:
+Sometimes a new version of KDE Plasma comes out before the matching Shuffle update. The update still works, but some updates have to wait for Shuffle, and the list is split in two:
 
-- **Waiting for Shuffle's build** lists what has to wait. **Show what's waiting** shows each package and the version it would go to.
-- **Ready now** lists what can go ahead.
+- **Waiting for Shuffle's build** lists what has to wait. **Show what's waiting** shows each package and its new version.
+- **Ready now** lists what can be installed now.
 
-**Update apps only** updates your apps on their own. **Update the rest** installs everything that can go ahead. It shows only when that brings none of the waiting updates, and it checks again before changing anything. Afterwards the card says how many updates are still waiting. Open **Check for updates** again once Shuffle's build is out.
+**Update apps only** updates just your apps. **Update the rest** installs everything that's ready. It only shows when none of the waiting updates would be included, and it checks again before changing anything. Afterwards it tells you how many updates are still waiting. Open **Check for updates** again once the Shuffle update is out.
 
-## When it is done
+## When it's done
 
-It says whether you need to restart:
+It tells you whether you need to restart:
 
-- **Restart to finish** means the new parts start with the computer.
-- **Nothing needs a restart** means it is safe to carry on as you are.
+- **Restart to finish** means some updates finish when the computer restarts.
+- **Nothing needs a restart** means you can keep working.
 
-It also names the restore point it took, in case anything seems wrong. A Shuffle update that changes the desktop itself finishes when you sign out and back in, and the top of the screen says so.
+It also tells you the name of the restore point it made, in case anything seems wrong. Some Shuffle updates finish when you sign out and back in. The top of the screen tells you when.
 
 ## Without the Helper
 

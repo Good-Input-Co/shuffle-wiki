@@ -6,7 +6,7 @@ sidebar:
   order: 6
 ---
 
-A **Layout** remembers the apps open on a workspace and where each one was. Opening it later starts what isn't running and moves the rest back into place. It never closes anything.
+A **Layout** saves the apps open on a workspace and where each one was. When you open it later, it starts any apps that aren't running and moves the rest back into place. It never closes anything.
 
 ## Save a Layout
 
@@ -24,7 +24,7 @@ A **Layout** remembers the apps open on a workspace and where each one was. Open
 
 ## Pin a Layout to the Actions Panel
 
-In the Layouts list, tap the Layout's name (not its **Open** pill), then tap **Pin to dock**. A tap on its picture in the Actions Panel opens it. To remove it from the panel, touch and hold it, or right-click it, and choose **Unpin**. The Layout stays saved.
+In the Layouts list, tap the Layout's name (not its **Open** button), then tap **Pin to dock**. Tap its picture on the Actions Panel to open it. To remove it from the panel, touch and hold it, or right-click it, and choose **Unpin**. The Layout stays saved.
 
 ## Remove a Layout
 

@@ -17,6 +17,6 @@ Shuffle can show two or more apps next to each other on one screen. Shuffle call
 
 - **Change the sizes:** drag the line between two panes.
 - **Swap two panes:** drag one pane onto the other.
-- **Take a pane out:** open [Spread](/shuffle/cards-and-workspaces/spread/) and pull that pane's card down. It becomes a card of its own again. Minimizing a pane does the same.
+- **Take a pane out:** open [Spread](/shuffle/cards-and-workspaces/spread/) and pull that pane's card down. It becomes a separate card again. Minimizing a pane does the same.
 
 While you drag a window, <kbd>Esc</kbd> cancels the drag.

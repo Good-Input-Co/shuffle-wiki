@@ -6,7 +6,7 @@ sidebar:
   order: 2
 ---
 
-The **notes board** is Notes in a window of its own. It shows your notes beside a planner for the day, and every folder along its top. It opens like any other window, so it can sit beside another one as a card.
+The **notes board** is Notes in a separate window. It shows your notes beside a planner for the day, with all your folders along the top. It opens like any other window, so it can go beside another one as a card.
 
 ## Open the board
 
@@ -14,29 +14,29 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search,
 
 ## Plan the day
 
-**Today** is the planner. It lists today's notes that have a time, then the days ahead that have any. Notes with no date sit beside them as ideas.
+**Today** is the planner. It lists today's notes that have a time, then any coming days that have notes. Notes with no date are listed beside them as ideas.
 
-- Tap a day in the strip of days to see that day's notes and the days after it. A day with notes planned carries a dot.
+- Tap a day in the strip of days to see that day's notes and the days after it. Days with notes have a dot.
 - Tap a row to open the note.
-- Tap the tick at the end of a row to mark the note done. **Done** stands where its time was. Tap the tick again to undo it.
+- Tap the tick at the end of a row to mark the note done. **Done** replaces its time. Tap the tick again to undo it.
 
-The next note still to come today stands out. Each time you open the board, it starts on today.
+Your next note today is highlighted. The board always opens on today.
 
 A note goes on the planner when you give it a [reminder](/shuffle/notes/reminders/).
 
 ## Move a note
 
-Press and hold a note on the board until it lifts, then let go over where it should go:
+Press and hold a note on the board until it lifts, then drop it where you want it:
 
-- Over a folder or **Inbox**, to keep it there.
-- Over **Tucked away**, to tuck it away.
-- Over a day in the strip, to plan it for that day. **Undo** takes it back off.
-- Over **Trash**, which shows at the bottom while you hold a note. **Undo** brings it back.
+- On a folder or **Inbox**, to move it there.
+- On **Tucked away**, to tuck it away.
+- On a day in the strip, to plan it for that day. **Undo** removes it from that day.
+- On **Trash**, which shows at the bottom while you hold a note. **Undo** brings it back.
 
-Let go anywhere else and nothing changes.
+Drop it anywhere else and nothing changes.
 
 ## Find or start a note
 
-Type in **Find or start a note** at the top. The board shows every note with those words, or in a folder or stuck to a window with that name, tucked away ones too. Clear the words to go back. Press <kbd>Enter</kbd> with words no note has, and a new note starts with them in **Inbox**.
+Type in **Find or start a note** at the top. The board shows every note that has those words, or is in a folder or attached to a window with that name, including tucked-away notes. Clear the search to go back. If no note matches, press <kbd>Enter</kbd> to start a new note in **Inbox** with those words.
 
 **New note** starts a note in the folder the board is showing.
