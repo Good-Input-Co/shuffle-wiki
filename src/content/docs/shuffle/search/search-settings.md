@@ -10,22 +10,22 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> 
 
 ## Modes
 
-**Modes** are the places along Search's top. Turn **Files**, **Notes**, **People** or **Ask** on or off. **Apps** is always shown. Drag a mode to change its place in the row. The dot always comes first.
+**Modes** are the buttons along the top of Search. Turn **Files**, **Notes**, **People** or **Ask** on or off. **Apps** is always shown. Drag a mode to move it in the row. The dot always comes first.
 
 ## Sections
 
-**Recent apps** and **Recent files** show the eight apps and files you opened last, before you type. Search grows to fit the ones you turn on. With both off, Search is just the field. Drag them to change which comes first.
+Before you type, **Recent apps** and **Recent files** show the last eight apps and files you opened. Search gets taller to fit the ones you turn on. With both off, Search is just the search box. Drag them to change which comes first.
 
-**Compact** keeps Search shorter, and what does not fit scrolls inside it.
+**Compact** makes Search shorter, and you scroll to see the rest.
 
 ## Results
 
-**Notes in search results** lists notes with the words you type among the other results. With it off, notes still open from the **Notes** mode.
+**Notes in search results** shows notes that match what you type, along with the other results. With it off, you can still find notes in the **Notes** mode.
 
-## The Search pearl and its key
+## The Search button and its key
 
 Under **Search pearl**:
 
-- **Looks like** chooses the mark at the start of the Actions Panel that opens Search, a **Pearl** or a **Magnifier**.
-- **Opens with** adds a second key beside <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>: **Meta+Space**, **Meta+F**, or **Another key**. For another key, press the keys you want, or <kbd>Esc</kbd> to stop.
+- **Looks like** chooses how the button that opens Search looks, at the left end of the Actions Panel: a **Pearl** or a **Magnifier**.
+- **Opens with** adds a second shortcut as well as <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>: **Meta+Space**, **Meta+F**, or **Another key**. For another key, press the keys you want, or <kbd>Esc</kbd> to cancel.
 - **Keep the indicator still** stops the dot from moving.

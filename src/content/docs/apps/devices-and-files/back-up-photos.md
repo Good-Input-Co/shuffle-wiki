@@ -7,7 +7,7 @@ sidebar:
   order: 6
 ---
 
-A backup is a copy somewhere else. A copy on this computer's own drive isn't a backup.
+A backup is a copy somewhere else. A copy on this computer's drive isn't a backup.
 
 1. Plug in a USB drive.
 2. Open **Files**: press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd>. The USB drive shows on the left. Not there? See [A USB drive doesn't show up](/apps/devices-and-files/usb-drive/).

@@ -1,27 +1,27 @@
 ---
 title: "Stick a note to a window"
-description: "A note stuck to a window comes back whenever that window opens. Tap the dot on the Notes island to see it."
+description: "A note attached to a window comes back whenever that window opens. Tap the dot on the Notes island to see it."
 keywords: "stick note window document app sticky attach notes on window dot move resize spread card carry"
 sidebar:
   order: 5
 ---
 
-A note can belong to a window, such as a document you are working on. It comes back each time that window opens. A note you start while a window is in front is stuck to that window to begin with.
+A note can be attached to a window, such as a document you're working on. It comes back each time that window opens. A note you start while a window is in front is attached to that window.
 
-## Stick a note, or unstick it
+## Attach or detach a note
 
 1. Open the note. See [Write and find notes](/shuffle/notes/notes/).
 2. Under the note, tap the pin, or the window's name. The open windows are listed, the one in front first.
 3. Tap a window. The note stays in its folder too.
 
-**Not stuck to a window** unsticks it. The note stays in its folder.
+**Not stuck to a window** detaches it. The note stays in its folder.
 
 ## See a window's notes
 
-While the window in front has notes, the Notes island on the Actions Panel shows a dot in the top note's colour, with a count when there are several. Tap the dot to bring the notes up over the window, each where you last left it. Tap the dot again to put them away.
+When the window in front has notes, the Notes island on the Actions Panel shows a dot in the top note's colour, with a count if there are several. Tap the dot to show the notes over the window, each where you last left it. Tap the dot again to hide them.
 
 - Tap a note to type in it. <kbd>Esc</kbd> stops typing and keeps what you wrote.
-- Tap the window around the notes, or go to another window, and they fold into a small dot where the top note stands. Tap that dot to open them again.
+- Tap the window around the notes, or go to another window, and they shrink to a small dot where the top note was. Tap that dot to open them again.
 
 ## Move, resize and copy
 
@@ -31,7 +31,7 @@ While the window in front has notes, the Notes island on the Actions Panel shows
 
 ## In Spread
 
-In [Spread](/shuffle/cards-and-workspaces/spread/), each card shows its notes where you left them, faintly while they are put away. Notes never placed sit in a small stack in the card's bottom-right corner.
+In [Spread](/shuffle/cards-and-workspaces/spread/), each card shows its notes where you left them, faded if they're hidden. Notes you haven't placed yet are in a small pile in the card's bottom-right corner.
 
-- Tap a note, its dot or the stack to open the card with the notes up.
-- Hold a note, or the stack, and let go on another card to stick it to that window instead.
+- Tap a note, its dot or the pile to open the card with the notes showing.
+- Hold a note, or the pile, and drop it on another card to attach it to that window instead.

@@ -6,7 +6,7 @@ sidebar:
   order: 1
 ---
 
-Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>/</kbd> at any time to see every shortcut on screen. Press it again, or <kbd>Esc</kbd>, to put it away.
+Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>/</kbd> at any time to see every shortcut on screen. Press it again, or <kbd>Esc</kbd>, to close it.
 
 | To do this | Press |
 | --- | --- |
@@ -23,23 +23,23 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>/</kbd> 
 | Put cards side by side, or end it | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>B</kbd> |
 | The card before or after | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Left</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Right</kbd> |
 | The next or previous card in a Stack | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Tab</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd> |
-| On a monitor kept as a window, fill it or use your zones | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>B</kbd> |
+| On a monitor, switch between cards and your zones | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>B</kbd> |
 | Turn Cards off or on | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Esc</kbd> |
-| Give this window back to the Plasma desktop | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Backspace</kbd> |
+| Send this window back to the desktop | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Backspace</kbd> |
 | Close the card in the middle of Spread | <kbd>Delete</kbd> |
-| The workspace that way | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> + an arrow key |
-| Send the card and its Stack to the workspace beside | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Left</kbd> or <kbd>Right</kbd> |
+| Go to the next workspace in that direction | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> + an arrow key |
+| Send the card and its Stack to the next workspace | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Left</kbd> or <kbd>Right</kbd> |
 | Workspace 1 to 9 | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>F1</kbd> to <kbd>F9</kbd>, or <kbd>Ctrl</kbd> + <kbd>F1</kbd> to <kbd>F9</kbd> |
-| Go to the side-by-side card that way | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + an arrow key |
+| Go to the side-by-side card in that direction | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + an arrow key |
 | Swap side-by-side cards, or send one to the next display | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Left</kbd> or <kbd>Right</kbd> |
 | Move the divider between side-by-side cards | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>[</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>]</kbd> |
 | A side-by-side card full size, or back to its half | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Up</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Down</kbd> |
-| A card on its own: step it up or down the screen's corners | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Up</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Down</kbd> |
-| Stack the card onto the one used before, then one deeper | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> |
+| Move a single card up or down through the corner positions | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Up</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Down</kbd> |
+| Stack the card onto the one you used before, then one place further back | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> |
 | Take the card out of its Stack | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>U</kbd> |
 | Move the front card back or forward in its Stack | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Page Down</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Page Up</kbd> |
 
-The sheet also lists keys for [Files](/shuffle/files/file-manager/) and Notes.
+The on-screen list also has shortcuts for [Files](/shuffle/files/file-manager/) and Notes.
 
 ## Change a shortcut
 

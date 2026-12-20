@@ -8,11 +8,11 @@ sidebar:
 
 ## Lock
 
-Tap the network icon at the top right of the screen to open [Control Center](/shuffle/around-the-screen/control-center/). Tap **More** at its top, then tap **Lock**. The screen locks at once.
+Tap the network icon at the top right of the screen to open [Control Center](/shuffle/around-the-screen/control-center/). Tap **More** at the top, then tap **Lock**. The screen locks right away.
 
 ## Unlock or sign in
 
-Type your password and press <kbd>Enter</kbd>. On a touchscreen, tap the password box, or the keyboard button at the bottom right, and the on-screen keys come up.
+Type your password and press <kbd>Enter</kbd>. On a touchscreen, tap the password box, or the keyboard button at the bottom right, to open the on-screen keyboard.
 
 When the computer has more than one account, tap yours first. **Other accounts** goes back to the list.
 

@@ -23,11 +23,11 @@ sidebar:
 
 ## Find a file
 
-Type its name. Files narrows the folder you are in. To look in every folder inside it too, tap **Search inside folders**, or press <kbd>Enter</kbd>. See [Find a file](/shuffle/files/find-files/).
+Type its name. Files filters the folder you're in. To look in every folder inside it too, tap **Search inside folders**, or press <kbd>Enter</kbd>. See [Find a file](/shuffle/files/find-files/).
 
 ## Everything else in Files
 
-- [Choose one file or several](/shuffle/files/choose-files/)
+- [Select one file or several](/shuffle/files/choose-files/)
 - [Copy and move files](/shuffle/files/copy-and-move/), including to and from other apps
 - [Rename, compress and organise files](/shuffle/files/organise/)
 - [Delete files, and get them back](/shuffle/files/trash/)

@@ -10,19 +10,19 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> 
 
 ## Choose when each panel shows
 
-There is a choice for the **Context Panel, along the top**, and one for the **Actions Panel, along the bottom**. Each has one setting for the computer's own screen, named **Tablet screen**, **Laptop screen** or **Built-in screen**, and one for **Monitors**.
+There's a choice for the **Context Panel, along the top**, and one for the **Actions Panel, along the bottom**. Each has one setting for the computer's built-in screen, called **Tablet screen**, **Laptop screen** or **Built-in screen**, and one for **Monitors**.
 
 | Choice | What it does |
 | --- | --- |
-| **Always** | The panel is always on screen, and apps stop at its edge. |
-| **With Spread** | The panel comes with Spread and Table, over your apps. A tap or the pointer at its edge brings it for a moment. |
-| **Hide automatically** | The panel stays out of the way until a tap or the pointer at its edge brings it. |
+| **Always** | The panel always shows. Windows stay clear of it. |
+| **With Spread** | The panel shows over your apps with Spread and Table. Tap the edge or move the pointer there to see it for a moment. |
+| **Hide automatically** | The panel is hidden until you tap the edge or move the pointer there. |
 
-When a panel is out of view, tap its edge of the screen, or rest the pointer there, and it comes over your cards. A tap brings it for a few seconds, and each touch on it starts them again. The pointer keeps it while it rests on it. Pulling down from the top edge still opens [Table](/shuffle/cards-and-workspaces/table/).
+When a panel is hidden, tap that edge of the screen, or move the pointer there, and it shows over your cards. A tap shows it for a few seconds, and each touch on it keeps it there longer. With the pointer, it stays while the pointer is on it. Pulling down from the top edge still opens [Table](/shuffle/cards-and-workspaces/table/).
 
-A panel that is not always on screen leaves the whole height to your apps, so nothing moves under you when it comes and goes.
+A panel that doesn't always show leaves the full height of the screen to your apps, so nothing moves when it appears and disappears.
 
 ## For both panels
 
-- **Context Panel on** chooses **Every screen**, where each screen has its own top bar with its own clock, or **Main screen only**. Notifications show on the main screen either way. Change which screen is main in **Screens**.
-- **Edge look** chooses how a panel's edge meets your apps: **Fade**, always the soft fade; **Full**, always solid black; or **Automatic**, the soft fade until an app reaches the panel, then solid black.
+- **Context Panel on** chooses **Every screen**, which gives each screen a top bar and clock, or **Main screen only**. Notifications show on the main screen either way. Change which screen is main in **Screens**.
+- **Edge look** chooses how a panel looks where it meets your apps. **Fade** is always faded. **Full** is always solid black. **Automatic** is faded, and turns solid black when a window touches the panel.

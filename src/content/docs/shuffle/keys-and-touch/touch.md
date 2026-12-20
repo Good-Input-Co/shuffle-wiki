@@ -13,9 +13,9 @@ sidebar:
 | The card before or after | Tap, or swipe inward, in the gap beside the Active card. |
 | Close an app | In Spread, flick its card up. |
 | Open Search | Tap the dot at the left end of the Actions Panel. |
-| Bring up the on-screen keys | Tap a text field. |
-| Open an app's sheet on the Actions Panel | Touch and hold its icon. |
+| Open the on-screen keyboard | Tap a text field. |
+| Open an app's menu on the Actions Panel | Touch and hold its icon. |
 
 ## Swipes in from the sides
 
-A swipe in from the left or right edge of a touchscreen can do whatever you choose. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open Shuffle Settings, choose **Shortcuts**, then **Edge swipes**.
+You can choose what a swipe in from the left or right edge of a touchscreen does. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open Shuffle Settings, choose **Shortcuts**, then **Edge swipes**.

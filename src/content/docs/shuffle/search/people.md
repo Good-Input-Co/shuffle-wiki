@@ -1,6 +1,6 @@
 ---
 title: "Find a person's number or address"
-description: "People in Search lists the contacts from your phone. It is off until you turn it on."
+description: "People in Search lists the contacts from your phone. It's off until you turn it on."
 keywords: "people contacts phone number address call text email copy kde connect join merge duplicate contacts"
 sidebar:
   order: 7
@@ -14,7 +14,7 @@ sidebar:
 2. Under **Modes**, turn on **People**.
 3. Under **People**, turn on **Contacts from** your phone. If it says **No phone yet**, tap **Link a phone** and link your phone with this computer first. Your phone needs the KDE Connect app.
 
-If the phone is not nearby, the contacts you already have stay, and new ones wait until it is.
+If the phone isn't nearby, the contacts you already have stay, and new ones are added when it's back.
 
 ## Find someone
 
@@ -32,6 +32,6 @@ Beside each one:
 
 ## When one person shows twice
 
-If two entries look like the same person, their page asks. **Join** makes them one, and **Not the same** keeps them apart and stops asking. A person you joined has **Separate these cards** on their page to take them apart again.
+If two entries look like the same person, their page asks you. **Join** merges them, and **Not the same** keeps them separate and stops asking. A person you merged has **Separate these cards** on their page to split them again.
 
-To undo every join at once, open Shuffle Settings, choose **Search and Ask**, then **Search**, and under **People you joined** tap **Start over**.
+To undo every merge at once, open Shuffle Settings, choose **Search and Ask**, then **Search**, and under **People you joined** tap **Start over**.

@@ -16,4 +16,4 @@ When [Do not disturb](/shuffle/around-the-screen/do-not-disturb/) is on, the bel
 
 ## Change it
 
-Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open Shuffle Settings and choose **Context**. **Panels** decides when the panel is on screen. When it is set to stay out of view, tap the top edge or rest the pointer there to bring it back.
+Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open Shuffle Settings and choose **Context**. **Panels** sets when the panel shows. If it's set to hide, tap the top edge or move the pointer there to show it.

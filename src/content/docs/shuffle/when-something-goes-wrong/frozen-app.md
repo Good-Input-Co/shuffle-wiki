@@ -7,7 +7,7 @@ sidebar:
   order: 4
 ---
 
-Try these in order. Each one goes a step further. Anything unsaved in a closed app is lost.
+Try these in order. Each one is a bigger step than the last. Anything unsaved in an app you close is lost.
 
 1. Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd>, as on Windows. System Monitor opens. Click **Applications** on the left, click the frozen app, then **Quit Application**, and **Quit Application** again to confirm.
 2. Still stuck? Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> + <kbd>Esc</kbd>. The pointer changes. Click the frozen window and it closes. <kbd>Esc</kbd> cancels.

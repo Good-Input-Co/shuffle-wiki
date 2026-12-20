@@ -10,31 +10,31 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> 
 
 ## Pick a look
 
-A **look** is a wallpaper with its two colors. Under **Wallpaper**, tap one of **Shuffle's looks** to use it. **Surprise me** picks one for you.
+A **look** is a wallpaper with two matching colors. Under **Wallpaper**, tap one of **Shuffle's looks** to use it. **Surprise me** picks one for you.
 
-To use a picture of your own, tap the tile that adds one, and choose the picture. Shuffle takes two colors from it. **The look's colors** keeps the colors you had instead, and **From my picture** goes back to the picture's.
+To use your own picture, tap the add tile and choose the picture. Shuffle picks two colors from it. **The look's colors** keeps your current colors instead, and **From my picture** switches back to colors from the picture.
 
 ## The wallpaper
 
 - **The desktop shows** chooses a **Picture**, a **Slideshow** of pictures from your folders, or a **Plain color**.
-- **The picture** chooses how it fits: it **Fills the screen**, **Fits inside it**, **Stretches to it**, **Sits in the center** or **Repeats as tiles**. **Around the picture** fills the space left with **The picture, blurred** or **A color**.
+- **The picture** chooses how it fits: **Fills the screen**, **Fits inside it**, **Stretches to it**, **Sits in the center** or **Repeats as tiles**. **Around the picture** fills any empty space with **The picture, blurred** or **A color**.
 - For a slideshow, **Add a folder of pictures**, then choose **A new picture every** and **In this order**.
 - With more than one screen, **Display** chooses whether the wallpaper goes on **Every display** or just one.
 
 ## Colors
 
-- **Theme** chooses **Dark**, **Light**, or **Follow the sun**, which is light from sunrise and dark from sunset.
+- **Theme** chooses **Dark**, **Light**, or **Follow the sun**, which is light during the day and dark after sunset.
 - **Primary** tints the backgrounds, and **How much color** sets how strongly. Text stays easy to read.
-- **Highlight** is the color that marks what is chosen.
-- **Color windows** gives apps' pages and title bars the primary color, Konsole and Kate too. **Color Shuffle** does the same for Search, Files, Status' pop-ups and Settings.
+- **Highlight** is the color for selected items.
+- **Color windows** gives apps and their title bars the primary color, including Konsole and Kate. **Color Shuffle** does the same for Search, Files, Status pop-ups and Settings.
 
-**Active window outline** draws a line around the window you type into while others are beside it: **Soft**, **Accent** or **Off**.
+**Active window outline** draws a line around the window you're typing in when other windows are beside it: **Soft**, **Accent** or **Off**.
 
-Open windows follow in a few seconds.
+Open windows update in a few seconds.
 
 ## Icons and pointer
 
-- **Icons** chooses the icons apps and folders wear. **Get more icons** finds more from KDE's store.
+- **Icons** chooses the icons for apps and folders. **Get more icons** finds more in KDE's store.
 - **Pointer** chooses **Ink**, dark with a white edge, or **Light**, white with a dark edge, or **Another pointer**. **Pointer size** sets its size.
 
 ## Fonts
@@ -43,12 +43,12 @@ Open windows follow in a few seconds.
 - **Font for code and terminals** is the one Konsole uses, with every letter the same width.
 - **Text size** makes all text larger or smaller.
 - **Choose each font** sets a font, size and weight for main text, small text, toolbars, menus, title bars and code separately.
-- **Letter edges** has **Smooth the letters**, **Sharpen the letters** and **Color at the edges**, for a screen where letters look rough or show colored fringes.
+- **Letter edges** has **Smooth the letters**, **Sharpen the letters** and **Color at the edges**, for screens where letters look jagged or have colored edges.
 
 ## Shape and motion
 
 - **Shape** moves between **Tight** and **Airy**, and between **crisp** and **soft** corners. **Energy** sets how lively things feel.
 - **Motion speed** sets how fast things move.
-- **Back to Shuffle's** puts both back as they came.
+- **Back to Shuffle's** resets both to Shuffle's defaults.
 
 To make everything on screen larger, not just the text, open **Screens** in Shuffle Settings and change **Size of everything**.
