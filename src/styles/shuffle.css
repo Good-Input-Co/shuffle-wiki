@@ -100,7 +100,7 @@ h1#_top { font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; }
 .sw-area h2 { font-size: var(--sl-text-lg) !important; }
 :root { --sl-sidebar-width: 16.5rem; }
 
-/* The left column starts level with the page title, so the two read as one layout (J, 26 Nov). */
+/* The left column starts level with the page title, so the two read as one layout. */
 @media (min-width: 50rem) {
   .sidebar-pane .sidebar-content { padding-top: 2.4rem; }
 }
@@ -113,7 +113,7 @@ h1#_top { font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; }
   :root { --sl-mobile-toc-height: 0rem; }
 }
 
-/* The header (J's held list, 26 Nov): one quiet hairline under it instead of a near-black edge, a plain
+/* The header: one quiet hairline under it instead of a near-black edge, a plain
    menu button the size of the search icon instead of a white disc, and the search bar takes the room
    the top bar has free, until more links fill it. Ctrl K in the search bar is Starlight's own two keys;
    the page's key style above stays inside pages so it no longer draws a box around them. */
@@ -125,12 +125,12 @@ h1#_top { font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; }
   site-search button[data-open-modal] { max-width: 40rem; }
 }
 
-/* One name at the top (J, 14 Dec): the site bar already says Shuffle for Plasma with Wiki lit, so the
+/* One name at the top: the site bar already says Shuffle for Plasma with Wiki lit, so the
    wiki's own mark and "Shuffle Wiki" title leave the second row. The title stays for screen readers, and
    the Home tab under it is the way to the wiki's front page. */
 header.header .site-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-/* Phones: search is a full-width bar beside the menu button, not a lone icon (J, 14 Dec). */
+/* Phones: search is a full-width bar beside the menu button, not a lone icon. */
 @media (max-width: 49.99rem) {
   header.header .header > .print\:hidden:has(site-search) { flex: 1; min-width: 0; }
   site-search button[data-open-modal] {
