@@ -16,8 +16,8 @@ To use your own picture, tap the add tile and choose the picture. Shuffle picks 
 
 ## The wallpaper
 
-- **The desktop shows** chooses a **Picture**, a **Slideshow** of pictures from your folders, or a **Plain color**.
-- **The picture** chooses how it fits: **Fills the screen**, **Fits inside it**, **Stretches to it**, **Sits in the center** or **Repeats as tiles**. **Around the picture** fills any empty space with **The picture, blurred** or **A color**.
+- **Background** chooses a **Picture**, a **Slideshow** of pictures from your folders, or a **Plain color**.
+- **The picture** chooses how it fits: **Fill**, **Stretch**, **Fit** or **Center**. With **Fit** or **Center**, **Fill the space around it with** fills any empty space with **The picture, blurred** or **A color**.
 - For a slideshow, **Add a folder of pictures**, then choose **A new picture every** and **In this order**.
 - With more than one screen, **Display** chooses whether the wallpaper goes on **Every display** or just one.
 
@@ -49,6 +49,6 @@ Open windows update in a few seconds.
 
 - **Shape** moves between **Tight** and **Airy**, and between **crisp** and **soft** corners. **Energy** sets how lively things feel.
 - **Motion speed** sets how fast things move.
-- **Back to Shuffle's** resets both to Shuffle's defaults.
+- **Reset to Shuffle's default** resets both to Shuffle's defaults.
 
 To make everything on screen larger, not just the text, open **Screens** in Shuffle Settings and change **Size of everything**.

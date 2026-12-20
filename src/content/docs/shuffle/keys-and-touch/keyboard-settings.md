@@ -16,7 +16,7 @@ Under **Languages you type in**:
 2. The first language in the list is the one you start with. **Move up** changes the order, and **Remove** removes one.
 3. **Switch language with** sets the shortcut that switches to the next language.
 
-**A new language is used in** chooses whether switching applies to **Every window**, **This desktop**, **This app** or **This window**. **Show the new language on screen** shows its name when you switch.
+**Switching language applies to** chooses whether switching applies to **Every window**, **This desktop**, **This app** or **This window**. **Show the new language on screen** shows its name when you switch.
 
 ## Holding a key down
 

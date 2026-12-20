@@ -32,7 +32,7 @@ With no keyboard attached, tap a text field and the [on-screen keyboard](/shuffl
 
 ## Turn the screen
 
-In **Settings**, choose **Screens**. **Turn by itself** rotates the screen when you turn the tablet, either **In tablet mode** or always. **Turn** lets you rotate it yourself.
+In **Settings**, choose **Screens**. **Rotate automatically** rotates the screen when you turn the tablet: **Always**, **In tablet mode** or **Never**. **Rotation** lets you rotate it yourself.
 
 ## One card at a time
 

@@ -38,6 +38,6 @@ Nothing restarts or signs out without your OK. Tapping the message only asks.
 
 Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open Shuffle Settings and choose **Helpers**.
 
-- **Speak up** turns the messages about a filling drive, waiting updates and problems on or off. When it's off, you can still open every Helper from Search.
+- **Show reminders** turns the messages about a filling drive, waiting updates and problems on or off. When it's off, you can still open every Helper from Search.
 - **Pings for** sets how soon you hear about things. **Less** waits until the disk is fuller and updates are further behind. **More** tells you sooner. The line below shows the current levels.
 - **Health check**, **Windows programs**, **Tidy up Downloads**, **New devices** and **After Do Not Disturb** each turn one kind of message on or off.

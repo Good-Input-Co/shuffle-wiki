@@ -24,7 +24,7 @@ The battery and how much charge is left are at the right end of the Context Pane
 Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings** and choose **Power and battery**:
 
 - **Power mode** chooses **Quiet**, **Balanced** or **Performance**.
-- **Settings for** lets you choose separately for **Plugged in**, on battery and **Low battery**: when to **Dim the screen**, when to **Turn the screen off**, what happens **When you step away**, and the brightness.
+- **Settings when** lets you choose separately for **Plugged in**, on battery and **Low battery**: when to **Dim the screen**, when to **Turn the screen off**, what happens **When you step away**, and the brightness.
 - **Battery care** has **Limit charging**, which keeps the battery healthy when the laptop is plugged in most of the time. **Stop charging at** sets the level where charging stops.
 - **Battery health** shows how much the battery holds, compared with new.
 

@@ -34,7 +34,7 @@ In Shuffle Settings, choose **Context**, then **Clock**. You can choose:
 - **Date**, the way the date shows beside the time, or **None**.
 - **Hours**, **12-hour** or **24-hour**, or **Region** to match your region, and how **AM and PM** show.
 - **Seconds**, to show them.
-- **Clock sits**, to put the clock at the **Left**, **Center** or **Right** of the panel.
+- **Clock position**, to put the clock at the **Left**, **Center** or **Right** of the panel.
 - **Size**, and under **Font and size**, the clock's **Font**.
 
 ## The weather
