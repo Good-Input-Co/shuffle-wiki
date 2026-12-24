@@ -6,13 +6,17 @@ sidebar:
   order: 5
 ---
 
-Once Shuffle is [installed](/start/first-steps/install/), the **Set up Shuffle** window opens. It shows you around, sets everything up, and then asks you to sign out once. When you sign back in, Shuffle is on and the **Start page** opens.
+Once Shuffle is [installed](/start/first-steps/install/), the **Set up Shuffle** window opens. It shows you what changes, sets everything up, and then asks you to sign out once. When you sign back in, Shuffle is on and the **Start page** opens.
 
 ## Set up Shuffle
 
-1. Look around with **Next**. Each step shows a part of the desktop, such as the Context Panel and the Actions Panel. Then tap **Set up Shuffle**.
-2. **Add to this computer** shows only when there is something to add. **App store** is switched on if the computer doesn't have one. **Shuffle picks**, such as **Output Browser**, **Ghostty** and **ONLYOFFICE**, start switched off. If Ask is installed, you can also add its AI model. Nothing is added until you press **Add and finish**, and you enter your password once.
-3. Save your work, then tap **Sign out now**. Signing out closes your apps.
+1. **Welcome to Shuffle** shows a picture of your desktop. Drag the line across it to see it with Shuffle on. Then tap **Set up Shuffle**.
+2. **Pack your bag** lists apps this computer doesn't have yet, such as **Output**, **Ghostty** and **ONLYOFFICE**. The **App store** is already in the bag if you don't have one. Tap an app to add it or take it out. All of them are optional, and the Start page offers them again.
+3. Tap **Set up Shuffle**, or **Set up and add** if there are apps in the bag. You enter your password once for the apps, before anything changes.
+4. Wait while Shuffle is set up. Any apps you picked arrive after that, one by one. Your open windows stay open.
+5. Save your work, then tap **Sign out now**. Signing out closes your apps.
+
+If an app doesn't arrive, Set up names it. Tap **Try again**, or add it later from the Start page.
 
 ## The Start page
 
