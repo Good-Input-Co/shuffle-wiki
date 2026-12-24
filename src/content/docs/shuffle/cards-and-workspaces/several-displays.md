@@ -28,6 +28,12 @@ The primary display is where cards go when they don't fit anywhere else. To choo
 
 When you unplug a display, nothing closes. Its cards join the row on another display, usually the primary one. Plug the display back in, and the cards you didn't move go back to it.
 
+## When you sign in again
+
+The apps that open again after you sign in go back to the display and workspace you left them on. If a display isn't connected any more, its apps open on another one.
+
+To choose which apps open again, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings**, choose **Apps and files**, then **What you had open**.
+
 ## How new apps open
 
 New apps can open full size, or beside the one you're using. With **Automatically**, that's full size on a small screen and side by side on a big one. To choose for each display, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd>, choose **Workspace**, then **Spread**, and choose **Single** or **Side by side** for the display. See [Cards on a big display](/shuffle/cards-and-workspaces/big-displays/).

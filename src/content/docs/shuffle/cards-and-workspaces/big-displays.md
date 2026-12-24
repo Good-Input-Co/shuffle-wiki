@@ -40,7 +40,7 @@ A card alone on a monitor resizes like a window. Drag any edge or corner. It pau
 | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> and an arrow key | Goes to the card that way, or past the end to the next display. |
 | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Left</kbd> or <kbd>Right</kbd> | Swaps the card with the one that way, or sends it to the next display. |
 | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + an arrow key, on a card alone | Moves it to a half or a quarter of the display. |
-| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Up</kbd> or <kbd>Down</kbd> | Makes the card fill the screen, or puts it back. |
+| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Up</kbd> or <kbd>Down</kbd> | Makes a card that shares its view a full card, or puts it back. |
 | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>B</kbd> | Puts the card beside the next one, or takes them apart. |
 | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>B</kbd> | Makes the cards you see even. |
 | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>[</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>]</kbd> | Moves the line between two cards. |

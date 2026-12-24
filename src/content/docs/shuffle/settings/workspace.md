@@ -10,7 +10,7 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> 
 
 ## Title bars
 
-- **Hide title bars** removes the bar, name and buttons from every window, and gives the space to the app. To close a window, use the close gesture, its icon on the Actions Panel, or <kbd>Alt</kbd> + <kbd>F4</kbd>. Some apps have a built-in title bar and keep it.
+- **Hide title bars** removes the bar, name and buttons from every window, and gives the space to the app. To close a window, use the close gesture, its icon on the Actions Panel, or <kbd>Alt</kbd> + <kbd>F4</kbd>. Apps with a bar of their own, such as Files, Notes and Settings, keep it.
 - **Window names in title bars** shows each window's name. When it's off, the Context Panel shows the name of the app you're using, and title bars show only their buttons.
 - **Button side** puts the buttons on the **Right** or the **Left**. **Buttons shown** chooses **Close and size** or **All three**. **Your own order** lets you arrange each button, including **Keep on top**.
 - **Height** sets how tall the title bars are.

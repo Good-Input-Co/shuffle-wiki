@@ -4,7 +4,7 @@ description: "Tap or click the Cards icon in the tray to turn cards off or on, a
 keywords: "cards menu tray icon system tray settings gutter space around card switch on off kadunce"
 tableOfContents: false
 sidebar:
-  order: 11
+  order: 12
 ---
 
 The **Cards** icon is in the system tray at the top right of the screen. If you don't see it, open the tray's list of hidden icons. Tap or click it for the Cards menu.

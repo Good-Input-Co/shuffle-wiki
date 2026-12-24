@@ -34,7 +34,8 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>/</kbd> 
 | Workspace 1 to 4 | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>F1</kbd> to <kbd>F4</kbd>, or <kbd>Ctrl</kbd> + <kbd>F1</kbd> to <kbd>F4</kbd> |
 | Swap the card with the one beside it, or send it to the next display | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Left</kbd> or <kbd>Right</kbd> |
 | Move the line between side-by-side cards | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>[</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>]</kbd> |
-| Make the card fill the screen, or put it back | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Up</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Down</kbd> |
+| Make the card a full card, or put it back | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Up</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Down</kbd> |
+| Open the [window menu](/shuffle/cards-and-workspaces/window-menu/) | <kbd>Alt</kbd> + <kbd>F3</kbd> |
 | On a monitor, move a card alone to a half or a quarter | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + an arrow key |
 | Stack the card onto the one you used before, then one place further back | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> |
 | Take the card out of its Stack | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>U</kbd> |

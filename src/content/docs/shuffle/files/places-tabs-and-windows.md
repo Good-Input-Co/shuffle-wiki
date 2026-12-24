@@ -37,4 +37,4 @@ The tab row only shows while two or more tabs are open.
 ## Make Files bigger, or open it in a window
 
 - **Expand**, at the top right, makes Files fill the screen. Tap it again to go back to Search's size.
-- **Pop out**, beside it, opens Files in a separate window, with the same tabs. Each Pop out opens another window. Once Files has a window, <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd> brings that window to the front.
+- **Pop out**, beside it, opens Files in a separate window, with the same tabs. Each Pop out opens another window. Once Files has a window, <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd> brings that window to the front. The window has [one bar along the top](/shuffle/cards-and-workspaces/window-menu/#files-notes-and-settings), with search in it.

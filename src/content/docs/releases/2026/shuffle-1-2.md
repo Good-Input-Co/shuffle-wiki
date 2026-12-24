@@ -90,7 +90,7 @@ A thin bookend marks your place and names every card of a column when you point 
 
 ## Keys and the window menu
 
-**Cards.** New keys for the Board, a window menu for every card, and KDE’s own keys on the same sheet as Shuffle’s.
+**Cards.** New keys for the Board, one menu for every window, and KDE’s own keys on the same sheet as Shuffle’s.
 
 Meta + Shift + B puts two cards side by side or takes them apart, and Meta + N writes a quick note from anywhere. Every key Shuffle and KDE answer to is in one place.
 
@@ -98,7 +98,7 @@ Meta + Shift + B puts two cards side by side or takes them apart, and Meta + N w
 - Meta + N: a quick note
 - Meta + arrows move a view at a time; Meta + Shift + U takes a card out of its Stack
 - Meta + / shows Shuffle’s keys; the dot at the foot turns the sheet to KDE’s own keys
-- A card’s window menu has the Board’s moves: side by side, into a Stack, to another display
+- The window menu: New window, Maximize, Minimize, Full screen, to another display or workspace, and Close. Right-click a title bar, or press Alt + F3
 
 ## Ten new colors
 
@@ -142,7 +142,7 @@ It looks through your own notes on this computer. The answer names the note with
 - In Ask, start with “where did I write”, “where did I put” or “what’s my”, then the thing
 - It looks for the whole phrase first, then for its longest words, and names up to three notes
 - Tap Open to read the note in Notes
-- Ask answers on this computer with an AI model you download once, from Set up or the first time you ask
+- Ask answers on this computer with an AI model you download once, the first time you ask
 - With Ask set to Codex only, it doesn’t look through your notes
 
 ## Dock folders you can arrange
@@ -166,6 +166,9 @@ Drag an app up or down to move it, or onto the dock to take it out. A folder sho
 - **Cards:** Drag the front app out of a Stack by its title bar, and only that app moves.
 - **Cards:** A saved layout tells you which windows it moved, and Put back returns them.
 - **Cards:** When an app can’t go any narrower, the top bar says so.
+- **Cards:** Sign in, and the apps that open again go back to the display and workspace you left them on.
+- **Settings:** Settings, Files and Notes have one bar along the top, with search in it. Press the icon in it for the window menu.
+- **Settings:** Set up shows your desktop before and after, and you pick the apps to bring along.
 - **Dock:** Drag an icon along the dock to move it or pin it, by touch or mouse.
 - **Dock:** Point at an app in a folder to see its windows.
 - **Dock:** Drag an icon up out of the dock to open the app where you let go.

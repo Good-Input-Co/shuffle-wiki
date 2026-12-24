@@ -17,7 +17,7 @@ Every app you open becomes a **card**, and your cards stand in one row. A tablet
 
 ## Make a window a card
 
-Drag the window by its title bar to the top edge of the screen and let go. It fills the screen and becomes the Active card. You can also drag a window onto a screen that shows cards, and it becomes that screen's card.
+Drag the window by its title bar, or by an empty part of the bar along its top, to the top edge of the screen and let go. It fills the screen and becomes the Active card. You can also drag a window onto a screen that shows cards, and it becomes that screen's card.
 
 :::note
 To use ordinary overlapping windows for a while instead, see [Turn Cards off](/shuffle/cards-and-workspaces/plasma-desktop/).
