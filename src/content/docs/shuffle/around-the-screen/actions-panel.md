@@ -20,7 +20,9 @@ The bar along the bottom of the screen is the **Actions Panel**, also called the
 
 - **Reorder:** drag an icon sideways.
 - **Pin an app:** press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>G</kbd> to open Apps, touch and hold the app, or right-click it, and choose **Pin to dock**. Or drag it from Apps onto the panel.
-- **Make a folder:** drag one icon onto the middle of another, hold it there a moment, then let go. Touch and hold a folder, or right-click it, to **Rename** or **Take apart**.
+- **Make a folder:** drag one icon onto the middle of another, hold it there a moment, then let go. Tap or click the folder to open it.
+- **Arrange a folder:** open it, then drag an app up or down to change the order, or down onto the dock to take it out.
+- **Rename a folder:** touch and hold it, or right-click it. Type a name, pick an icon if you like, and tap **Done**. **Ungroup** puts its apps back on the dock.
 - **Unpin an app:** press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>G</kbd> to open Apps, touch and hold the app, or right-click it, and choose **Unpin from dock**.
 
 ## Change it

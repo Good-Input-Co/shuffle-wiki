@@ -1,12 +1,12 @@
 ---
 title: "Cards: how Shuffle shows your apps"
-description: "Every app opens as a card. One card fills the middle of the screen, and the others sit on either side."
+description: "Every app opens as a card. Your cards stand in one row, and each display shows as many as it has room for."
 keywords: "card cards window windows active card switch app next previous alt tab gap"
 sidebar:
   order: 1
 ---
 
-Every app you open becomes a **card**. The card you're using fills the middle of the screen. This is the **Active card**. Your other cards sit on either side of it, in the order you opened them.
+Every app you open becomes a **card**, and your cards stand in one row. A tablet shows one card at a time, and a [big display](/shuffle/cards-and-workspaces/big-displays/) shows two or more side by side. The card you're using is the **Active card**. A new app opens right after it.
 
 ## Move to another card
 
@@ -17,7 +17,7 @@ Every app you open becomes a **card**. The card you're using fills the middle of
 
 ## Make a window a card
 
-Drag the window by its title bar to the top edge of the screen and let go. It becomes the Active card. You can also drag a window onto a screen that shows cards, and it becomes that screen's card.
+Drag the window by its title bar to the top edge of the screen and let go. It fills the screen and becomes the Active card. You can also drag a window onto a screen that shows cards, and it becomes that screen's card.
 
 :::note
 To use ordinary overlapping windows for a while instead, see [Turn Cards off](/shuffle/cards-and-workspaces/plasma-desktop/).

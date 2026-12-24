@@ -6,7 +6,7 @@ sidebar:
   order: 6
 ---
 
-A **Layout** saves the apps open on a workspace and where each one was. When you open it later, it starts any apps that aren't running and moves the rest back into place. It never closes anything.
+A **Layout** saves the apps open on a workspace and where each one was. When you open it later, it starts any apps that aren't running and moves the rest back into place. It never closes anything. If you saved a Layout before Shuffle 1.2, save it once more, so it also keeps second windows of one app and the cards that were out of view.
 
 ## Save a Layout
 

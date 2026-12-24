@@ -1,22 +1,27 @@
 ---
 title: "Put two apps side by side"
-description: "Drag a window by its title bar to the left or right edge of the screen."
-keywords: "side by side split screen snap half tile tiling bento pane divider resize two apps"
+description: "Drag a window by its title bar over the side of another card, or press Meta + Shift + B."
+keywords: "side by side split screen snap half tile tiling bento pane divider resize two apps above below"
 sidebar:
   order: 4
 ---
 
-Shuffle can show two or more apps next to each other on one screen. Shuffle calls this **Bento**, and each app in it is a **pane**.
+Shuffle can show two or more apps next to each other on one screen. Shuffle calls this **Bento**.
 
 ## Start
 
-- Drag a window by its title bar to the left or right edge of the screen and let go. It pairs with the Active card on that side.
-- Or press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>B</kbd>. Press it again to end it.
+- Drag a window by its title bar over the left or right side of another card. Marks show the places it can go. Rest there a moment, and the place fills with colour and the other card moves aside. Let go.
+- To put one app above the other, do the same near the top or bottom of the card.
+- Or press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>B</kbd>. The card you're using and the one beside it share the screen. Press it again to take them apart.
+
+If two apps need more room than the screen has, they stay one at a time.
 
 ## Adjust
 
-- **Change the sizes:** drag the line between two panes.
-- **Swap two panes:** drag one pane onto the other.
-- **Take a pane out:** open [Spread](/shuffle/cards-and-workspaces/spread/) and pull that pane's card down. It becomes a separate card again. Minimizing a pane does the same.
+- **Change the sizes:** drag the line between two cards, or press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>[</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>]</kbd>. <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>B</kbd> makes the cards even again.
+- **Swap two cards:** drop one on the middle of the other, without resting there first. If you rest there, they become a [Stack](/shuffle/cards-and-workspaces/stacks/) instead.
+- **Fill the screen with one:** press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Up</kbd>. <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Down</kbd> puts it back.
+
+If you minimize a card, the others close up. It waits in [Spread](/shuffle/cards-and-workspaces/spread/), and a tap there brings it back to its place.
 
 While you drag a window, <kbd>Esc</kbd> cancels the drag.

@@ -30,14 +30,14 @@ In the menu bar, tap a tab twice to go to that workspace, or tap a card or the p
 
 - In Table, tap or click a workspace's tab. Sliding your finger along the tabs previews each one.
 - Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> + <kbd>Left</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> + <kbd>Right</kbd> to go one workspace at a time. Up and Down work the same way.
-- Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>F1</kbd> to <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>F9</kbd>, or <kbd>Ctrl</kbd> + <kbd>F1</kbd> to <kbd>Ctrl</kbd> + <kbd>F9</kbd>, to go straight to workspace 1 to 9.
+- Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>F1</kbd> to <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>F4</kbd>, or <kbd>Ctrl</kbd> + <kbd>F1</kbd> to <kbd>Ctrl</kbd> + <kbd>F4</kbd>, to go straight to workspace 1 to 4.
 
 ## Move a card to another workspace
 
 - In Table, pull down past the tabs until the cards show, then keep pulling until the card under your finger lifts. Drop it on another workspace's tab. Drop it on **+** to start a new workspace with it.
-- Or press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Left</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Right</kbd>. The Active card, with its Stack, moves to the next workspace in that direction. On a side-by-side pane, only that pane moves.
+- Or press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Left</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Right</kbd>. The Active card, with its Stack, moves to the next workspace in that direction. If two cards are side by side, only the one you're using moves.
 
-A Stack always moves as a whole. A pane you move to another workspace leaves its layout.
+A Stack always moves as a whole.
 
 ## Stack cards in Table
 

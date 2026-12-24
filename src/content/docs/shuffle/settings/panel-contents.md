@@ -23,7 +23,7 @@ Choose **Actions**:
 
 - **Pearls** turns the buttons at the left end of the panel on or off: **Spread**, **Table** and **Keyboard**. **Search**, the dot, is always there.
 - **Size and icons** sets the **Panel height** and the **Icon size**. **Running apps** chooses how open apps are marked.
-- **Apps and folders** lists your **Pinned apps**. Drag a handle to change the order, or **Unpin** one. **Add apps** pins more. Under **Folders**, **New folder** groups two or more apps, and **Rename** and **Ungroup** change a folder. **Folders open as** chooses **A column of apps** or **A note**.
+- **Apps and folders** lists your **Pinned apps**. Drag a handle to change the order, or **Unpin** one. **Add apps** pins more. Under **Folders**, **New folder** groups two or more apps, and **Rename** and **Ungroup** change a folder. **Folder look** chooses how folders look on the dock: **Badge**, which shows the first four apps, **Pearl**, or **Shuffle color**, which uses your look's two colours.
 - **Islands** chooses which [islands](/shuffle/around-the-screen/islands/) show.
 
 You can also pin, reorder and group apps on the panel itself. See [the Actions Panel](/shuffle/around-the-screen/actions-panel/).

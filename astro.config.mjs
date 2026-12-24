@@ -11,6 +11,7 @@ const group = (label, directory) => ({ label, collapsed: true, items: [{ autogen
 
 export default defineConfig({
   site: "https://wiki.shuffleplasma.com",
+  redirects: { "/shuffle/cards-and-workspaces/zones/": "/shuffle/cards-and-workspaces/big-displays/" },
   integrations: [
     starlight({
       title: "Shuffle Wiki",

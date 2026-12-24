@@ -16,6 +16,8 @@ A **Stack** keeps several cards in one place, one in front of the others, like a
 
 To add more, drop another card on the Stack the same way.
 
+Without Spread, drag a window by its title bar over the middle of another card. Rest there until the card takes it, then let go.
+
 With the keyboard, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> on a card. It joins the card you used before it. Press it again to move it one place further back in that Stack.
 
 ## Switch cards in a Stack
