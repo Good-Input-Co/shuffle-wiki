@@ -18,6 +18,7 @@ The Helpers check the computer in the background. When something needs attention
 | Updates have waited 21 days | An island | Check for updates |
 | The weekly check finds a problem | **Health** along the top | Health check |
 | The drive is failing | An island | Health check |
+| A change stopped because no restore point could be made | An island: **Restore points have stopped** | **Repair restore points**, unless the drive is full. Then free up space first |
 | You download a Windows program (.exe or .msi) | An island, such as **ZoomInstaller.exe is for Windows** | Install an app, searching for the Linux version |
 | An update needs a restart | **Restart to finish an update** along the top | The restart question |
 | A Shuffle update needs you to sign out | **Sign out to finish the Shuffle update** along the top | The sign-out question |

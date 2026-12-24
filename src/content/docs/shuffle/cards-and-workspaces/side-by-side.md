@@ -18,7 +18,7 @@ If two apps need more room than the screen has, they stay one at a time.
 
 ## Adjust
 
-- **Change the sizes:** drag the line between two cards, or press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>[</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>]</kbd>. <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>B</kbd> makes the cards even again.
+- **Change the sizes:** drag the line between two cards, or press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>[</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>]</kbd>. <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>B</kbd> makes the cards even again. Every app has a smallest size. When you reach it, the top of the screen tells you, such as **Spotify can't go any narrower**.
 - **Swap two cards:** drop one on the middle of the other, without resting there first. If you rest there, they become a [Stack](/shuffle/cards-and-workspaces/stacks/) instead.
 - **Fill the screen with one:** press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Up</kbd>. <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Down</kbd> puts it back.
 

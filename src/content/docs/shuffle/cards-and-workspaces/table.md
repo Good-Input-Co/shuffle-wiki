@@ -30,6 +30,7 @@ In the menu bar, tap a tab twice to go to that workspace, or tap a card or the p
 
 - In Table, tap or click a workspace's tab. Sliding your finger along the tabs previews each one.
 - Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> + <kbd>Left</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> + <kbd>Right</kbd> to go one workspace at a time. Up and Down work the same way.
+- Hold <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> and turn the mouse wheel, or slide two fingers on a touchpad. Each turn goes one workspace: down or right to the next, up or left to the one before.
 - Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>F1</kbd> to <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>F4</kbd>, or <kbd>Ctrl</kbd> + <kbd>F1</kbd> to <kbd>Ctrl</kbd> + <kbd>F4</kbd>, to go straight to workspace 1 to 4.
 
 ## Move a card to another workspace

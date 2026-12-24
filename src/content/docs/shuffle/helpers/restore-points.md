@@ -26,6 +26,17 @@ If the computer's startup menu doesn't list restore points, the Helper tells you
 
 To undo one recent change instead of going back a whole restore point, use [What changed](/shuffle/helpers/undo-a-change/).
 
+## If a restore point can't be made
+
+The change stops before anything is changed, and the Helper tells you why. Choose one:
+
+- **Repair restore points** gets them working again. Then you can go on with the change.
+- **Carry on without one** makes this one change without a restore point. You can't go back from it.
+
+If the drive is too full for a restore point, [free up some space](/apps/devices-and-files/free-up-space/) first. If you started the computer from a restore point, restart it as usual, then try again.
+
+Some computers don't take restore points at all, because of how their drive is set up. The Helpers don't stop to ask there. They tell you that none is made.
+
 ## Clear old ones
 
 A button such as **Clear 4 older ones** deletes the older restore points to free up space. To delete one, select it and tap **Delete**. The Helper always asks first, and asks for your password.

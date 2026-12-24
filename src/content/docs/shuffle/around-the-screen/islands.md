@@ -29,11 +29,13 @@ When there isn't room for every island, the extra ones go into a round **bubble*
 
 ## Notes, Layouts and Show desktop
 
-Three islands are always there, because they are shortcuts rather than updates.
+Three buttons are always there, because they are shortcuts rather than updates. They wait in the bottom-right corner of the screen, behind a small arrow. Move the pointer into the corner, or tap the arrow, and they slide out.
 
-- **Notes.** Tap the **+** to open the [quick note](/shuffle/notes/notes/), ready to type. A note you pin in Notes shows here too, and tapping it opens it. When the window in front has [notes attached](/shuffle/notes/window-notes/), a dot shows on the island. Tap it to see those notes.
-- **Layouts.** The disc opens your saved [Layouts](/shuffle/cards-and-workspaces/layouts/). Tap **Open** beside one to open it, or **Save what's open** to save what's on screen now as a new Layout. Tap a saved Layout anywhere except its **Open** button for **Pin to dock** and **Remove**. This island only shows when you have a Layout that fits the displays you have connected.
-- **Show desktop.** Tap the disc to move every window out of the way and see the desktop. The disc stays lit while the desktop shows. Tap it again, or bring any window to the front, and everything comes back.
+You can also press the arrow, slide along the buttons and let go on the one you want.
+
+- **Notes.** Tap the **+** to open the [quick note](/shuffle/notes/notes/), ready to type. A note you pin in Notes shows as an island beside the dock, and tapping it opens it. When the window in front has [notes attached](/shuffle/notes/window-notes/), a dot shows on the Notes island. Tap it to see those notes.
+- **Layouts.** The disc opens your saved [Layouts](/shuffle/cards-and-workspaces/layouts/). Tap **Open** beside one to open it, or **Save what's open** to save what's on screen now as a new Layout. Tap a saved Layout anywhere except its **Open** button for **Pin to dock** and **Remove**. This button only shows when you have a Layout that fits the displays you have connected.
+- **Show desktop.** Tap the disc to move every window out of the way and see the desktop. The arrow is lit while the desktop shows. Tap it again, or bring any window to the front, and everything comes back.
 
 ## Change which islands show
 
@@ -42,4 +44,4 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> 
 - **Islands**, **Show** or **Hide**, turns them all on or off. When they're hidden, only Search's dot is left.
 - **Notes island**, **Layouts island** and **Show desktop island** show or hide those three. Drag them to reorder them. Notes always stays last.
 - **Island style** chooses **In a pill** or **On the panel**. **Spacing** sets how far apart they are.
-- **Islands show** chooses **Everything**, **Music only** or **All but music**. **Island position** chooses where they go. If your panels have Search's dot in two places, you'll see **Music on the left of the dock, the rest on the right** there instead.
+- **Islands show** chooses **Everything**, **Music only** or **All but music**. **Island position** chooses where they go. If your panels have Search's dot in two places, you'll see a line there that says where the islands go instead.

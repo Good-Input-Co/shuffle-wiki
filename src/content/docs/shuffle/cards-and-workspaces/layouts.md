@@ -22,6 +22,8 @@ A **Layout** saves the apps open on a workspace and where each one was. When you
 - Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type the Layout's name, and tap or click **Open** beside it.
 - Or open the Layouts list as above, and tap **Open** beside the Layout.
 
+If the Layout brings windows over from other workspaces, an [island](/shuffle/around-the-screen/islands/) tells you, such as **Moved 3 windows here**. For one minute, **Put back** on the island returns them to where they were. Windows you've closed or moved yourself since then stay as they are.
+
 ## Pin a Layout to the Actions Panel
 
 In the Layouts list, tap the Layout's name (not its **Open** button), then tap **Pin to dock**. Tap its picture on the Actions Panel to open it. To remove it from the panel, touch and hold it, or right-click it, and choose **Unpin**. The Layout stays saved.

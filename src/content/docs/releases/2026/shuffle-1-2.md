@@ -41,13 +41,13 @@ The tablet shows one card at a time, a 28-inch monitor two, an ultrawide three o
 
 **Cards.** Spread lays out the whole Board, minimized apps included, with the same keys as the desktop.
 
-Pull down to zoom out, drop a card anywhere along the row, and the Board glides to a whole view. Drag a card within its Stack to change the order.
+Pull down to zoom out, drop a card anywhere along the row, and the Board glides to a whole view. Hold a card in its Stack and pull up or down to change the order.
 
 - Every view rests in the middle at one size, with the same edge of its neighbors on each side
 - Minimized apps show in Spread
 - Pull down to zoom out over the whole Board; let go to come home
 - Cards in the row make room under a card you carry
-- A Stack shows the top of each of its apps; drag one to change the order
+- A Stack shows the top of each of its apps: hold one and pull up or down to change the order, or drag it aside to take it out
 - Arrows move a view at a time, and Stack keys work the same as on the desktop
 
 ## The start page and First Hand
@@ -162,3 +162,12 @@ Drag an app up or down to move it, or onto the dock to take it out. A folder sho
 - **Helpers:** Remote login closes the door again when you turn it off.
 - **Notes:** Pin a note on one computer and it is pinned on your others.
 - **Dock:** Browsing Netflix no longer brings up the music island.
+- **Cards:** Hold Meta and Ctrl and turn the wheel to go to the next workspace.
+- **Cards:** Drag the front app out of a Stack by its title bar, and only that app moves.
+- **Cards:** A saved layout tells you which windows it moved, and Put back returns them.
+- **Cards:** When an app can’t go any narrower, the top bar says so.
+- **Dock:** Drag an icon along the dock to move it or pin it, by touch or mouse.
+- **Dock:** Point at an app in a folder to see its windows.
+- **Dock:** Drag an icon up out of the dock to open the app where you let go.
+- **Helpers:** If a restore point can’t be made, a change stops and asks you first.
+- **Search:** The file picker opens at a better size on a monitor.
