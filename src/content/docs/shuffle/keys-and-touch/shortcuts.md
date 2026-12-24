@@ -29,6 +29,7 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>/</kbd> 
 | Turn Cards off or on | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Esc</kbd> |
 | Send this window back to the desktop | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Backspace</kbd> |
 | Close the card in the middle of Spread | <kbd>Delete</kbd> |
+| Show the desktop, or bring your windows back | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>D</kbd> |
 | Go to the next workspace in that direction | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> + an arrow key, or hold <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> and turn the mouse wheel |
 | Send the card and its Stack to the next workspace | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Left</kbd> or <kbd>Right</kbd> |
 | Workspace 1 to 4 | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>F1</kbd> to <kbd>F4</kbd>, or <kbd>Ctrl</kbd> + <kbd>F1</kbd> to <kbd>F4</kbd> |
