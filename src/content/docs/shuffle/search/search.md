@@ -52,7 +52,7 @@ Touch and hold an app, or right-click it, for a menu with **Uninstall…**. Noth
 
 The row along the top of Search has its **modes**: [Apps](/shuffle/search/apps/), [Files](/shuffle/search/files/), [Notes](/shuffle/notes/notes/), [People](/shuffle/search/people/) and [Ask](/shuffle/search/ask/). Tap one to go straight to it. The dot at the start of the row brings you back to Search's first screen, keeping what you typed.
 
-You can also open a mode from the dot on the Actions Panel. Press the dot and slide toward the islands. The modes show beside it. Let go on one to open it full screen. Press and hold the dot to see them before you choose.
+You can also open a mode from the dot on the Actions Panel. Press the dot and slide toward the islands. The modes show beside it. Let go on one to open it in a window of its own, beside the card you're using if there's room. If its window is already open, it comes forward. To open nothing, slide back to the dot and let go.
 
 ## Search the web
 

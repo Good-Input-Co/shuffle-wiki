@@ -17,7 +17,7 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search,
 - **Space:** how much space is left on the disk. If it's low, you can open [Free up space](/apps/devices-and-files/free-up-space/).
 - **Updates:** whether updates are waiting. You can open [Check for updates](/shuffle/helpers/check-for-updates/).
 - **Services:** whether everything that runs in the background has started.
-- **Restore points:** whether [restore points](/shuffle/helpers/restore-points/) are being made, and how old the newest one is.
+- **Restore points:** whether [restore points](/shuffle/helpers/restore-points/) are being made, and how old the newest one is. If one couldn't be made, **Repair them** gets them working again.
 - **Drive:** whether the drive has a problem or is wearing out.
 - **Battery,** on a laptop or tablet: how much of its original capacity is left, and any battery faults.
 - **Crashes:** apps that crashed this week.

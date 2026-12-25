@@ -6,7 +6,7 @@ sidebar:
   order: 6
 ---
 
-A **Layout** saves the apps open on a workspace and where each one was. When you open it later, it starts any apps that aren't running and moves the rest back into place. It never closes anything.
+A **Layout** saves the apps open on a workspace and where each one was. When you open it later, it starts any apps that aren't running and moves the rest back into place. It never closes anything. If you saved a Layout before Shuffle 1.2, save it once more, so it also keeps second windows of one app and the cards that were out of view.
 
 ## Save a Layout
 
@@ -21,6 +21,8 @@ A **Layout** saves the apps open on a workspace and where each one was. When you
 
 - Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type the Layout's name, and tap or click **Open** beside it.
 - Or open the Layouts list as above, and tap **Open** beside the Layout.
+
+If the Layout brings windows over from other workspaces, an [island](/shuffle/around-the-screen/islands/) tells you, such as **Moved 3 windows here**. For one minute, **Put back** on the island returns them to where they were. Windows you've closed or moved yourself since then stay as they are.
 
 ## Pin a Layout to the Actions Panel
 

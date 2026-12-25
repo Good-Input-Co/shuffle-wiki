@@ -1,7 +1,7 @@
 ---
-title: "Find the version, the tour and a problem report"
-description: "Press Meta + I and choose About. It has your version, the tour, a problem report and Turn off."
-keywords: "about version installed tour tips problem report bug report save report fix the workspace after update troubleshooting turn off shuffle set up"
+title: "Find the version, the Start page and a problem report"
+description: "Press Meta + I and choose About. It has your version, the Start page, a problem report and Turn off."
+keywords: "about version installed start page tour first hand tips problem report bug report save report fix the workspace after update troubleshooting turn off shuffle set up"
 sidebar:
   order: 6
 ---
@@ -12,10 +12,10 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> 
 
 The top shows Shuffle's version. **Installed** lists the version of each part.
 
-## The tour and tips
+## The Start page and tips
 
-- **Take the tour** opens eight short pages on where things are in Shuffle.
-- **More tips** opens step-by-step lessons on the Actions Panel, Search, shortcuts and more.
+- **Start page** has your look, panels and apps in one place, and the tour. Tap **Open**.
+- **More tips** opens step-by-step lessons on the dock, Search, shortcuts and more.
 
 ## Save a problem report
 

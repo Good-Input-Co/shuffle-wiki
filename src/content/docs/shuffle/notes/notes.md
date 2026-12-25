@@ -1,6 +1,6 @@
 ---
 title: "Write and find notes"
-description: "Press Meta to open Search and tap Notes, or tap the + on the Notes island."
+description: "Press Meta to open Search and tap Notes, or tap the + in the corner of the screen."
 keywords: "notes note notepad sticky memo write jot checklist todo list tuck away find search notes colour color pin remove delete undo copy gooseberry"
 sidebar:
   order: 1
@@ -12,7 +12,7 @@ Shuffle has a notes app built in. Notes save on this computer as you type, so yo
 
 There are three ways to start one:
 
-- Tap or click the **+** on the Notes island, beside the dock on the Actions Panel. The quick note opens, ready to type.
+- Move the pointer into the bottom-right corner of the screen, or tap the small arrow there, then tap or click the **+**. The quick note opens, ready to type.
 - Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search, type **note:** and your words, such as **note: milk**, and press <kbd>Enter</kbd>.
 - Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search, tap or click **Notes** in the row along its top, then tap **New note** in the corner.
 
@@ -24,7 +24,7 @@ The quick note stays on screen while you work in other windows, so you can read,
 
 - Tap another window to work in it. The note stays where it is, and what you type goes to that window.
 - Tap the note to write in it again.
-- To close it, tap its close button or press <kbd>Esc</kbd>. Tapping **+** on the Notes island again while you write does the same.
+- To close it, tap its close button or press <kbd>Esc</kbd>. Tapping **+** again while you write does the same.
 - **Open as Card**, beside the close button, moves the note into a separate window beside your apps, named after its first line. **Back to quick note**, at the top right of the card, turns it back into a quick note.
 
 ## See and find your notes

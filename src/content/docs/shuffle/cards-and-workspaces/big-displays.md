@@ -1,63 +1,49 @@
 ---
 title: "Cards on a big display"
-description: "On a big monitor, the cards you open go side by side and share the screen."
-keywords: "big monitor large screen ultrawide 4k desktop monitor tiling auto layout columns connected side by side panes quarters grid"
+description: "A big monitor shows two or more cards side by side. Shuffle measures the display and fits what it has room for."
+keywords: "big monitor large screen ultrawide 4k desktop monitor upright portrait tiling auto layout columns connected side by side panes quarters grid snap"
 sidebar:
   order: 9
 ---
 
-On a big display, Shuffle shows cards **side by side** instead of one at a time. Each card gets a **pane**, a part of the screen, and the panes share the screen.
+Your cards stand in one row, and each display shows as many as it has room for. A 28-inch monitor shows two side by side, and an ultrawide shows three or four. A display turned upright shows them one above the other.
 
-To choose this for a display, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings**, choose **Workspace**, then **Spread**, and set what that display shows: **Automatically**, **One card at a time** or **Side by side**.
+## Open and move between cards
 
-## How cards fill the screen
+- A new app opens beside the card you're using. If there's no room, the row moves along, and the cards out of view stay in it.
+- To move along the row, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> and an arrow key, or hold <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> and turn the mouse wheel.
+- To see every card at once, open [Spread](/shuffle/cards-and-workspaces/spread/).
 
-- The first card fills the display.
-- A second card goes beside it, and each gets half the screen.
-- A third goes under whichever half has fewer cards, so the screen never splits into thin strips.
-- When there's no more room, the pane you used least recently moves to Spread.
-
-Tapping a card in [Spread](/shuffle/cards-and-workspaces/spread/) adds it beside the card you're using. <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>B</kbd> puts every card into a pane at once.
+To have each app open full size instead, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings**, choose **Workspace**, then **Spread**, and set **New apps open** to **Single**. With more than one display, there is a choice for each.
 
 ## Put a window where you want it
 
-Drag a window by its title bar to an edge of the display.
+Drag a window by its title bar over another card. Marks show the places it can go. Rest over one, and it fills with colour and the other cards make room.
 
-- **The middle of a side edge:** it takes a column on that side, full height.
-- **The lower part of a side edge:** it goes under the pane on that side.
-- **The upper part of a side edge:** it goes over the pane on that side.
+- **The left or right side of a card:** it goes beside that card.
+- **The top or bottom of a card:** it goes above or below it.
+- **The middle of a card:** let go at once to swap the two. Rest there until the card takes it, and they become a [Stack](/shuffle/cards-and-workspaces/stacks/).
+- **The left or right edge of the display:** hold it there and the row moves along.
 
-Hold the window still over a spot and the panes move aside to show the space it will take before you let go. While you drag on a monitor, turn the mouse wheel to change its width. Turning slowly stops at common widths.
+While you hold a card, turn the mouse wheel to make it narrower or wider. You can drag a window in from another display the same way.
 
-When a window you dragged leaves empty space beside it, Shuffle shows pictures of your other cards there. Click one to fill the space, or press <kbd>Esc</kbd> to leave it empty.
+## Change the sizes
 
-## Drag from another display
+Drag the line between two cards. <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>B</kbd> makes the cards you see even again.
 
-Drag a window from another display onto a pane, and hold it where you want it:
-
-- **On the pane's middle:** it joins that pane's [Stack](/shuffle/cards-and-workspaces/stacks/).
-- **On its top or bottom:** it goes above or below it, in that column.
-- **On its side:** it starts a new column there.
+A card alone on a monitor resizes like a window. Drag any edge or corner. It pauses at halves, thirds and quarters. Drop the card at a side of the display for half of it, or near a corner for a quarter.
 
 ## Keys
 
 | Press | What happens |
 | --- | --- |
-| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> and an arrow key | Moves to the pane that way, or past the edge to the next display. |
-| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Left</kbd> or <kbd>Right</kbd> | Swaps the pane with the one beside it, moves it into empty space there, or moves it to the next display. |
-| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>[</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>]</kbd> | Moves the pane's divider. |
-| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Up</kbd> | Makes the pane fill the screen. The rest of the layout stays in Spread. A single card first moves up through the corner positions, then fills the screen. |
-| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Down</kbd> | Puts a full-screen pane back where it was. A single card moves back down through the corner positions. |
-| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>U</kbd> | Takes a pane out of its Stack and gives it a separate pane. |
-| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> | Stacks the pane onto the pane you used before it. |
-| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Tab</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd> | Goes through the cards in the pane's Stack. |
-
-## Change the sizes
-
-Drag the line between two panes. Where lines meet, drag the crossing to change both at once.
-
-A single card on a monitor resizes like a window. Drag any edge or corner, and it stays at that size and place. Turning the mouse wheel while you drag a card also resizes it.
-
-## Stacks in a pane
-
-A pane can hold a Stack. Hold a pane's title bar and drag up, or turn the mouse wheel, to see the title bars of every card in its Stack. Let go to choose one. On a touchscreen, swipe along the bottom edge to go through them.
+| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> and an arrow key | Goes to the card that way, or past the end to the next display. |
+| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Left</kbd> or <kbd>Right</kbd> | Swaps the card with the one that way, or sends it to the next display. |
+| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + an arrow key, on a card alone | Moves it to a half or a quarter of the display. |
+| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Up</kbd> or <kbd>Down</kbd> | Makes a card that shares its view a full card, or puts it back. |
+| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>B</kbd> | Puts the card beside the next one, or takes them apart. |
+| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>B</kbd> | Makes the cards you see even. |
+| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>[</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>]</kbd> | Moves the line between two cards. |
+| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> | Stacks the card onto the one you used before it. |
+| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>U</kbd> | Takes the card out of its Stack. |
+| <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Tab</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd> | Goes through the cards in its Stack. |

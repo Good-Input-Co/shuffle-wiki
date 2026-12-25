@@ -16,6 +16,8 @@ sidebar:
 
 Before anything is installed, it makes a **restore point**, so you can put the computer back the way it was. See [Restore points](/shuffle/helpers/restore-points/).
 
+If it can't make one, the update stops and nothing is installed. Choose **Repair restore points** or **Carry on without one**. See [If a restore point can't be made](/shuffle/helpers/restore-points/#if-a-restore-point-cant-be-made). A computer that doesn't take restore points updates without one.
+
 ## What it checks first
 
 Check for updates stops or warns you before it starts if:
@@ -43,7 +45,7 @@ It tells you whether you need to restart:
 - **Restart to finish** means some updates finish when the computer restarts.
 - **Nothing needs a restart** means you can keep working.
 
-It also tells you the name of the restore point it made, in case anything seems wrong. Some Shuffle updates finish when you sign out and back in. The top of the screen tells you when.
+If it made a restore point, it also tells you its name, in case anything seems wrong. Some Shuffle updates finish when you sign out and back in. The top of the screen tells you when.
 
 ## Without the Helper
 

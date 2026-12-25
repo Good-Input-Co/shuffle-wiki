@@ -37,4 +37,4 @@ The first page of Settings lists **Recently changed**: each change you made in S
 
 **This Computer** has the rest of the computer's settings: **Wi-Fi and network**, **Bluetooth**, **Sound**, **Screens**, **Power and battery**, **Accessibility**, **Keyboard, mouse and touch**, **Shortcuts**, **Devices**, **Apps and files**, **People and accounts**, **Date, region and language** and **Privacy and security**.
 
-At the end, **Expert** opens KDE's settings for anything Shuffle doesn't show, such as **Window rules** and **Desktop effects**. **Open KDE System Settings**, under **Repair**, opens KDE's full settings app, for fixing things. **About** has the version, the tour, a problem report and **Turn off**. See [About this Shuffle](/shuffle/settings/about/).
+At the end, **Expert** opens KDE's settings for anything Shuffle doesn't show, such as **Window rules** and **Desktop effects**. **Open KDE System Settings**, under **Repair**, opens KDE's full settings app, for fixing things. **About** has the version, the Start page, a problem report and **Turn off**. See [About this Shuffle](/shuffle/settings/about/).

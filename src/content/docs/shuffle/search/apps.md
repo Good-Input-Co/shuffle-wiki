@@ -26,11 +26,10 @@ Type to filter the list by name. Tap or click an app to open it, or to bring it 
 
 ## Folders
 
-A folder looks like a paper folder that matches the type of apps inside, such as a green one for games or a gold one with a briefcase for office apps. If the apps are of different types, the folder is plain.
+A folder shows the first four apps inside it. To change how folders look, here and on the dock, use **Folder look** in Settings. See [the bottom panel](/shuffle/settings/panel-contents/#the-bottom-panel).
 
 Touch and hold a folder, or right-click it, for its menu:
 
-- **Nine styles:** tap one to change how the folder looks.
 - **Rename:** type the new name, then press <kbd>Enter</kbd> or tap elsewhere. <kbd>Esc</kbd> keeps the old name.
 - **Remove folder:** puts its apps back in Apps.
 

@@ -1,7 +1,7 @@
 ---
 title: "Use Shuffle with monitors"
 description: "Arrange your displays in Screens, then move cards between them. Big monitors keep cards side by side."
-keywords: "desktop pc monitor monitors external display second screen two screens multiple displays arrange resolution scale refresh rate hdr adaptive sync main screen zones big display"
+keywords: "desktop pc monitor monitors external display second screen two screens multiple displays arrange resolution scale refresh rate hdr adaptive sync main screen big display"
 sidebar:
   order: 3
 ---
@@ -22,11 +22,11 @@ On a monitor, both panels stay on screen unless you change that under **Monitors
 
 ## Cards on several displays
 
-Each display has its own Spread and cards. To move a card to another display, see [Use cards on more than one display](/shuffle/cards-and-workspaces/several-displays/). When you unplug a display, its cards move to the display you choose with **Where cards go** in **Settings**, under **Workspace**, then **Spread**. By default, that's the touchscreen, or else the largest display.
+Each display has its own Spread and cards. To move a card to another display, see [Use cards on more than one display](/shuffle/cards-and-workspaces/several-displays/). When you unplug a display, its cards move to the display you choose with **Where cards go** in **Settings**, under **Workspace**, then **Spread**. By default, that's the touchscreen, or else the largest display. Plug the display back in and the cards you didn't move go back to it.
 
 ## A big monitor
 
-On a big display, cards you open go side by side instead of filling the screen. You can also divide a monitor into [zones](/shuffle/cards-and-workspaces/zones/). See [Cards on a big display](/shuffle/cards-and-workspaces/big-displays/).
+On a big display, cards you open go side by side instead of filling the screen. The display shows as many as it has room for. See [Cards on a big display](/shuffle/cards-and-workspaces/big-displays/).
 
 ## Keys to remember
 

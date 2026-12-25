@@ -36,7 +36,7 @@ In **Settings**, choose **Screens**. **Rotate automatically** rotates the screen
 
 ## One card at a time
 
-On a small screen, a card you open fills the screen, and Spread shows one card at a time. To keep cards side by side instead, open **Settings**, choose **Workspace**, then **Spread**, and set **The screen shows** to **Side by side**.
+On a small screen, each app you open fills the screen. To have new apps open beside the one you're using instead, open **Settings**, choose **Workspace**, then **Spread**, and set **New apps open** to **Side by side**. You can also [put two apps side by side](/shuffle/cards-and-workspaces/side-by-side/) yourself at any time.
 
 ## With a monitor plugged in
 

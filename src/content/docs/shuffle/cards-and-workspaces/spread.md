@@ -6,7 +6,7 @@ sidebar:
   order: 2
 ---
 
-**Spread** shows all your cards in a row, so you can see what's open and pick one.
+**Spread** shows all your cards in a row, minimized ones too, so you can see what's open and pick one.
 
 ## Open and close Spread
 
@@ -23,5 +23,6 @@ sidebar:
 - **Close an app:** flick its card up. If the app asks before closing, it comes to the front so you can answer.
 - **Search:** start typing. Search opens with what you typed.
 - **Move a card:** hold it until it lifts, then drop it in a gap between two other cards.
+- **See more of the row:** while you hold a card, pull it down. Or press <kbd>-</kbd> and <kbd>=</kbd> to make the cards smaller or larger.
 - **Move a card to another screen:** hold it, then drop it on the other screen.
 - **Stack two cards:** hold one until it lifts, then drop it on another card. See [Stack cards together](/shuffle/cards-and-workspaces/stacks/).
