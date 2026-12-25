@@ -15,4 +15,4 @@ When you set up Shuffle, Files becomes the computer's file manager. Whenever ano
 
 Network shares still open in **Dolphin**, KDE's file manager, which stays installed.
 
-If <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd> opens Dolphin instead of Files, that shortcut is set for Dolphin. Open **System Settings**, choose **Shortcuts**, find **Dolphin**, and clear its <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd>. After that, <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd> opens Files.
+If <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd> opens Dolphin instead of Files, that shortcut is set for Dolphin. Open **Settings**, choose **Shortcuts**, and type **Dolphin** in the box at the top. Tap **Open Dolphin**, then **Remove** beside <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd>. After that, <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd> opens Files.
