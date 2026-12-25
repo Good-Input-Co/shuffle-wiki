@@ -24,5 +24,5 @@ A panel that doesn't always show leaves the full height of the screen to your ap
 
 ## For both panels
 
-- **Context Panel on** chooses **Every screen**, which gives each screen a top bar and clock, or **Main screen only**. Notifications show on the main screen either way. Change which screen is main in **Screens**.
+- **Context Panel on** chooses **Every display**, which gives each screen a top bar and clock, or **Main display only**. Notifications show on the main screen either way. Change which screen is main in **Screens**.
 - **Edge look** chooses how a panel looks where it meets your apps. **Fade** is always faded. **Full** is always solid black. **Automatic** is faded, and turns solid black when a window touches the panel.
