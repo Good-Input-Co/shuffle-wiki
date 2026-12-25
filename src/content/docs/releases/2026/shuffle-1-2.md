@@ -158,19 +158,19 @@ Drag an app up or down to move it, or onto the dock to take it out. A folder sho
 
 ## Smaller changes
 
-- **Status:** One bad calendar event can no longer freeze the top bar.
-- **Helpers:** Remote login closes the door again when you turn it off.
-- **Notes:** Pin a note on one computer and it is pinned on your others.
-- **Dock:** Browsing Netflix no longer brings up the music island.
 - **Cards:** Hold Meta and Ctrl and turn the wheel to go to the next workspace.
 - **Cards:** Drag the front app out of a Stack by its title bar, and only that app moves.
 - **Cards:** A saved layout tells you which windows it moved, and Put back returns them.
 - **Cards:** When an app can’t go any narrower, the top bar says so.
 - **Cards:** Sign in, and the apps that open again go back to the display and workspace you left them on.
+- **Search:** The file picker opens at a better size on a monitor.
+- **Status:** One bad calendar event can no longer freeze the top bar.
 - **Settings:** Settings, Files and Notes have one bar along the top, with search in it. Press the icon in it for the window menu.
 - **Settings:** Set up shows your desktop before and after, and you pick the apps to bring along.
+- **Helpers:** If a restore point can’t be made, a change stops and asks you first.
+- **Helpers:** Remote login closes the door again when you turn it off.
+- **Notes:** Pin a note on one computer and it is pinned on your others.
 - **Dock:** Drag an icon along the dock to move it or pin it, by touch or mouse.
 - **Dock:** Point at an app in a folder to see its windows.
 - **Dock:** Drag an icon up out of the dock to open the app where you let go.
-- **Helpers:** If a restore point can’t be made, a change stops and asks you first.
-- **Search:** The file picker opens at a better size on a monitor.
+- **Dock:** Browsing Netflix no longer brings up the music island.
