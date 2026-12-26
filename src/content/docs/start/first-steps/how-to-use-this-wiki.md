@@ -6,7 +6,7 @@ sidebar:
   order: 0
 ---
 
-This wiki explains how to use Shuffle, one task per page. Each page starts with the short answer in grey under its title, so you can often stop reading there.
+This wiki explains how to use Shuffle, one task per page. Each page starts with the short answer under its title, so you can often stop reading there.
 
 ## Find a page
 
@@ -22,12 +22,12 @@ On a narrow screen, the list on the left moves into the menu button at the top r
 - **Keys** look like this: <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>S</kbd>. Press them together. **Meta** is the key with the Windows logo on most keyboards, and every Meta on this wiki links to [Keys and the Meta key](/start/first-steps/meta-key/).
 - **Touch and the mouse** are given together where they work the same way, as in "tap or click". Where they differ, the page gives each one.
 - **Names in bold**, such as **Settings** or **Free up space**, are what you see on the screen. Type them into Search to open them.
-- **Grey boxes** hold a line to paste into Konsole, the app for typing commands. [Paste a line into Konsole](/apps/devices-and-files/konsole/) shows how. Each box holds one line. Paste it, press <kbd>Enter</kbd>, and wait for it to finish before the next one.
-- **Coloured boxes** hold a note or a warning worth reading before you start.
+- **Boxes marked Konsole** hold a line to paste into Konsole, the app for typing commands. [Paste a line into Konsole](/apps/devices-and-files/konsole/) shows how. Each box holds one line. Paste it, press <kbd>Enter</kbd>, and wait for it to finish before the next one.
+- **Shaded boxes** are notes and warnings. Read them before you start.
 
 ## When something is wrong
 
-Start at [Something is not right](/shuffle/when-something-goes-wrong/something-is-not-right/). It lists problems by what you see, and points to the page that fixes each one.
+Start at [Fix a problem](/shuffle/when-something-goes-wrong/something-is-not-right/). It lists problems by what you see, and points to the page that fixes each one.
 
 ## Keep up with changes
 

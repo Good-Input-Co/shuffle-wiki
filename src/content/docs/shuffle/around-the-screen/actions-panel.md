@@ -6,12 +6,12 @@ sidebar:
   order: 2
 ---
 
-The bar along the bottom of the screen is the **Actions Panel**, also called the dock. From left to right, it has the [islands](/shuffle/around-the-screen/islands/), the dot that opens Search, buttons for Spread, Table and the on-screen keyboard, and your apps and folders. A small arrow in the corner holds **Show desktop**, **Layouts** and the quick note.
+The bar along the bottom of the screen is the **Actions Panel**. The row of apps and folders in it is the **dock**. From left to right, it has the [islands](/shuffle/around-the-screen/islands/), the dot that opens Search, buttons for Spread, Table and the on-screen keyboard, and your apps and folders. A small arrow in the corner holds **Show desktop**, **Layouts** and the quick note.
 
 ## Use an app's icon
 
 - **Tap or click** an app to bring it forward, or start it. Tap the app in front to minimize it.
-- **Touch and hold, or right-click,** an app to open its menu: its windows, **New window**, the workspaces, and **Close all**.
+- **Touch and hold, or right-click,** an app to open its menu. It has the app's windows, **New window**, files you used lately in that app, and **Close all** when more than one window is open. The pin at the top of the menu keeps the app on the dock or takes it off.
 - **Middle-click**, or <kbd>Shift</kbd> + click, opens a new window.
 - <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>1</kbd> to <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>9</kbd> open the first nine apps and folders, counted from the left.
 - **Drag an icon up, out of the dock,** to open the app where you let go. An outline shows where it will go. If the app is already open, another window opens there, if the app can have more than one. <kbd>Esc</kbd> puts the icon back.
@@ -21,11 +21,12 @@ The bar along the bottom of the screen is the **Actions Panel**, also called the
 ## Arrange it
 
 - **Reorder:** drag an icon sideways. With a finger, rest on the icon for a moment first.
-- **Pin an app:** press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>G</kbd> to open Apps, touch and hold the app, or right-click it, and choose **Pin to dock**. Or drag it from Apps onto the panel.
+- **Pin an app that's open:** touch and hold its icon on the dock, or right-click it, and tap the pin at the top of the menu.
+- **Pin any other app:** press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>G</kbd> to open Apps, touch and hold the app, or right-click it, and choose **Pin to dock**. Or drag it from Apps onto the panel.
 - **Make a folder:** drag one icon onto the middle of another, hold it there a moment, then let go. Tap or click the folder to open it.
 - **Arrange a folder:** open it, then drag an app up or down to change the order, or down onto the dock to take it out. Let go of it over the screen instead, and the app opens there and stays in the folder.
 - **Rename a folder:** touch and hold it, or right-click it. Type a name, pick an icon if you like, and tap **Done**. **Ungroup** puts its apps back on the dock.
-- **Unpin an app:** press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>G</kbd> to open Apps, touch and hold the app, or right-click it, and choose **Unpin from dock**.
+- **Unpin an app:** touch and hold its icon on the dock, or right-click it, and tap the pin at the top of the menu. In Apps, the same choice is **Unpin from dock**.
 
 ## Change it
 

@@ -21,7 +21,7 @@ Tap or click the bell, or the ticker. **Notifications & Events** opens with all 
 
 ## Clear one from the ticker without opening it
 
-Flick the ticker sideways. The notification stays unread in the list, and the next one shows. The bell shows how many are unread, then a tick until you open the list. If you let go before the end of the swipe, it springs back.
+Flick the ticker sideways. The notification stays unread in the list, and the next one shows. The bell shows how many are unread, then a check mark until you open the list. If you let go before the end of the swipe, it springs back.
 
 To see the latest one again, hover over the bell, or flick sideways over the empty ticker.
 

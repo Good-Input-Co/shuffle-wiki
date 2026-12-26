@@ -8,7 +8,7 @@ sidebar:
 
 ## With a cable
 
-Plug it in. That's all. Most Xbox, PlayStation and Switch Pro controllers work straight away.
+Plug it in. Most Xbox, PlayStation and Switch Pro controllers work straight away.
 
 ## Wireless
 
@@ -18,8 +18,10 @@ Plug it in. That's all. Most Xbox, PlayStation and Switch Pro controllers work s
 
 Next time, turn the controller on and it connects automatically.
 
+A controller that doesn't show? See [Connect a Bluetooth device](/apps/devices-and-files/bluetooth/).
+
 ## Play
 
 Open your game. Steam sets up most controllers automatically. See [Install Steam](/apps/games/steam/).
 
-The first time you connect a new controller, a message along the top of the screen offers to open its setup page. See [When Helpers speak up](/shuffle/helpers/when-helpers-speak-up/).
+The first time you connect a new controller, a message along the top of the screen offers to open its setup page. See [Messages from Helpers](/shuffle/helpers/when-helpers-speak-up/).

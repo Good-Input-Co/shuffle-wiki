@@ -23,7 +23,7 @@ With the keyboard, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></k
 ## Switch cards in a Stack
 
 - Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Tab</kbd> for the next card in the Stack, or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd> for the one before.
-- Along the top of the screen, after the workspace's name, each card in the Stack has a tab. Tap or click a tab to bring that card to the front.
+- Along the top of the screen, after the workspace's house or number, each card in the Stack has a tab. Tap or click a tab to bring that card to the front.
 - Tap or click the highlighted tab, the card in front, to open a list of every card in the Stack. <kbd>Esc</kbd> closes the list.
 - In Spread, turn the mouse wheel over the Stack, press <kbd>Up</kbd> or <kbd>Down</kbd>, or tap a card showing behind the front one.
 

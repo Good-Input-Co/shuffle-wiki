@@ -23,7 +23,7 @@ Under **Help**, tap **Save report**. Shuffle saves a file in your **Downloads** 
 
 ## Turn the Workspace off
 
-Under **Shuffle Workspace**, tap **Turn off** beside **On**. Windows then open and move the way they do in plain Plasma. Spread, Bento and the Workspace swipes stop working until you turn it back on here. See [Turn Cards off](/shuffle/cards-and-workspaces/plasma-desktop/).
+**Shuffle Workspace** is the name Settings uses for Cards. Under it, tap **Turn off** beside **On**. Windows then open and move the way they do in plain Plasma. Spread, Bento and the Workspace swipes stop working until you turn it back on here. See [Turn Cards off](/shuffle/cards-and-workspaces/plasma-desktop/).
 
 ## Turn Shuffle off
 

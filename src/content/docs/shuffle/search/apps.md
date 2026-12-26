@@ -45,5 +45,5 @@ Touch and hold an app, or right-click it. Its menu has:
 - **Hide**, to remove it from Apps and your recent apps. Search still finds it. To see hidden apps, tap the eye inside the search field. They show dimmed, and you can unhide one from its menu.
 - **The app's actions**, such as opening a new window.
 - **Edit Application…**, to change the app's name, icon or command. This opens KDE's menu editor.
-
-To uninstall an app, open Search with <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type its name, then touch and hold it in the results, or right-click it, and choose **Uninstall…**. Nothing is removed until you confirm.
+- **About this app**, to see where the app came from, its version, its size and what updates it.
+- **Uninstall…**, to remove the app from the computer. Nothing is removed until you confirm. Not every app offers this.

@@ -14,5 +14,5 @@ Microsoft Office doesn't install here. ONLYOFFICE opens and saves Office files a
 3. Now double-click any Word, Excel or PowerPoint file in **Files** (<kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd>), and it opens in ONLYOFFICE.
 
 :::note
-LibreOffice, also in Discover, is the other choice.
+LibreOffice, also in Discover, is the other choice. To use Microsoft's own apps in a browser, see [Use Microsoft 365](/apps/everyday-apps/microsoft-365/). For PDFs, see [PDF files](/apps/everyday-apps/pdf/).
 :::

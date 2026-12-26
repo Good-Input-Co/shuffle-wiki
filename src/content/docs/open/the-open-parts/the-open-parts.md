@@ -1,6 +1,6 @@
 ---
 title: The open parts of Shuffle
-description: Six parts of Shuffle are open source. Anyone can read, change, build and run them.
+description: Seven parts of Shuffle are open source. Anyone can read, change, build and run them.
 keywords: open source github code kadunce tettegouche temperance gooseberry split rock helpers keyboard gpl license free
 sidebar:
   order: 1
@@ -16,9 +16,10 @@ You don't need a Shuffle key to use them. Each one is a separate project on GitH
 | <span class="part-name"><img class="part-icon" src="/parts/notes.svg" alt="" width="32" height="32" /><span>Notes</span></span> | [Gooseberry](https://github.com/Good-Input-Co/gooseberry) | Notes on the desktop |
 | <span class="part-name"><img class="part-icon" src="/parts/keyboard.svg" alt="" width="32" height="32" /><span>Shuffle Keyboard</span></span> | [shuffle-keyboard](https://github.com/Good-Input-Co/shuffle-keyboard) | The on-screen keyboard |
 | <span class="part-name"><img class="part-icon" src="/parts/helpers.svg" alt="" width="32" height="32" /><span>Helpers</span></span> | [Split Rock](https://github.com/Good-Input-Co/split-rock) | Helps keep the computer in good shape: updates, space, health checks and Ask |
+| Output Browser | [Output Browser](https://github.com/Good-Input-Co/output-browser) | A web browser built on Firefox |
 
-Kadunce, Tettegouche, Temperance, Gooseberry and Split Rock are licensed under the GPL, version 2 or later. The Shuffle Keyboard uses KDE's licence, because it's based on KDE's keyboard.
+Kadunce, Tettegouche, Temperance, Gooseberry, Split Rock and Output Browser are licensed under the GPL, version 2 or later. The Shuffle Keyboard uses KDE's license, because it's based on KDE's keyboard.
 
 ## What a Shuffle key adds
 
-A key pays for Shuffle as one maintained desktop. Every part is built and tested together, new Plasma versions are held back until every part works with them, and updates come signed and ready to use. See [Build and run them yourself](/open/the-open-parts/build-yourself/) for what you have to do without one.
+With a Shuffle key you get the whole desktop, ready to install. The parts are built and tested together, new Plasma versions are held back until every part works with them, and updates come signed. See [Build and run them yourself](/open/the-open-parts/build-yourself/) for what you have to do without one.

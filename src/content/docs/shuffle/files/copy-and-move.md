@@ -23,7 +23,7 @@ Drag near the top or bottom of the list to scroll.
 
 ## When a name is already taken
 
-If a file of the same name is already there, Files asks what to do: **Replace**, **Skip**, **Keep both** or **Stop**. For a folder, **Merge** replaces **Replace**. When you copy several files at once, tick **Do the same for the rest** to answer once for all of them. Nothing is replaced unless you choose **Replace**.
+If a file of the same name is already there, Files asks what to do: **Replace**, **Skip**, **Keep both** or **Stop**. For a folder, **Merge** replaces **Replace**. When you copy several files at once, check **Do the same for the rest** to answer once for all of them. Nothing is replaced unless you choose **Replace**.
 
 ## Copy to and from other apps
 

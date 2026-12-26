@@ -14,5 +14,7 @@ sidebar:
 5. Sign in with your Steam account. Your games are in your library, ready to install.
 
 :::note
-Most Windows games on Steam play here too. If one won't start, open its **Properties** in Steam, then **Compatibility**, and tick **Force the use of a specific Steam Play compatibility tool**.
+Most Windows games on Steam play here too. If one won't start, open its **Properties** in Steam, then **Compatibility**, and check **Force the use of a specific Steam Play compatibility tool**.
 :::
+
+For games from other stores, see [Play Epic and GOG games](/apps/games/epic-gog/).

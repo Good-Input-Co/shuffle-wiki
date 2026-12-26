@@ -27,13 +27,13 @@ It makes a [restore point](/shuffle/helpers/restore-points/) first, and writes d
 
 The last row of Free up space opens **Tidy up Downloads**. You can also open it from Search by typing its name. It sorts the files in your **Downloads** folder and on the **Desktop** into groups:
 
-- Installers of apps you already have, and Windows programs. These two are ticked for you.
+- Installers of apps you already have, and Windows programs. These two are checked for you.
 - Duplicate copies.
 - Files you haven't opened in 30 days.
 - Screenshots.
 - The folders there, each with its size.
 
-Tick or untick what you want, then confirm. The ticked files go to the **Trash**, where you can still restore them. Empty the Trash to free up the space for good.
+Check or uncheck what you want, then confirm. The checked files go to the **Trash**, where you can still restore them. Empty the Trash to free up the space for good.
 
 :::note
 Big apps you don't use? See [Remove an app](/apps/getting-apps/remove-app/), or open **Your apps** from Search, which lists the apps you added, biggest first.

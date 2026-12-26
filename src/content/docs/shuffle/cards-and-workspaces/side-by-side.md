@@ -10,7 +10,7 @@ Shuffle can show two or more apps next to each other on one screen. Shuffle call
 
 ## Start
 
-- Drag a window by its title bar over the left or right side of another card. Marks show the places it can go. Rest there a moment, and the place fills with colour and the other card moves aside. Let go.
+- Drag a window by its title bar over the left or right side of another card. Marks show the places it can go. Rest there a moment, and the place fills with color and the other card moves aside. Let go.
 - To put one app above the other, do the same near the top or bottom of the card.
 - Or press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>B</kbd>. The card you're using and the one beside it share the screen. Press it again to take them apart.
 

@@ -1,7 +1,7 @@
 ---
-title: "Something is not right: start here"
+title: "Fix a problem: start here"
 description: "Find what you see in the list below, and follow it to the page that fixes it."
-keywords: "help problem trouble troubleshooting faq fix broken not working issue bug error support wrong stuck"
+keywords: "something is not right help problem trouble troubleshooting faq fix broken not working issue bug error support wrong stuck"
 sidebar:
   order: 0
 ---
@@ -38,6 +38,9 @@ Find what you see, then follow its link. Each page starts with the quickest fix.
 | --- | --- |
 | The disk is nearly full | [Free up space](/apps/devices-and-files/free-up-space/) |
 | A USB drive doesn't show up | [A USB drive doesn't show up](/apps/devices-and-files/usb-drive/) |
+| Wi-Fi doesn't connect | [Connect to Wi-Fi](/apps/devices-and-files/wi-fi/) |
+| Headphones, a mouse or another Bluetooth device won't connect | [Connect a Bluetooth device](/apps/devices-and-files/bluetooth/) |
+| A new drive says it isn't formatted | [Format a new drive](/shuffle/files/format-a-drive/) |
 | The printer isn't there | [Add a printer](/apps/devices-and-files/printer/) |
 | A game controller does nothing | [Use a game controller](/apps/games/controllers/) |
 | You can't find a download | [Find your downloads](/apps/devices-and-files/downloads/) |
@@ -46,4 +49,4 @@ Find what you see, then follow its link. Each page starts with the quickest fix.
 
 Try the [Health check](/shuffle/helpers/health-check/) Helper next. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Health check**, and open it. It checks the computer and shows what needs attention.
 
-To keep a record of the problem, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings**, choose **About**, then **Save a problem report**. It saves your versions and today's system log in one file in your **Downloads** folder. Nothing is sent anywhere.
+To keep a record of the problem, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings**, choose **About**, then tap **Save report** beside **Save a problem report**. It saves your versions and today's system log in one file in your **Downloads** folder. Nothing is sent anywhere.

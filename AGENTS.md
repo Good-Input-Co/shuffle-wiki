@@ -1,7 +1,7 @@
-# Shuffle Wiki — working contract
+# Shuffle Wiki: how to work here
 
 The wiki at wiki.shuffleplasma.com: how to use Shuffle, what changed in every release, and how
-the open parts work. Built with Astro Starlight; published as static files on Cloudflare.
+the open source parts work. Built with Astro Starlight; published as static files on Cloudflare.
 
 ## How it is laid out
 
@@ -21,7 +21,7 @@ answer in one line, shown under the title) and `keywords` (other words people us
 
 ## Writing rules
 
-These come from the product owner and are not open to reinterpretation.
+These come from the product owner. Every page follows them as written.
 
 1. **Every direction is a real way to do it, checked against Shuffle.** Before a step goes in,
    confirm it in the product: keys in `shuffle/docs/INPUT.md`, Settings names in
@@ -36,16 +36,16 @@ These come from the product owner and are not open to reinterpretation.
 5. **Lines to paste go in a Konsole block**, one line per block:
    ```` ```sh frame="terminal" title="Konsole" ````. Link to the Konsole page the first time.
 6. Plain, full sentences. No fragment headings. Words on the screen in **bold**.
-7. Proposed or unreleased things (licensing, inputOS) stay out until the product owner says they
-   can be public.
+7. Leave out anything proposed or not yet released, until the product owner says it can be
+   public. That includes plans for licensing.
 8. Releases list only what reached buyers, in buyers' words, with no repository links, pull
    request numbers or people's names.
 
 ## Who edits
 
-Authorized agents write pages and open a pull request; the product owner approves. Readers suggest
-changes with "Suggest a change to this page", which opens the file on GitHub. There is no open
-editing and no human support.
+Changes come in as pull requests, and the product owner approves each one before it is merged.
+Readers suggest changes with "Suggest a change to this page", which opens the file on GitHub.
+Nobody edits the live site directly, and this repository doesn't answer support questions.
 
 ## Checks
 
@@ -56,7 +56,7 @@ editing and no human support.
 
 Merging into `main` publishes. Cloudflare Workers Builds watches this repository, runs
 `npm run build`, then `npx wrangler deploy`, and the change is live at wiki.shuffleplasma.com
-within a minute or two (product owner's choice, 26 Nov 2026). Nothing to run by hand;
+within a minute or two. There is nothing to run by hand;
 `npm run deploy` does the same from a computer if a publish ever has to be forced.
 
 ## Git history

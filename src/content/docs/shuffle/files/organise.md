@@ -1,5 +1,5 @@
 ---
-title: "Rename, compress and organise files"
+title: "Rename, compress and organize files"
 description: "Right-click a file, or select it and tap ⋯, for Rename, Compress, Hide, Properties and more."
 keywords: "rename new folder compress zip extract unzip archive hide unhide hidden properties size info open with default app"
 sidebar:
@@ -18,7 +18,7 @@ Tap or click **New folder** in the row above the files. Type a name and press <k
 
 ## Open with another app
 
-Choose **Open with**. The default app comes first, and **Show all applications** lists every app. Tick **Always use it** to make your choice the default for that type of file.
+Choose **Open with**. The default app comes first, and **Show all applications** lists every app. Check **Always use it** to make your choice the default for that type of file.
 
 ## Compress and extract
 

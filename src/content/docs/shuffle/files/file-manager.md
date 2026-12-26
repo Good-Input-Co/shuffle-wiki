@@ -13,6 +13,10 @@ When you set up Shuffle, Files becomes the computer's file manager. Whenever ano
 - **Open with File Manager** for a drive in Plasma opens that drive in Files.
 - A plugged-in phone and the Trash open in Files too.
 
+When an app asks you to open or save a file, you choose it in Files too. See [Open and save files from an app](/shuffle/files/open-and-save/).
+
+The first time you open a program you downloaded, Files asks before it runs. Choose **Run** only if you trust where it came from.
+
 Network shares still open in **Dolphin**, KDE's file manager, which stays installed.
 
 If <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd> opens Dolphin instead of Files, that shortcut is set for Dolphin. Open **Settings**, choose **Shortcuts**, and type **Dolphin** in the box at the top. Tap **Open Dolphin**, then **Remove** beside <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd>. After that, <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd> opens Files.

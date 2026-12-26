@@ -16,8 +16,9 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>/</kbd> 
 | Show every shortcut | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>/</kbd> |
 | Open Settings | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> |
 | The first to ninth app on the dock | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>1</kbd> to <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>9</kbd> |
+| [Desktop and wallpaper](/shuffle/settings/desktop-and-wallpaper/) | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>D</kbd> |
 | Restart, shut down or log out | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Del</kbd> |
-| End an app that stopped answering (System Monitor) | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd> |
+| End an app that stopped responding (System Monitor) | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd> |
 | Spread | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>S</kbd> |
 | Table | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>W</kbd> |
 | Put two cards side by side, or take them apart | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>B</kbd> |
@@ -42,11 +43,26 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>/</kbd> 
 | Take the card out of its Stack | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>U</kbd> |
 | Move the front card back or forward in its Stack | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Page Down</kbd> or <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Shift</kbd> + <kbd>Page Up</kbd> |
 
-The on-screen list also has shortcuts for [Files](/shuffle/files/file-manager/) and Notes.
+The on-screen list also has shortcuts for [Files](/shuffle/search/files/), Notes and the dock.
+
+## KDE's own keys
+
+These come from KDE, the maker of Plasma. To see all of them on screen, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>/</kbd>, then tap the dot at the bottom of the list.
+
+| To do this | Press |
+| --- | --- |
+| [Lock the screen](/shuffle/around-the-screen/lock-screen/) | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>L</kbd> |
+| [Take a screenshot](/shuffle/keys-and-touch/screenshots/) | <kbd>Print</kbd> |
+| [See what you copied before](/shuffle/keys-and-touch/clipboard-and-emoji/) | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>V</kbd> |
+| [Pick an emoji](/shuffle/keys-and-touch/clipboard-and-emoji/) | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>.</kbd> |
+| Choose which displays to use | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>P</kbd> |
+| The next or previous window | <kbd>Alt</kbd> + <kbd>Tab</kbd> or <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd> |
+| Close the window | <kbd>Alt</kbd> + <kbd>F4</kbd> |
+| Force a window to quit | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> + <kbd>Esc</kbd>, then click it |
 
 ## Zoom the screen
 
-<kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>+</kbd> and <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>-</kbd> zoom the whole screen in and out, and <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>0</kbd> returns it to normal. <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> with the mouse wheel used to zoom too. It now changes workspaces. To have it zoom again, open **Settings**, choose **Accessibility**, then **Zoom**, and set **Zoom with the scroll wheel while holding** to <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd>.
+<kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>+</kbd> and <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>-</kbd> zoom the whole screen in and out, and <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>0</kbd> returns it to normal. <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd> with the mouse wheel changes workspaces. To have it zoom instead, open **Settings**, choose **Accessibility**, then **Zoom**, and set **Zoom with the scroll wheel while holding** to <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Ctrl</kbd>.
 
 ## Change a shortcut
 

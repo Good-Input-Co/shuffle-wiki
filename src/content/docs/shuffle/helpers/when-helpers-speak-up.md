@@ -1,5 +1,5 @@
 ---
-title: "When Helpers speak up"
+title: "Messages from Helpers"
 description: "The Helpers tell you when space runs low, updates wait too long, or something new turns up. Tap the message to fix it."
 keywords: "helpers notices alerts warnings storage full disk updates waiting problem windows program exe restart sign out new device printer downloads pings speak up less more"
 sidebar:

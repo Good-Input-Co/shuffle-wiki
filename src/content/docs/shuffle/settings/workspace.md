@@ -6,7 +6,7 @@ sidebar:
   order: 5
 ---
 
-Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open Shuffle Settings and choose **Workspace**. It has five parts: **Title bars**, **Cards**, **Stacks**, **Spread** and **Layouts**.
+Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open Shuffle Settings and choose **Workspace**. It has six parts: **Title bars**, **Cards**, **Stacks**, **Spread**, **Layouts** and **Browser**.
 
 ## Title bars
 
@@ -20,7 +20,7 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> 
 - **Space between** sets the gap between cards and around them. Below 10 px, swipes from the screen's edge may not always work.
 - **Corners** and **Shadows** set how round the cards are and how deep their shadows go.
 - **Apps open on another workspace** chooses what happens when you open an app that is already open elsewhere: **Bring here**, **Go to it**, or **Don't change**.
-- **Apps that size themselves** lists apps that set their own window size, such as games. Tap one to remove it from the list.
+- **Apps that size themselves** lists apps that set their own window size, such as games. To add an app, open it, touch and hold its icon on the dock, or right-click it, and choose **Let it size itself**. Tap an app in the list to remove it.
 
 ## Stacks
 
@@ -40,6 +40,16 @@ The box beside each step is checked while the step follows the hold. Once you gi
 
 ## Layouts
 
-See [Layouts](/shuffle/cards-and-workspaces/layouts/).
+This part lists your saved [Layouts](/shuffle/cards-and-workspaces/layouts/). Tap one to see it, then choose **Open**, **Rename** or **Remove**.
 
-The line around the window you're typing in, **Active window outline**, is in **Appearance**, under **Colors**. To turn the Workspace off, see [About](/shuffle/settings/about/).
+**When one app opens another** chooses where a new window goes, such as the browser when you tap a link in your mail:
+
+- **Normal** leaves it to the app.
+- **Follows the pairs** uses the list under **Pairs**. Tap a pair, then choose **On top, in the same Stack**, **Beside it** or **On its own**. **Add a pair** makes a new one.
+- **Stacks for every app** puts the new window on top of the card it came from, unless a pair says otherwise.
+
+## Browser
+
+If you use [Output Browser](/apps/everyday-apps/output-browser/), choose which of its Spaces opens on each workspace. **Last used** opens the one you used there last.
+
+The line around the window you're typing in, **Active window outline**, is in **Appearance**, under **Colors**. To turn cards off for good, see [About](/shuffle/settings/about/).

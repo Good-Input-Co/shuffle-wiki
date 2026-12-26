@@ -28,7 +28,7 @@ The first result says what it will change. Press <kbd>Enter</kbd>, or tap **Turn
 
 When Do not disturb ends, an [island](/shuffle/around-the-screen/islands/) on the Actions Panel shows how many notifications you missed. Tap it to open the list.
 
-The list then starts with **While you were focused**, showing how many came in and when. Those notifications have a coloured edge. Everything else is below, under **Earlier**.
+The list then starts with **While you were focused**, showing how many came in and when. Those notifications have a colored edge. Everything else is below, under **Earlier**.
 
 If you turn Do not disturb off from the list, no island appears, because the list is already open.
 

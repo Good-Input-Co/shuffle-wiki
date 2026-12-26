@@ -11,14 +11,14 @@ sidebar:
 Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings** and choose **Screens**.
 
 1. Drag each display in the picture to match where it is on your desk. **Identify displays** shows which is which.
-2. **Main display** chooses where the dock, the top bar and new windows go.
+2. **Main display** chooses where the Actions Panel, the Context Panel and new windows go.
 3. Choose a display to tune it: **Resolution**, **Size of everything**, **Refresh rate**, **Adaptive sync**, **HDR** and **Brightness**.
 
 After a change, Shuffle asks **Keep these display settings?** Choose **Keep**. If you can't see the screen, the old settings come back automatically after a few seconds.
 
 ## The panels on monitors
 
-On a monitor, both panels stay on screen unless you change that under **Monitors** in **Panels**. On the same page, **Context Panel on** chooses **Every display**, which gives each screen a top bar and clock, or **Main display only**. Notifications show on the main screen. See [Hide the panels or keep them showing](/shuffle/settings/panels/).
+On a monitor, both panels stay on screen unless you change that under **Monitors** in **Panels**. On the same page, **Context Panel on** chooses **Every display**, which puts it on each screen, or **Main display only**. Notifications show on the main screen. See [Hide the panels or keep them showing](/shuffle/settings/panels/).
 
 ## Cards on several displays
 

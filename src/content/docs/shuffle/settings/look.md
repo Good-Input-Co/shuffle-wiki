@@ -21,6 +21,8 @@ To use your own picture, tap the add tile and choose the picture. Shuffle picks 
 - For a slideshow, **Add a folder of pictures**, then choose **A new picture every** and **In this order**.
 - With more than one screen, **Display** chooses whether the wallpaper goes on **Every display** or just one.
 
+You can also right-click the desktop. See [Change the wallpaper from the desktop](/shuffle/settings/desktop-and-wallpaper/).
+
 ## Colors
 
 - **Theme** chooses **Dark**, **Light**, or **Follow the sun**, which is light during the day and dark after sunset.

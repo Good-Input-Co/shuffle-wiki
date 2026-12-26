@@ -7,4 +7,6 @@ sidebar:
   order: 4
 ---
 
-This answer has its own page on the Shuffle site: [Install Shuffle](https://shuffleplasma.com/install).
+Follow the steps in [How to install](https://shuffleplasma.com/install) on the Shuffle site. If this computer doesn't have Linux yet, [get your PC ready](/start/first-steps/get-ready/) first. You need your Shuffle key, which came by email when you bought Shuffle. If you can't find it, see [I lost my key](/shuffle/when-something-goes-wrong/lost-key/).
+
+When the **Set up Shuffle** window opens, go on with [Your first day with Shuffle](/start/first-steps/first-day/).

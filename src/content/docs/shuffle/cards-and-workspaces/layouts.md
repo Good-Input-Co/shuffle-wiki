@@ -1,12 +1,12 @@
 ---
 title: "Save and reopen a set of apps with Layouts"
 description: "A Layout remembers which apps you had open and where, and opens them all again with one tap."
-keywords: "layout layouts save restore session apps open together workspace setup coding sign in"
+keywords: "layout layouts save restore session apps open together workspace setup coding"
 sidebar:
   order: 6
 ---
 
-A **Layout** saves the apps open on a workspace and where each one was. When you open it later, it starts any apps that aren't running and moves the rest back into place. It never closes anything. If you saved a Layout before Shuffle 1.2, save it once more, so it also keeps second windows of one app and the cards that were out of view.
+A **Layout** saves the apps open on a workspace and where each one was. When you open it later, it starts any apps that aren't running and moves the rest back into place. It never closes anything.
 
 ## Save a Layout
 
@@ -14,8 +14,7 @@ A **Layout** saves the apps open on a workspace and where each one was. When you
 2. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search, type **Layouts**, and tap or click **Layouts** in the results.
 3. Tap or click **Save what's open**. The apps on this workspace are listed. Tap **Remove** on any you want to leave out.
 4. Type a name.
-5. To have it open every time you sign in, tap **Open when I sign in**.
-6. Tap **Save**.
+5. Tap **Save**.
 
 ## Open a Layout
 
@@ -31,3 +30,7 @@ In the Layouts list, tap the Layout's name (not its **Open** button), then tap *
 ## Remove a Layout
 
 In the Layouts list, tap the Layout's name, then tap **Remove**.
+
+:::note
+Did you save a Layout before Shuffle 1.2? Save it again. Older ones leave out second windows of the same app, and cards that were off the screen.
+:::

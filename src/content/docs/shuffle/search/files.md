@@ -29,8 +29,10 @@ Type its name. Files filters the folder you're in. To look in every folder insid
 
 - [Select one file or several](/shuffle/files/choose-files/)
 - [Copy and move files](/shuffle/files/copy-and-move/), including to and from other apps
-- [Rename, compress and organise files](/shuffle/files/organise/)
+- [Rename, compress and organize files](/shuffle/files/organise/)
 - [Delete files, and get them back](/shuffle/files/trash/)
 - [Open and eject a USB drive](/shuffle/files/drives/)
+- [Format a new drive](/shuffle/files/format-a-drive/)
 - [Places, tabs and windows in Files](/shuffle/files/places-tabs-and-windows/)
 - [Files as the computer's file manager](/shuffle/files/file-manager/)
+- [Open and save files from an app](/shuffle/files/open-and-save/)
