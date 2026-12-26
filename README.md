@@ -9,7 +9,8 @@ parts work.
 ## Suggest a change
 
 Found a mistake? Choose **Suggest a change to this page** at the bottom of any page, or open an
-issue here.
+issue here. By sending a change, you agree that Good Input may use it. See
+[LICENSE.md](LICENSE.md).
 
 ## Run it on your computer
 
@@ -24,3 +25,9 @@ npm run build    # the finished site, in dist/
 Each page is a Markdown file in `src/content/docs/`. [AGENTS.md](AGENTS.md) explains how the
 pages are organized and the writing rules. A change goes live a minute or two after it is merged
 into `main`.
+
+## License
+
+The wiki's words and pictures belong to Good Input. [Astro](https://astro.build) and
+[Starlight](https://starlight.astro.build), which run it, keep their own licenses. See
+[LICENSE.md](LICENSE.md).
