@@ -36,7 +36,7 @@ Ask needs a model, a file it uses to answer, which you download once. The first 
 
 If Codex is installed on this computer and you have a ChatGPT plan, Codex can handle bigger questions. It runs online in a separate window and uses your ChatGPT plan. Shuffle never sees your password, your account or your bill.
 
-Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open Shuffle Settings, choose **Search and Ask**, then **Ask**. Under **Codex, for bigger fixes**, tap **Sign in**. Answers then end with **Ask Codex**. Your question only goes to Codex when you tap it.
+Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open Shuffle Settings, choose **Search and Ask**, then **Ask**. Under **Codex, for bigger fixes**, tap **Sign in**. Answers then end with **Ask Codex**. Unless you change the two settings below, your question only goes to Codex when you tap it.
 
 - **Who answers** chooses between the model on this computer **with Codex**, which is recommended, and **Codex only**, which needs no download. Scam and password warnings always come from this computer.
 - **Hand bigger questions to Codex** sends bigger questions to Codex automatically, and the answer tells you when it does.
