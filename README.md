@@ -1,7 +1,7 @@
 # Shuffle Wiki
 
-The help pages for [Shuffle for Plasma](https://shuffleplasma.com), a desktop for Linux
-computers. Read them at [wiki.shuffleplasma.com](https://wiki.shuffleplasma.com).
+The help pages for [Shuffle for Plasma](https://shuffleplasma.com), a desktop for
+any Linux PC, especially tablets. Read them at [wiki.shuffleplasma.com](https://wiki.shuffleplasma.com).
 
 The wiki explains how to use Shuffle, what changed in each release, and how its open source
 parts work.
