@@ -1,6 +1,6 @@
 ---
 title: "Write and find notes"
-description: "Press Meta to open Search and tap Notes, or tap the + in the corner of the screen."
+description: "Press Meta + N to write a quick note. Tap Notes in Search to find your notes."
 keywords: "notes note notepad sticky memo write jot checklist todo list tuck away find search notes colour color pin remove delete undo copy gooseberry"
 sidebar:
   order: 1
@@ -10,8 +10,9 @@ Shuffle has a notes app built in. Notes save on this computer as you type, so yo
 
 ## Write a quick note
 
-There are three ways to start one:
+There are four ways to start one:
 
+- Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>N</kbd>. The quick note opens, ready to type.
 - Move the pointer into the bottom-right corner of the screen, or tap the small arrow there, then tap or click the **+**. The quick note opens, ready to type.
 - Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search, type **note:** and your words, such as **note: milk**, and press <kbd>Enter</kbd>.
 - Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search, tap or click **Notes** in the row along its top, then tap **New note** in the corner.

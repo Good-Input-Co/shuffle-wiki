@@ -6,7 +6,7 @@ sidebar:
   order: 5
 ---
 
-A note can be attached to a window, such as a document you're working on. It comes back each time that window opens. A note you start while a window is in front is attached to that window.
+A note can be attached to a window, such as a document you're working on. It comes back each time that window opens. A new quick note isn't attached to any window until you choose one. A note you start with the **+** beside a window's notes is attached to that window.
 
 ## Attach or detach a note
 

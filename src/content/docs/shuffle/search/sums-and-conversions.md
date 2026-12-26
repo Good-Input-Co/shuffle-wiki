@@ -2,6 +2,7 @@
 title: "Do sums and conversions in Search"
 description: "Type a sum, a conversion such as \"10 km in miles\", or \"time in London\" into Search."
 keywords: "calculator calculate sum maths math add multiply divide percent unit conversion convert miles km pounds kilograms celsius fahrenheit time zone time in world clock"
+tableOfContents: false
 sidebar:
   order: 2
 ---
