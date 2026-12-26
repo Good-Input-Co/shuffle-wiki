@@ -22,4 +22,4 @@ Formatting erases everything on the drive, and it can't be undone.
 
 When it's ready, tap **Open in Files** to use it, or **Eject** before you unplug it.
 
-Missed the island? Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings**, choose **Devices**, and look under **Drives and memory cards**.
+If you missed the island, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings**, choose **Devices**, and look under **Drives and memory cards**.

@@ -7,7 +7,7 @@ sidebar:
   order: 2
 ---
 
-1. Open **Discover**, the app store: press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Discover** and tap it. Not there at all? See [Add the app store](/apps/getting-apps/add-app-store/).
+1. Open **Discover**, the app store: press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Discover** and tap it. If it isn't there, see [Add the app store](/apps/getting-apps/add-app-store/).
 2. Search for the app by name, such as **Spotify**.
 3. Click it, then **Install**. Sign in when you open it.
 

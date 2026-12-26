@@ -8,11 +8,11 @@ sidebar:
 
 ## With a cable
 
-Plug it in. Most Xbox, PlayStation and Switch Pro controllers work straight away.
+Plug it in. Most Xbox, PlayStation and Switch Pro controllers work right away.
 
 ## Wireless
 
-1. Put the controller in pairing mode. On a PlayStation controller, hold **PS** and **Create** (or **Share**) until the light flashes. On an Xbox controller, turn it on, then hold the small pair button on top until the logo flashes. Other controllers: see the controller's instructions.
+1. Put the controller in pairing mode. On a PlayStation controller, hold **PS** and **Create** (or **Share**) until the light flashes. On an Xbox controller, turn it on, then hold the small pair button on top until the logo flashes. For other controllers, see their instructions.
 2. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings** and choose **Bluetooth**.
 3. Under **Add a device**, tap **Look**, then tap **Pair** beside your controller.
 

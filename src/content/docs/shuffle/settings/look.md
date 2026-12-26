@@ -51,6 +51,6 @@ Open windows update in a few seconds.
 
 - **Shape** moves between **Tight** and **Airy**, and between **crisp** and **soft** corners. **Energy** sets how lively things feel.
 - **Motion speed** sets how fast things move.
-- **Reset to Shuffle's default** resets both to Shuffle's defaults.
+- **Reset to Shuffle's default** puts both back the way they came.
 
 To make everything on screen larger, not just the text, open **Screens** in Shuffle Settings and change **Size of everything**.

@@ -10,7 +10,7 @@ Screenshots use **Spectacle**, an app from KDE.
 
 ## Take a picture
 
-1. Press <kbd>Print</kbd>. On some keyboards it's called **PrtSc**. No such key? Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Spectacle** and tap it.
+1. Press <kbd>Print</kbd>. On some keyboards it's called **PrtSc**. If your keyboard has no such key, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Spectacle** and tap it.
 2. Drag over the part of the screen you want.
 3. Press <kbd>Enter</kbd>, or tap **Accept**.
 4. In the window that opens, tap **Save** to keep the picture, or **Copy** to paste it somewhere else. **Edit…** lets you draw on it.

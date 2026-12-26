@@ -16,7 +16,7 @@ Parts the computer needs to run are never listed.
 
 ## From Discover
 
-1. Open **Discover**, the app store: press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Discover** and tap it. Not there at all? See [Add the app store](/apps/getting-apps/add-app-store/).
+1. Open **Discover**, the app store: press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Discover** and tap it. If it isn't there, see [Add the app store](/apps/getting-apps/add-app-store/).
 2. Click **Installed** on the left.
 3. Find the app, click it, then **Remove**.
 
