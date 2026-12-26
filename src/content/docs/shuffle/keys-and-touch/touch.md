@@ -8,8 +8,8 @@ sidebar:
 
 | To do this | Do this |
 | --- | --- |
-| Open Spread | Swipe up from the bottom edge of the screen. Or put three fingers down on a touchscreen, or four on a touchpad. |
-| Open Table | Pull down from the top edge of the screen. Or push three fingers up on a touchscreen, or four on a touchpad. |
+| Open Spread | Swipe up from the bottom edge of the screen. Or swipe down with three fingers on a touchscreen, or four on a touchpad. |
+| Open Table | Pull down from the top edge of the screen. Or swipe up with three fingers on a touchscreen, or four on a touchpad. |
 | The card before or after | Tap, or swipe inward, in the gap beside the Active card. |
 | Close an app | In Spread, flick its card up. |
 | Open Search | Tap the dot at the left end of the Actions Panel. |

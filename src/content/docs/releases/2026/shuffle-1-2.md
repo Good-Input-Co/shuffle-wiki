@@ -169,7 +169,7 @@ Drag an app up or down to move it, or onto the dock to take it out. A folder sho
 - **Settings:** Set up shows your desktop before and after, and you pick the apps to bring along.
 - **Helpers:** If a restore point can’t be made, a change stops and asks you first.
 - **Helpers:** Remote login closes the door again when you turn it off.
-- **Notes:** Pin a note on one computer and it is pinned on your others.
+- **Notes:** If an app you use copies your notes folder between computers, a note pinned on one now shows as pinned on the others.
 - **Dock:** Drag an icon along the dock to move it or pin it, by touch or mouse.
 - **Dock:** Point at an app in a folder to see its windows.
 - **Dock:** Drag an icon up out of the dock to open the app where you let go.
