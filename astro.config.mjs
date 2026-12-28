@@ -1,4 +1,5 @@
 // @ts-check
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
 import starlightSidebarTopics from "starlight-sidebar-topics";
@@ -7,12 +8,64 @@ import starlightSidebarTopics from "starlight-sidebar-topics";
 // column, one area at a time) and pages. An area is a folder under src/content/docs, a group is a
 // folder inside it, and a page is a Markdown file in a group. Add a group here once; its pages
 // list themselves.
-const group = (label, directory) => ({ label, collapsed: true, items: [{ autogenerate: { directory } }] });
+//
+// A tab opens the first page of its first group, so there is always something to read: the page with
+// the lowest sidebar.order. A new release goes first in its folder, so Releases opens on it by itself.
+const DOCS = new URL("./src/content/docs/", import.meta.url);
+const firstPage = (folder) => {
+  const order = (file) => Number(readFileSync(new URL(`${folder}/${file}`, DOCS), "utf8").match(/^ +order: *(-?\d+)/m)?.[1] ?? 99);
+  const [file] = readdirSync(new URL(`${folder}/`, DOCS)).filter((f) => f.endsWith(".md")).sort((a, b) => order(a) - order(b) || a.localeCompare(b));
+  return `/${folder}/${file.replace(/\.md$/, "")}/`;
+};
+// Small areas show all their pages at once. In a big one (folded), only the group being read is open.
+const area = (id, label, groups, folded = false) => ({
+  id, label, link: firstPage(`${id}/${groups[0][1]}`),
+  items: groups.map(([name, folder]) => ({ label: name, collapsed: folded, items: [{ autogenerate: { directory: `${id}/${folder}` } }] })),
+});
+
+const AREAS = [
+  area("start", "Get started", [["First steps", "first-steps"], ["Your kind of computer", "your-computer"]]),
+  area("shuffle", "Shuffle", [
+    ["Cards and workspaces", "cards-and-workspaces"],
+    ["Search", "search"],
+    ["Files", "files"],
+    ["Around the screen", "around-the-screen"],
+    ["Keys and touch", "keys-and-touch"],
+    ["Notes", "notes"],
+    ["Helpers", "helpers"],
+    ["Shuffle Settings", "settings"],
+    ["When something goes wrong", "when-something-goes-wrong"],
+  ], true),
+  area("apps", "Apps and devices", [
+    ["Getting apps", "getting-apps"],
+    ["Games", "games"],
+    ["Everyday apps", "everyday-apps"],
+    ["Devices and files", "devices-and-files"],
+  ]),
+  area("releases", "Releases", [["2026", "2026"]]),
+  area("open", "Open source", [["The open parts", "the-open-parts"]]),
+];
+
+// Old addresses that still work. An area's own address (/releases/) goes to the page its tab opens.
+const MOVED = {
+  "/shuffle/cards-and-workspaces/zones/": "/shuffle/cards-and-workspaces/big-displays/",
+  ...Object.fromEntries(AREAS.map((a) => [`/${a.id}/`, a.link])),
+};
+// Astro makes each one a small page that sends the reader on. Cloudflare reads _redirects and does it
+// before any page is drawn. 302, because the newest release changes.
+const cloudflareRedirects = {
+  name: "cloudflare-redirects",
+  hooks: {
+    "astro:build:done": ({ dir }) => writeFileSync(new URL("_redirects", dir),
+      Object.entries(MOVED).flatMap(([from, to]) => [`${from} ${to} 302`, `${from.slice(0, -1)} ${to} 302`]).join("\n") + "\n"),
+  },
+};
 
 export default defineConfig({
   site: "https://wiki.shuffleplasma.com",
-  redirects: { "/shuffle/cards-and-workspaces/zones/": "/shuffle/cards-and-workspaces/big-displays/" },
+  redirects: MOVED,
   integrations: [
+    cloudflareRedirects,
     starlight({
       title: "Shuffle Wiki",
       description: "How to use Shuffle, what changed in every release, and how the open parts work.",
@@ -25,34 +78,7 @@ export default defineConfig({
       components: { Header: "./src/components/Header.astro", PageTitle: "./src/components/PageTitle.astro" },
       expressiveCode: { themes: ["github-dark"], styleOverrides: { borderRadius: "8px" } },
       plugins: [
-        starlightSidebarTopics([
-          { id: "start", label: "Get started", link: "/start/", items: [group("First steps", "start/first-steps"), group("Your kind of computer", "start/your-computer")] },
-          {
-            id: "shuffle", label: "Shuffle", link: "/shuffle/",
-            items: [
-              group("Cards and workspaces", "shuffle/cards-and-workspaces"),
-              group("Search", "shuffle/search"),
-              group("Files", "shuffle/files"),
-              group("Around the screen", "shuffle/around-the-screen"),
-              group("Keys and touch", "shuffle/keys-and-touch"),
-              group("Notes", "shuffle/notes"),
-              group("Helpers", "shuffle/helpers"),
-              group("Shuffle Settings", "shuffle/settings"),
-              group("When something goes wrong", "shuffle/when-something-goes-wrong"),
-            ],
-          },
-          {
-            id: "apps", label: "Apps and devices", link: "/apps/",
-            items: [
-              group("Getting apps", "apps/getting-apps"),
-              group("Games", "apps/games"),
-              group("Everyday apps", "apps/everyday-apps"),
-              group("Devices and files", "apps/devices-and-files"),
-            ],
-          },
-          { id: "releases", label: "Releases", link: "/releases/", items: [group("2026", "releases/2026")] },
-          { id: "open", label: "Open source", link: "/open/", items: [group("The open parts", "open/the-open-parts")] },
-        ], { exclude: ["/"] }),
+        starlightSidebarTopics(AREAS, { exclude: ["/"] }),
       ],
     }),
   ],

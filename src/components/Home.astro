@@ -1,5 +1,6 @@
 ---
-// The front page: every area with its page count, then the pages people ask for most.
+// The front page: every area with its page count, then the pages people ask for most. An area opens
+// the same page as its tab.
 import { getCollection } from "astro:content";
 
 const AREAS = [
@@ -10,6 +11,8 @@ const AREAS = [
   ["open", "Open source", "The open parts of Shuffle, and how to build and run them yourself."],
 ];
 const docs = await getCollection("docs");
+const topics = Astro.locals.starlightSidebarTopics?.topics ?? [];
+const open = (title: string, id: string) => topics.find((t) => t.label === title)?.link ?? `/${id}/`;
 const count = (a: string) => docs.filter((d) => d.id.startsWith(a + "/") && d.id.split("/").length === 3).length;
 const ASKED = [
   ["Something is not right: start here", "/shuffle/when-something-goes-wrong/something-is-not-right/"],
@@ -25,7 +28,7 @@ const ASKED = [
 
 <div class="sw-areas not-content">
   {AREAS.map(([id, title, desc]) => (
-    <a class="sw-area" href={`/${id}/`}>
+    <a class="sw-area" href={open(title, id)}>
       <h2>{title}</h2>
       <p>{desc}</p>
       <small>{count(id)} pages</small>
@@ -36,7 +39,7 @@ const ASKED = [
 <div class="sw-chips not-content">{ASKED.map(([t, h]) => <a href={h}>{t}</a>)}</div>
 
 <style>
-  .sw-areas { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 0.75rem; }
+  .sw-areas { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(14.5rem, 100%), 1fr)); gap: 0.75rem; }
   .sw-area { display: flex; flex-direction: column; gap: 0.25rem; padding: 1rem; border-radius: 8px; background: var(--sw-fill); text-decoration: none; color: var(--sl-color-white); }
   .sw-area:hover { background: var(--sl-color-accent-low); }
   .sw-area h2 { margin: 0; font-size: 1.1rem; }

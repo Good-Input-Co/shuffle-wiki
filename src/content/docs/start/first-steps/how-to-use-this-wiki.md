@@ -3,7 +3,7 @@ title: "How to use this wiki"
 description: "Pick an area along the top, then a group on the left, or type what you want in the search box."
 keywords: "help wiki how to use navigate find page search areas groups sidebar layout read"
 sidebar:
-  order: 0
+  order: 6
 ---
 
 This wiki explains how to use Shuffle, one task per page. Each page starts with the short answer in grey under its title, so you can often stop reading there.
@@ -11,7 +11,7 @@ This wiki explains how to use Shuffle, one task per page. Each page starts with 
 ## Find a page
 
 - **Search.** Type what you want into the search box at the top of every page, such as **printer** or **turn off cards**, and choose a result. Search finds words a page uses and the everyday words people use for the same thing, so **hotkeys** finds [Every keyboard shortcut](/shuffle/keys-and-touch/shortcuts/).
-- **Areas.** The tabs under the search box split the wiki into areas: **Get started**, **Shuffle**, **Apps and devices**, **Releases** and **Open source**. **Home** goes back to the wiki's front page. Choose an area to see its pages in the list on the left. On a phone, the areas are at the top of the menu.
+- **Areas.** The tabs along the top split the wiki into areas: **Get started**, **Shuffle**, **Apps and devices**, **Releases** and **Open source**. **Home** goes back to the wiki's front page. Choose an area to open its first page, with its other pages in the list on the left. **Releases** opens on the newest one. On a phone, the areas are at the top of the menu.
 - **Groups.** In the list on the left, each area is split into groups, such as **Cards and workspaces** or **Notes**. Tap or click a group's name to open it and see its pages.
 - **On this page.** Longer pages list their sections at the right, or under **On this page** at the top on a phone or tablet. Choose one to jump to it.
 
