@@ -19,3 +19,11 @@ Then paste this line into Konsole (see [Paste a line into Konsole](/apps/devices
 ```sh frame="terminal" title="Konsole"
 sudo pacman -Rs shuffle-plasma
 ```
+
+### If Meta + I does nothing afterwards
+
+<kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> normally opens Plasma's own **System Settings**. To bring it back:
+
+1. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **System Settings** and open it.
+2. Go to **Keyboard**, then **Shortcuts**, then **System Settings**.
+3. Open the **Launch** row, tick **Meta+I**, and choose **Apply**.
