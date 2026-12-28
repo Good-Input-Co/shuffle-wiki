@@ -13,7 +13,7 @@ import starlightSidebarTopics from "starlight-sidebar-topics";
 // the lowest sidebar.order. A new release goes first in its folder, so Releases opens on it by itself.
 const DOCS = new URL("./src/content/docs/", import.meta.url);
 const firstPage = (folder) => {
-  const order = (file) => Number(readFileSync(new URL(`${folder}/${file}`, DOCS), "utf8").match(/^ +order: *(-?\d+)/m)?.[1] ?? 99);
+  const order = (file) => Number(readFileSync(new URL(`${folder}/${file}`, DOCS), "utf8").match(/^ +order: *(-?[\d.]+)/m)?.[1] ?? 99);
   const [file] = readdirSync(new URL(`${folder}/`, DOCS)).filter((f) => f.endsWith(".md")).sort((a, b) => order(a) - order(b) || a.localeCompare(b));
   return `/${folder}/${file.replace(/\.md$/, "")}/`;
 };
