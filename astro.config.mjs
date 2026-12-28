@@ -60,12 +60,27 @@ const cloudflareRedirects = {
       Object.entries(MOVED).flatMap(([from, to]) => [`${from} ${to} 302`, `${from.slice(0, -1)} ${to} 302`]).join("\n") + "\n"),
   },
 };
+// The open parts, the GitHub mark and "Suggest a change to this page" all lead to GitHub. They open in a
+// new tab, so the page being read stays where it is. Links inside the wiki, and to the site, don't.
+const githubInNewTab = {
+  name: "github-in-new-tab",
+  hooks: {
+    "astro:build:done": ({ dir }) => {
+      for (const file of readdirSync(dir, { recursive: true }).filter((f) => f.endsWith(".html"))) {
+        const page = new URL(file, dir);
+        writeFileSync(page, readFileSync(page, "utf8").replace(/<a (?=[^>]*href="https:\/\/github\.com\/)[^>]*>/g,
+          (a) => a.replace(/ rel="[^"]*"/, "").replace("<a ", '<a target="_blank" rel="noopener" ')));
+      }
+    },
+  },
+};
 
 export default defineConfig({
   site: "https://wiki.shuffleplasma.com",
   redirects: MOVED,
   integrations: [
     cloudflareRedirects,
+    githubInNewTab,
     starlight({
       title: "Shuffle Wiki",
       description: "How to use Shuffle, what changed in every release, and how the open parts work.",

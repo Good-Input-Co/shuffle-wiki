@@ -4,6 +4,8 @@
 // .buy-pill, .menu-btn, .sheet): change them there first, then here. Under it, one wiki row: the wiki's
 // areas as tabs (wide screens) and search. On a phone the site's Menu button opens the site's pages, and
 // the wiki row's own button opens the areas and pages (the sidebar topics plugin draws them).
+// Both are solid: nothing on the page shows through them. Scrolling down slides the site's bar away and
+// the wiki row stays; scrolling up, or the top of the page, brings it back (shuffle.css moves the rest).
 import Default from "@astrojs/starlight/components/Header.astro";
 
 const topics = Astro.locals.starlightSidebarTopics?.topics ?? [];
@@ -67,6 +69,24 @@ const SITE = [
       button.firstChild.textContent = open ? "Close " : "Menu ";
     });
   })();
+  // The site's bar gets out of the way: gone on the way down, back on the way up. It stays while its menu
+  // is open or the keyboard is on one of its links, and it takes a few pixels each way, so a resting
+  // finger doesn't make it flicker.
+  (function () {
+    var root = document.documentElement, bar = document.querySelector(".sw-site"), sheet = document.getElementById("sw-sheet");
+    var turned = 0, last = 0;
+    function show(on) { root.toggleAttribute("data-sw-away", !on); }
+    window.addEventListener("scroll", function () {
+      var y = Math.max(0, Math.min(window.scrollY, root.scrollHeight - window.innerHeight));
+      if ((y > last) !== (last > turned)) turned = last;
+      last = y;
+      if (y < bar.offsetHeight) { if (y <= 0 || y < turned) show(true); }
+      else if (sheet.classList.contains("open") || bar.querySelector(":focus-visible")) show(true);
+      else if (y - turned > 6) show(false);
+      else if (turned - y > 12) show(true);
+    }, { passive: true });
+    bar.addEventListener("focusin", function () { if (bar.querySelector(":focus-visible")) show(true); });
+  })();
 </script>
 
 <style>
@@ -75,7 +95,7 @@ const SITE = [
 
   /* The site's bar */
   .sw-site, .sw-sheet { font-family: "Manrope Variable", Manrope, system-ui, sans-serif; line-height: 1.55; color: var(--sw-ink); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
-  .sw-site { position: relative; z-index: 40; background: color-mix(in srgb, var(--sw-bg) 86%, transparent); backdrop-filter: saturate(1.4) blur(16px); -webkit-backdrop-filter: saturate(1.4) blur(16px); border-bottom: 1px solid var(--sw-line); }
+  .sw-site { position: relative; z-index: 40; background: var(--sw-bg); border-bottom: 1px solid var(--sw-line); }
   .sw-site .sw-wrap { height: 64px; gap: 20px; }
   .sw-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: inherit; font-weight: 800; letter-spacing: -.02em; font-size: 18px; white-space: nowrap; }
   .sw-brand img { max-width: 100%; width: 26px; height: 26px; border-radius: 7px; }
@@ -98,7 +118,7 @@ const SITE = [
   }
 
   /* The wiki's row: it starts under the mark and ends under Buy */
-  .sw-wiki { background: color-mix(in srgb, var(--sl-color-black) 86%, transparent); backdrop-filter: saturate(1.4) blur(16px); -webkit-backdrop-filter: saturate(1.4) blur(16px); border-bottom: 1px solid var(--sw-line); }
+  .sw-wiki { background: var(--sl-color-black); border-bottom: 1px solid var(--sw-line); }
   .sw-wiki .sw-wrap { height: 55px; align-items: stretch; gap: 1.5rem; }
   .sw-row { flex: 1 0 auto; display: flex; align-items: center; }
   .sw-row :global(.header) { display: flex; align-items: center; justify-content: flex-end; gap: 1rem; }
