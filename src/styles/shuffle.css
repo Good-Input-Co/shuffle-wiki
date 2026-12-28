@@ -18,7 +18,7 @@
   --sl-color-accent: #f8f8ff;
   --sl-color-accent-high: #f8f8ff;
   --sl-color-text-accent: #f8f8ff;
-  --sl-color-bg-nav: #1c1c1c;
+  --sl-color-bg-nav: #141414;
   --sl-color-bg-sidebar: #141414;
   --sl-color-hairline: #333333;
   --sl-color-hairline-light: #333333;
@@ -38,21 +38,48 @@
   --sl-color-accent: #141414;
   --sl-color-accent-high: #141414;
   --sl-color-text-accent: #141414;
-  --sl-color-bg-nav: #f0f0f4;
+  --sl-color-bg-nav: #f8f8ff;
   --sl-color-bg-sidebar: #f8f8ff;
   --sl-color-hairline: #dcdce0;
   --sl-color-hairline-light: #dcdce0;
   --sw-fill: rgba(20, 20, 20, 0.07);
 }
-/* The site's top bar (3.5rem) sits above Starlight's row, and on wide screens the area tabs sit under it. */
-:root { --sl-nav-height: 7rem; --sw-chrome: #1c1c1c; --sw-hover: rgba(255,255,255,.12); --sw-selected: rgba(255,255,255,.24); }
-:root[data-theme="light"] { --sw-chrome: #f0f0f4; --sw-hover: rgba(20,20,20,.12); --sw-selected: rgba(20,20,20,.24); }
-header.header { padding-top: 0 !important; padding-bottom: 0 !important; }
-button.sl-menu-button { top: calc(3.5rem + (3.5rem - var(--sl-menu-button-size)) / 2) !important; }
+/* shuffleplasma.com's top bar (65px) with the wiki's row (56px) under it. The colors are that site's own
+   (--bg, --ink and so on in its stylesheet). Everything below lines up with the bar: the mark on the left,
+   Buy on the right. */
+:root {
+  --sw-gut: clamp(16px, 4vw, 48px); --sw-max: 1320px;
+  --sw-bg: #0c0c0e; --sw-sur: #151517; --sw-sur2: #1d1d20; --sw-line: #29292e; --sw-ink: #f4f4f8; --sw-ink2: #c3c3cb; --sw-ink3: #8b8b94; --sw-inv: #141414; --sw-acc: #9a80d8;
+  --sl-nav-height: 121px;
+}
+:root[data-theme="light"] { --sw-bg: #f4f4f6; --sw-sur: #ffffff; --sw-sur2: #ebebef; --sw-line: #d9d9e0; --sw-ink: #141414; --sw-ink2: #3f3f47; --sw-ink3: #6f6f79; --sw-inv: #f8f8ff; --sw-acc: #553790; }
+/* A short page has no scroll bar; keep its room, so the bar stays put from page to page. */
+html { scrollbar-gutter: stable; }
+header.header { padding: 0 !important; border-bottom: 0; background: none; z-index: calc(var(--sl-z-index-navbar) + 1); }
+button.sl-menu-button { top: calc(65px + (55px - var(--sl-menu-button-size)) / 2) !important; inset-inline-end: calc(var(--sw-gut) - 10px); z-index: calc(var(--sl-z-index-navbar) + 1); }
+html:has(.sw-sheet.open) button.sl-menu-button { visibility: hidden; }
+@media (max-width: 49.99rem) {
+  html[data-has-sidebar] .sw-row { padding-inline-end: 42px; }
+  :root { --sl-content-pad-x: var(--sw-gut); }
+  .sidebar-pane .sidebar-content { padding-inline: var(--sw-gut); }
+}
+/* Starlight sets these two on the page itself, so they need the weight. */
+html:not([data-has-sidebar]) { --sl-content-width: var(--sw-max) !important; --sl-content-pad-x: var(--sw-gut); }
 @media (min-width: 50rem) {
-  :root { --sl-nav-height: 7rem; }
-  button.sl-menu-button { top: calc(3.5rem + (3.5rem - var(--sl-menu-button-size)) / 2) !important; }
   .starlight-sidebar-topics { display: none; }
+  /* The left column's words start under the mark. Its rows are padded 8px, so the column starts 8px sooner. */
+  html[data-has-sidebar] { --sw-edge: max(var(--sw-gut), (100% - var(--sw-max)) / 2); --sl-content-inline-start: calc(var(--sw-edge) - 8px + var(--sl-sidebar-width)) !important; }
+  .sidebar-pane { inset-inline-start: calc(var(--sw-edge) - 8px); }
+  .sidebar-pane .sidebar-content { padding-inline-start: 0; }
+  html[data-has-sidebar] .main-frame { padding-inline-end: max(0px, (100% - var(--sw-max)) / 2); }
+}
+/* Every page's words start at the same place, with or without "On this page" beside them. */
+@media (min-width: 72rem) {
+  html[data-has-sidebar] { --sl-content-pad-x: 3rem; }
+  html[data-has-sidebar] .main-pane { --sl-content-margin-inline: 0 auto; width: 100%; }
+  html[data-has-sidebar][data-has-toc] .main-pane { width: calc(100% - var(--sl-sidebar-width)); }
+  .right-sidebar-container { width: var(--sl-sidebar-width); }
+  .right-sidebar { top: var(--sl-nav-height); height: calc(100vh - var(--sl-nav-height)); padding-top: 1.25rem; }
 }
 
 /* Links read as ink, underlined, like the site's Help. */
@@ -71,20 +98,11 @@ button.sl-menu-button { top: calc(3.5rem + (3.5rem - var(--sl-menu-button-size))
 .starlight-aside { background: var(--sw-fill); border: 0; border-radius: 8px; color: var(--sl-color-gray-2); }
 .starlight-aside__title { display: none; }
 
-/* Group lists on area landing pages. */
-.sw-groups { columns: 15rem 3; column-gap: 0.75rem; margin-top: 1.25rem; }
-.sw-groups > div { break-inside: avoid; background: var(--sw-fill); border-radius: 8px; padding: 0.9rem 1rem; margin: 0 0 0.75rem !important; }
-.sw-groups h3 { margin: 0 0 0.4rem; font-size: var(--sl-text-base); font-weight: 700; }
-.sw-groups ul { list-style: none; padding: 0; margin: 0; }
-.sw-groups li { margin: 0; padding: 0.3rem 0; font-size: var(--sl-text-sm); line-height: 1.35; }
-.sw-groups a { text-decoration: none; }
-.sw-groups a:hover { text-decoration: underline; }
-
 /* The front page opens straight onto the areas, as in the approved mock-up. */
 .hero { padding-block: 2.5rem 1rem !important; }
+.hero, .hero .stack, .hero .copy { align-items: flex-start !important; text-align: start !important; }
 .hero h1 { font-size: clamp(2rem, 4vw, 2.75rem) !important; }
 .site-title img { height: 1.6rem; width: auto; }
-.sw-groups h3 { color: var(--sl-color-white); }
 
 /* Calmer type: page titles sized to the reading column, not a poster. */
 :root { --sl-text-h1: clamp(1.75rem, 2.6vw, 2.25rem); --sl-text-h2: 1.375rem; --sl-text-h3: 1.125rem; }
