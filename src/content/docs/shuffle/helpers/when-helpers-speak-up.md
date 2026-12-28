@@ -8,6 +8,8 @@ sidebar:
 
 The Helpers check the computer in the background. When something needs attention, they tell you once, along the top of the screen in the [ticker](/shuffle/around-the-screen/notifications/), or on an [island](/shuffle/around-the-screen/islands/) if it's more urgent. Tap the message to open the right Helper.
 
+To see everything at once, tap the two eyes in the bottom-left corner. See [Core's eyes](/shuffle/around-the-screen/core-eyes/).
+
 ## What they tell you about
 
 | When | What you see | Tap it to open |

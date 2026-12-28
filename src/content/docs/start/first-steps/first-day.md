@@ -22,7 +22,7 @@ If an app doesn't arrive, Set up names it. Tap **Try again**, or add it later fr
 
 The Start page opens when you sign back in. Here you choose your **Theme** and your two colors, choose a picture of your own, and pick what your panels, Search and Control Center hold. Everything on it is also in **Settings**.
 
-**Start the tour** teaches five moves on your own desktop, in about two minutes: **Find anything**, **Step back**, **Side by side**, **Every workspace** and **This computer**. **Show me** does a move for you.
+**Start the tour** teaches five moves on your own desktop, in about two minutes: **Find anything**, **Step back**, **Side by side**, **Every workspace** and **This computer**. **Show me** does a move for you. The Start page opens each time you sign in until you've done the tour, or until you turn off **Show when I sign in**.
 
 ## What Set up changes for you
 

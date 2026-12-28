@@ -23,7 +23,7 @@ The tabs stay hidden so the page gets more room. The Output icon at the left of 
 
 - **See your tabs:** tap the Output icon. Tap it again to hide them.
 - **Put tabs in a group:** touch and hold a tab, or right-click it, and choose **Add tab to group**.
-- **Fold a group away:** tap its name. Tap it again to open it.
+- **Open a group:** tap it. Tap anywhere else to fold it away again.
 
 ## Save a site
 

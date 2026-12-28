@@ -12,9 +12,9 @@ The places on the left are your usual folders, such as **Home**, **Documents** a
 
 - **Add one:** tap or click **+** beside **Fold**, then **Add this folder** or **Add a folder…**. Or drag a folder into the empty space under the places.
 - **Rename, hide or remove one:** touch and hold it, or right-click it.
-- **Reorder them:** drag a place up or down with the mouse.
+- **Reorder them:** drag one up or down with the mouse, or touch and hold it and then drag. **Recent**, **Trash**, your drives and your phone move too. A drive keeps its spot for the next time you plug it in.
 - **Show or hide them:** tap **+**, then **Show or hide places**.
-- **Make them wider or narrower:** drag their edge. Tap **Fold** to shrink them to a row of icons.
+- **Make them wider or narrower:** drag their edge. Tap **Fold** to shrink them to icons only, and again to open them. Files remembers which you chose.
 
 Places are shared with Dolphin and with every app's Open and Save windows.
 

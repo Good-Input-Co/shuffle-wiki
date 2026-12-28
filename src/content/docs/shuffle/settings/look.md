@@ -1,12 +1,12 @@
 ---
 title: "Change the wallpaper, colors and fonts"
 description: "Press Meta + I and choose Appearance. Pick a look, or change the wallpaper, colors, icons, fonts and motion one by one."
-keywords: "wallpaper background picture slideshow dark mode light mode theme follow the sun accent highlight primary color colour tint font text size icons pointer cursor shape energy motion animation look looks surprise me"
+keywords: "icon pack icon packs colloid cursor set wallpaper background picture slideshow dark mode light mode theme follow the sun accent highlight primary color colour tint font text size icons pointer cursor shape energy motion animation look looks surprise me"
 sidebar:
   order: 2
 ---
 
-Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open Shuffle Settings, then choose **Appearance**. It has five parts: **Wallpaper**, **Colors**, **Icons and pointer**, **Fonts**, and **Shape and motion**.
+Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open Shuffle Settings, then choose **Appearance**. It has six parts: **Wallpaper**, **Colors**, **Icons**, **Pointer**, **Fonts**, and **Shape and motion**.
 
 ## Pick a look
 
@@ -34,10 +34,15 @@ You can also right-click the desktop. See [Change the wallpaper from the desktop
 
 Open windows update in a few seconds.
 
-## Icons and pointer
+## Icons
 
-- **Icons** chooses the icons for apps and folders. **Get more icons** finds more in KDE's store.
-- **Pointer** chooses **Ink**, dark with a white edge, or **Light**, white with a dark edge, or **Another pointer**. **Pointer size** sets its size.
+**Icon packs** shows each pack on this computer as a picture. Tap one to use it. The pack draws your apps, files and folders. Files, Notes, Settings and Shuffle's own buttons keep icons of their own.
+
+Shuffle comes with **Colloid**, a free icon pack by vinceliuice. **Get more…** finds more in KDE's store.
+
+## Pointer
+
+**Pointers** shows each pointer as a picture. Tap one to use it. **Pointer size** sets its size, and **Get more…** finds more in KDE's store.
 
 ## Fonts
 

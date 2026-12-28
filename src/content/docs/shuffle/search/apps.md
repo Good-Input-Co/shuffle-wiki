@@ -13,7 +13,7 @@ sidebar:
 - Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>G</kbd>.
 - Or open Search with <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> and tap or click **Apps** in the row along its top.
 
-Type to filter the list by name. Tap or click an app to open it, or to bring it to the front if it's already open. The arrow keys move between apps, and <kbd>Enter</kbd> opens the selected one.
+Type to filter the list by name. Tap or click an app to open it, or to bring it to the front if it's already open. An app that can have several windows, open only on another workspace, opens a new one here. The arrow keys move between apps, and <kbd>Enter</kbd> opens the selected one.
 
 **Expand**, at the top right, makes Apps fill the screen. Tap it again to go back to Search's size.
 

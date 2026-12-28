@@ -6,7 +6,7 @@ sidebar:
   order: 2
 ---
 
-The bar along the bottom of the screen is the **Actions Panel**. The row of apps and folders in it is the **dock**. From left to right, it has the [islands](/shuffle/around-the-screen/islands/), the dot that opens Search, buttons for Spread, Table and the on-screen keyboard, and your apps and folders. A small arrow in the corner holds **Show desktop**, **Layouts** and the quick note.
+The bar along the bottom of the screen is the **Actions Panel**. The row of apps and folders in it is the **dock**. From left to right, it has the [islands](/shuffle/around-the-screen/islands/), the dot that opens Search, buttons for Spread, Table and the on-screen keyboard, and your apps and folders. A small arrow in the bottom-right corner holds **Show desktop**, **Layouts** and the quick note. In the bottom-left corner are [Core's eyes](/shuffle/around-the-screen/core-eyes/), which show what Shuffle's Helpers see and what changed lately.
 
 ## Use an app's icon
 
@@ -30,4 +30,4 @@ The bar along the bottom of the screen is the **Actions Panel**. The row of apps
 
 ## Change it
 
-Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open Shuffle Settings and choose **Actions**: **Pearls**, **Size and icons**, **Apps and folders** and **Islands**.
+Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open Shuffle Settings and choose **Actions**: **Pearls**, **Size and icons**, **Apps and folders** and **Islands**. To choose what sits in the corners, see [Choose what the corners do](/shuffle/settings/panels/#choose-what-the-corners-do).

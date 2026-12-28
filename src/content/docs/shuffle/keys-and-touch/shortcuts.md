@@ -13,10 +13,12 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>/</kbd> 
 | Open or close Search | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> or <kbd>Alt</kbd> + <kbd>F1</kbd> |
 | Apps | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>G</kbd> |
 | Files | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd> |
+| [Core's eyes](/shuffle/around-the-screen/core-eyes/): what needs you, and what changed | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>H</kbd> |
 | Show every shortcut | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>/</kbd> |
 | Open Settings | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> |
 | The first to ninth app on the dock | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>1</kbd> to <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>9</kbd> |
 | [Desktop and wallpaper](/shuffle/settings/desktop-and-wallpaper/) | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>D</kbd> |
+| Move the keys to the dock, then to the top bar. See [Use Shuffle without a mouse](/shuffle/keys-and-touch/without-a-mouse/) | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Alt</kbd> + <kbd>P</kbd> |
 | Restart, shut down or log out | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Del</kbd> |
 | End an app that stopped responding (System Monitor) | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd> |
 | Spread | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>S</kbd> |

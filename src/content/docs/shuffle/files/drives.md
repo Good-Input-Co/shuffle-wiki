@@ -15,7 +15,7 @@ A new drive with nothing on it has to be formatted first. See [Format a new driv
 
 ## A Windows drive that's read-only
 
-If this computer or the drive also has Windows on it, Windows may have been left asleep. The drive then opens as **read-only**: you can open and copy its files, but not change them. This keeps the drive from being damaged. To change files on it, start Windows, hold <kbd>Shift</kbd> and choose **Shut down**, then start Linux again.
+If this computer or the drive also has Windows on it, Windows may have been left asleep. The drive then opens as **read-only**: you can open and copy its files, but not change them. This keeps the drive from being damaged, and a notification tells you why. To change files on it, start Windows, hold <kbd>Shift</kbd> and choose **Shut down**, then start Linux again.
 
 ## A phone, or a drive that doesn't show
 

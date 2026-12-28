@@ -19,7 +19,7 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> 
 
 - **Space between** sets the gap between cards and around them. Below 10 px, swipes from the screen's edge may not always work.
 - **Corners** and **Shadows** set how round the cards are and how deep their shadows go.
-- **Apps open on another workspace** chooses what happens when you open an app that is already open elsewhere: **Bring here**, **Go to it**, or **Don't change**.
+- **Apps open on another workspace** chooses what happens when you open an app that is already open elsewhere: **Bring here**, **Go to it**, or **Don't change**. Apps that can have several windows, such as browsers and terminals, open a new window here whichever you choose.
 - **Apps that size themselves** lists apps that set their own window size, such as games. To add an app, open it, touch and hold its icon on the dock, or right-click it, and choose **Let it size itself**. Tap an app in the list to remove it.
 
 ## Stacks

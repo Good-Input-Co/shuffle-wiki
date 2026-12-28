@@ -29,7 +29,7 @@ When there isn't room for every island, the extra ones go into a round **bubble*
 
 ## Notes, Layouts and Show desktop
 
-Up to three buttons are kept in the bottom-right corner of the screen, behind a small arrow. Move the pointer into the corner, or tap the arrow, and they slide out.
+Up to three buttons are kept in the bottom-right corner of the screen, behind a small arrow. Move the pointer into the corner, or tap the arrow, and they slide out. To keep them out all the time, turn off **Tuck behind a chevron**. See [Choose what the corners do](/shuffle/settings/panels/#choose-what-the-corners-do).
 
 You can also press the arrow, slide along the buttons and let go on the one you want.
 

@@ -30,7 +30,7 @@ Before you type, Ask shows a tile for each Helper. Tap one to open it. **More** 
 
 ## The first time
 
-Ask needs a model, a file it uses to answer, which you download once. The first time you ask, Ask shows the model's name and size, with **Download**. If the computer also needs **llama.cpp**, the program that runs the model, you'll see **Install llama.cpp**. **Not now** hides this until you clear the field.
+Ask needs a model, a file it uses to answer, which you download once. The first time you ask, Ask shows the model's name and size, about 2.5 GB, with **Download**. If the computer also needs **llama.cpp**, the program that runs the model, you'll see **Install llama.cpp**. **Not now** hides this until you clear the field.
 
 ## Codex, for bigger fixes
 

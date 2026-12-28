@@ -30,7 +30,7 @@ Press and hold a note on the board until it lifts, then drop it where you want i
 
 - On a folder or **Inbox**, to move it there.
 - On **Tucked away**, to tuck it away.
-- On a day in the strip, to plan it for that day. **Undo** removes it from that day.
+- On a day in the strip, to plan it for that day. **Undo** removes it from that day. A day that's already over can't take a note.
 - On **Trash**, which shows at the bottom while you hold a note. **Undo** brings it back.
 
 Drop it anywhere else and nothing changes.

@@ -29,6 +29,10 @@ Check for updates stops or warns you before it starts if:
 - Arch, the system Shuffle runs on, has posted a notice since your last update. Read it first.
 - The list changed since you looked. Read it again before updating.
 
+## If an update was cut off
+
+If the power went out or the computer stopped during an update, nothing else can install. Open **Check for updates** and it tells you what to do. **Put it right** clears what the stopped update left behind, and then you can update again. If part of the system was already changed, it asks you to go back to the [restore point](/shuffle/helpers/restore-points/) from before that update first.
+
 ## When part of an update has to wait
 
 Sometimes a new version of KDE Plasma comes out before the matching Shuffle update. The update still works, but some updates have to wait for Shuffle, and the list is split in two:
