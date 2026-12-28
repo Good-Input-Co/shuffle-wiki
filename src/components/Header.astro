@@ -1,40 +1,49 @@
 ---
-// shuffleplasma.com's own top bar on top, with Wiki lit, so the wiki reads as part of the site and the
-// way back is always there. Then one wiki row: the wiki's areas as tabs
-// on the left (wide screens) and search on the right. The wiki's own mark and title are gone from view.
-// On a phone the areas list at the top of the menu instead (the
-// sidebar topics plugin draws it), and the site bar keeps the Shuffle for Plasma mark and Wiki. No Buy button here: the wiki is for help.
+// shuffleplasma.com's own top bar on top, with Wiki lit, so nothing moves on the way between the site
+// and the wiki. Its sizes, colors, words and hover come from that site's stylesheet (.bar, .brand, .nav,
+// .buy-pill, .menu-btn, .sheet): change them there first, then here. Under it, one wiki row: the wiki's
+// areas as tabs (wide screens) and search. On a phone the site's Menu button opens the site's pages, and
+// the wiki row's own button opens the areas and pages (the sidebar topics plugin draws them).
 import Default from "@astrojs/starlight/components/Header.astro";
 
 const topics = Astro.locals.starlightSidebarTopics?.topics ?? [];
 const home = Astro.url.pathname === "/";
 const SITE_URL = "https://shuffleplasma.com/";
 const SITE = [
-  ["workspace", "Your workspace"],
-  ["find", "Find anything"],
-  ["yours", "Make it yours"],
-  ["care", "Looks after itself"],
+  ["workspace", "The Board", "Your apps in one row"],
+  ["find", "Find anything", "Search, Ask, islands"],
+  ["yours", "Make it yours", "Looks and Settings"],
+  ["care", "Looks after itself", "Helpers and updates"],
+  ["updates", "Updates", "Every week"],
 ];
 ---
 
 <div class="sw-header">
   <div class="sw-site">
-    <div class="sw-site-in">
-      <a class="sw-mark" href={SITE_URL}><span class="sw-dot" aria-hidden="true"></span>Shuffle for Plasma</a>
-      <nav class="sw-site-tabs" aria-label="Shuffle for Plasma">
-        {SITE.map(([h, t]) => <a class="sw-pill sw-topic" href={SITE_URL + h}>{t}</a>)}
-        <a class="sw-pill" href="/" aria-current="page">Wiki</a>
+    <div class="sw-wrap">
+      <a class="sw-brand" href={SITE_URL}><img src="/shuffle.svg" alt="" width="26" height="26" />Shuffle <small>for Plasma</small></a>
+      <nav class="sw-nav" aria-label="Shuffle for Plasma">
+        {SITE.map(([h, t]) => <a href={SITE_URL + h}>{t}</a>)}
+        <a class="sw-ext" href="/" aria-current="page">Wiki</a>
       </nav>
+      <button class="sw-menu" type="button" aria-expanded="false" aria-controls="sw-sheet">Menu </button>
+      <a class="sw-buy" href={SITE_URL + "buy"}>Buy $35</a>
     </div>
   </div>
+  <div class="sw-sheet" id="sw-sheet">
+    {SITE.map(([h, t, s]) => <a href={SITE_URL + h}>{t}<span>{s}</span></a>)}
+    <a href="/" aria-current="page">Wiki<span>You're here</span></a>
+  </div>
   <div class="sw-wiki">
-  <nav class="sw-tabs" aria-label="Wiki areas">
-    <a href="/" aria-current={home ? "page" : undefined}>Home</a>
-    {topics.map((t) => (
-      <a href={t.link} aria-current={t.isCurrent ? "page" : undefined}>{t.label}</a>
-    ))}
-  </nav>
-  <div class="sw-row"><Default /></div>
+    <div class="sw-wrap">
+      <nav class="sw-tabs" aria-label="Wiki areas">
+        <a href="/" aria-current={home ? "page" : undefined}>Home</a>
+        {topics.map((t) => (
+          <a href={t.link} aria-current={t.isCurrent ? "page" : undefined}>{t.label}</a>
+        ))}
+      </nav>
+      <div class="sw-row"><Default /></div>
+    </div>
   </div>
 </div>
 
@@ -49,30 +58,60 @@ const SITE = [
     document.addEventListener("DOMContentLoaded", top, { once: true });
     window.addEventListener("load", top, { once: true });
   })();
+  // The site's menu on a phone, as on the site.
+  (function () {
+    var button = document.querySelector(".sw-menu"), sheet = document.getElementById("sw-sheet");
+    button.addEventListener("click", function () {
+      var open = sheet.classList.toggle("open");
+      button.setAttribute("aria-expanded", String(open));
+      button.firstChild.textContent = open ? "Close " : "Menu ";
+    });
+  })();
 </script>
 
 <style>
-  .sw-header { display: flex; flex-direction: column; height: 100%; }
-  .sw-site { flex: none; height: 3.5rem; margin-inline-start: calc(-1 * var(--sl-nav-pad-x)); width: 100vw; box-sizing: border-box; background: var(--sw-chrome); border-bottom: 1px solid var(--sl-color-hairline); }
-  .sw-site-in { max-width: 1180px; height: 100%; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; gap: 12px; }
-  .sw-mark { display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 700; letter-spacing: -0.01em; white-space: nowrap; text-decoration: none; color: var(--sl-color-white); margin-right: auto; }
-  .sw-dot { width: 28px; height: 28px; display: grid; place-items: center; }
-  .sw-dot::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--sl-color-white); }
-  .sw-site-tabs { display: flex; gap: 4px; flex: 1; min-width: 0; }
-  .sw-pill { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 999px; font-size: 14px; font-weight: 600; white-space: nowrap; text-decoration: none; color: var(--sl-color-gray-2); }
-  .sw-pill:hover { background: var(--sw-hover); color: var(--sl-color-white); }
-  .sw-pill[aria-current="page"] { background: var(--sw-selected); color: var(--sl-color-white); }
-  .sw-wiki { flex: 1; min-height: 0; display: flex; align-items: stretch; }
+  .sw-header { height: 100%; }
+  .sw-wrap { width: min(100% - 2 * var(--sw-gut), var(--sw-max)); margin-inline: auto; display: flex; align-items: center; }
+
+  /* The site's bar */
+  .sw-site, .sw-sheet { font-family: "Manrope Variable", Manrope, system-ui, sans-serif; line-height: 1.55; color: var(--sw-ink); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  .sw-site { position: relative; z-index: 40; background: color-mix(in srgb, var(--sw-bg) 86%, transparent); backdrop-filter: saturate(1.4) blur(16px); -webkit-backdrop-filter: saturate(1.4) blur(16px); border-bottom: 1px solid var(--sw-line); }
+  .sw-site .sw-wrap { height: 64px; gap: 20px; }
+  .sw-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: inherit; font-weight: 800; letter-spacing: -.02em; font-size: 18px; white-space: nowrap; }
+  .sw-brand img { max-width: 100%; width: 26px; height: 26px; border-radius: 7px; }
+  .sw-brand small { font-weight: 600; color: var(--sw-ink3); font-size: 14px; letter-spacing: 0; }
+  .sw-nav { display: flex; gap: 2px; margin-left: auto; }
+  .sw-nav a { text-decoration: none; font-size: 14.5px; font-weight: 600; color: var(--sw-ink2); padding: 8px 13px; border-radius: 99px; white-space: nowrap; transition: background .2s, color .2s; }
+  .sw-nav a:hover, .sw-nav a[aria-current="page"] { background: var(--sw-sur2); color: var(--sw-ink); }
+  .sw-nav a.sw-ext::after { content: " ↗"; color: var(--sw-ink3); }
+  .sw-buy { text-decoration: none; background: var(--sw-ink); color: var(--sw-inv); font-weight: 700; font-size: 14.5px; padding: 9px 16px; border-radius: 99px; white-space: nowrap; }
+  .sw-menu { display: none; margin-left: auto; appearance: none; border: 1px solid var(--sw-line); background: var(--sw-sur); border-radius: 99px; height: 38px; padding: 0 14px; font: inherit; color: inherit; font-weight: 700; font-size: 14px; cursor: pointer; }
+  .sw-site :focus-visible, .sw-sheet :focus-visible { outline: 2px solid var(--sw-acc); outline-offset: 3px; border-radius: 6px; }
+  .sw-sheet { display: none; }
+  @media (max-width: 960px) {
+    .sw-nav { display: none; }
+    .sw-menu { display: inline-flex; align-items: center; gap: 8px; }
+    .sw-sheet { display: block; position: fixed; inset: 64px 0 auto 0; background: var(--sw-bg); border-bottom: 1px solid var(--sw-line); padding: 8px var(--sw-gut) 18px; transform: translateY(-8px); opacity: 0; visibility: hidden; transition: opacity .2s, transform .25s cubic-bezier(.2, .8, .2, 1), visibility 0s .25s; z-index: 39; }
+    .sw-sheet.open { opacity: 1; transform: none; visibility: visible; transition: opacity .2s, transform .25s cubic-bezier(.2, .8, .2, 1); }
+    .sw-sheet a { display: flex; justify-content: space-between; text-decoration: none; color: inherit; font-size: 20px; font-weight: 700; padding: 14px 2px; border-bottom: 1px solid var(--sw-line); letter-spacing: -.01em; }
+    .sw-sheet a span { color: var(--sw-ink3); font-weight: 600; font-size: 15px; }
+  }
+
+  /* The wiki's row: it starts under the mark and ends under Buy */
+  .sw-wiki { background: color-mix(in srgb, var(--sl-color-black) 86%, transparent); backdrop-filter: saturate(1.4) blur(16px); -webkit-backdrop-filter: saturate(1.4) blur(16px); border-bottom: 1px solid var(--sw-line); }
+  .sw-wiki .sw-wrap { height: 55px; align-items: stretch; gap: 1.5rem; }
   .sw-row { flex: 1 0 auto; display: flex; align-items: center; }
   .sw-row :global(.header) { display: flex; align-items: center; justify-content: flex-end; gap: 1rem; }
-  .sw-row :global(.title-wrapper) { flex: none; width: 0; overflow: hidden; }
+  .sw-row :global(.title-wrapper) { flex: none; width: 0; margin: 0 -1rem 0 0; padding: 0; overflow: hidden; }
   .sw-row > :global(*) { flex: 1; }
   .sw-tabs { display: none; }
-  @media (max-width: 67.5rem) { .sw-topic { display: none; } .sw-site-tabs { flex: none; } .sw-row :global(site-search kbd) { display: none; } }
+  @media (max-width: 67.5rem) { .sw-row :global(site-search kbd) { display: none; } }
+  @media (max-width: 60rem) { .sw-row :global(.social-icons) { display: none; } }
   @media (min-width: 50rem) {
-    .sw-tabs { display: flex; flex: 0 1 auto; min-width: 0; gap: 0.25rem; overflow-x: auto; scrollbar-width: none; margin-inline-start: -0.75rem; }
-    .sw-tabs a { flex: none; display: flex; align-items: center; padding: 0 0.75rem; font-size: var(--sl-text-sm); font-weight: 600; color: var(--sl-color-gray-2); text-decoration: none; border-bottom: 2px solid transparent; }
+    .sw-tabs { display: flex; flex: 0 1 auto; min-width: 0; gap: 1.5rem; overflow-x: auto; scrollbar-width: none; }
+    .sw-tabs a { flex: none; display: flex; align-items: center; font-size: var(--sl-text-sm); font-weight: 600; color: var(--sl-color-gray-2); text-decoration: none; border-block: 2px solid transparent; }
     .sw-tabs a:hover { color: var(--sl-color-white); }
     .sw-tabs a[aria-current="page"] { color: var(--sl-color-white); border-bottom-color: var(--sl-color-white); }
   }
+  @media (min-width: 50rem) and (max-width: 60rem) { .sw-tabs { gap: 1rem; } .sw-wiki .sw-wrap { gap: 1rem; } }
 </style>

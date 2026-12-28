@@ -7,12 +7,16 @@ the open source parts work. Built with Astro Starlight; published as static file
 
 Three levels, so it holds hundreds of pages without a long list anywhere:
 
-- **Areas** are the tabs along the top: a folder under `src/content/docs/` with an `index.mdx`
-  landing page, listed once in `astro.config.mjs` (`starlightSidebarTopics`) and on the front
-  page (`src/components/Home.astro`).
+- **Areas** are the tabs along the top: a folder under `src/content/docs/`, listed once in
+  `astro.config.mjs` (`AREAS`) and on the front page (`src/components/Home.astro`). A tab opens the
+  first page of its first group, never a list of links; the build works out which page that is. In
+  Releases, give the newest release the lowest `sidebar.order` and the tab opens on it.
 - **Groups** fold open in the left column, one area at a time: a folder inside an area, listed
-  once in `astro.config.mjs` and in the area's `index.mdx`.
+  once in `astro.config.mjs`.
 - **Pages** are Markdown files in a group. A new page lists itself; `sidebar.order` sets its place.
+
+The top bar is shuffleplasma.com's own, copied measure for measure so nothing moves between the two
+sites. When the site's bar changes, change `src/components/Header.astro` with it.
 
 A page with no `##` sections sets `tableOfContents: false`, so no empty "On this page" bar shows.
 
