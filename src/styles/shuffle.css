@@ -50,10 +50,10 @@
    Buy on the right. */
 :root {
   --sw-gut: clamp(16px, 4vw, 48px); --sw-max: 1320px;
-  --sw-bg: var(--sl-color-black); --sw-sur: #151517; --sw-sur2: #1d1d20; --sw-line: #29292e; --sw-ink: #f4f4f8; --sw-ink2: #c3c3cb; --sw-ink3: #8b8b94; --sw-inv: #141414; --sw-acc: #9a80d8;
+  --sw-bg: var(--sl-color-black); --sw-sur: #151517; --sw-sur2: #1d1d20; --sw-line: #29292e; --sw-line2: #3a3a41; --sw-ink: #f4f4f8; --sw-ink2: #c3c3cb; --sw-ink3: #8b8b94; --sw-inv: #141414; --sw-acc: #9a80d8;
   --sl-nav-height: 121px;
 }
-:root[data-theme="light"] { --sw-sur: #ffffff; --sw-sur2: #ebebef; --sw-line: #d9d9e0; --sw-ink: #141414; --sw-ink2: #3f3f47; --sw-ink3: #6f6f79; --sw-inv: #f8f8ff; --sw-acc: #553790; }
+:root[data-theme="light"] { --sw-sur: #ffffff; --sw-sur2: #ebebef; --sw-line: #d9d9e0; --sw-line2: #c6c6cf; --sw-ink: #141414; --sw-ink2: #3f3f47; --sw-ink3: #6f6f79; --sw-inv: #f8f8ff; --sw-acc: #553790; }
 /* A short page has no scroll bar; keep its room, so the bar stays put from page to page. */
 html { scrollbar-gutter: stable; }
 header.header { padding: 0 !important; border-bottom: 0; background: none; z-index: calc(var(--sl-z-index-navbar) + 1); }

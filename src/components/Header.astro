@@ -29,10 +29,13 @@ const SITE = [
         <a class="sw-ext" href="/" aria-current="page">Wiki</a>
       </nav>
       <button class="sw-menu" type="button" aria-expanded="false" aria-controls="sw-sheet">Menu </button>
-      <a class="sw-buy" href={SITE_URL + "buy"}>Buy $35</a>
+      <a class="sw-buy sw-quiet" href={SITE_URL + "buy"}>Buy $35</a>
+      <a class="sw-buy" href={SITE_URL + "try"}>Try it free</a>
     </div>
   </div>
   <div class="sw-sheet" id="sw-sheet">
+    <a href={SITE_URL + "try"}>Try it free<span>30 days, all of it</span></a>
+    <a href={SITE_URL + "buy"}>Buy<span>$35, a lifetime key</span></a>
     {SITE.map(([h, t, s]) => <a href={SITE_URL + h}>{t}<span>{s}</span></a>)}
     <a href="/" aria-current="page">Wiki<span>You're here</span></a>
   </div>
@@ -105,19 +108,30 @@ const SITE = [
   .sw-nav a:hover, .sw-nav a[aria-current="page"] { background: var(--sw-sur2); color: var(--sw-ink); }
   .sw-nav a.sw-ext::after { content: " ↗"; color: var(--sw-ink3); }
   .sw-buy { text-decoration: none; background: var(--sw-ink); color: var(--sw-inv); font-weight: 700; font-size: 14.5px; padding: 9px 16px; border-radius: 99px; white-space: nowrap; }
+  .sw-buy.sw-quiet { background: var(--sw-sur); color: var(--sw-ink); box-shadow: inset 0 0 0 1px var(--sw-line2); margin-right: -10px; }
   .sw-menu { display: none; margin-left: auto; appearance: none; border: 1px solid var(--sw-line); background: var(--sw-sur); border-radius: 99px; height: 38px; padding: 0 14px; font: inherit; color: inherit; font-weight: 700; font-size: 14px; cursor: pointer; }
   .sw-site :focus-visible, .sw-sheet :focus-visible { outline: 2px solid var(--sw-acc); outline-offset: 3px; border-radius: 6px; }
   .sw-sheet { display: none; }
+  @media (min-width: 961px) and (max-width: 1180px) {
+    .sw-site .sw-wrap { gap: 12px; }
+    .sw-brand small { display: none; }
+    .sw-nav a { padding-inline: 7px; font-size: 14px; }
+    .sw-buy.sw-quiet { margin-right: -4px; }
+  }
   @media (max-width: 960px) {
-    .sw-nav { display: none; }
+    .sw-nav, .sw-buy.sw-quiet { display: none; }
     .sw-menu { display: inline-flex; align-items: center; gap: 8px; }
     .sw-sheet { display: block; position: fixed; inset: 64px 0 auto 0; background: var(--sw-bg); border-bottom: 1px solid var(--sw-line); padding: 8px var(--sw-gut) 18px; transform: translateY(-8px); opacity: 0; visibility: hidden; transition: opacity .2s, transform .25s cubic-bezier(.2, .8, .2, 1), visibility 0s .25s; z-index: 39; }
     .sw-sheet.open { opacity: 1; transform: none; visibility: visible; transition: opacity .2s, transform .25s cubic-bezier(.2, .8, .2, 1); }
     .sw-sheet a { display: flex; justify-content: space-between; text-decoration: none; color: inherit; font-size: 20px; font-weight: 700; padding: 14px 2px; border-bottom: 1px solid var(--sw-line); letter-spacing: -.01em; }
     .sw-sheet a span { color: var(--sw-ink3); font-weight: 600; font-size: 15px; }
   }
+  @media (max-width: 640px) {
+    .sw-site .sw-wrap { gap: 10px; }
+    .sw-brand small { display: none; }
+  }
 
-  /* The wiki's row: it starts under the mark and ends under Buy */
+  /* The wiki's row: it starts under the mark and ends under Try it free */
   .sw-wiki { background: var(--sl-color-black); border-bottom: 1px solid var(--sw-line); }
   .sw-wiki .sw-wrap { height: 55px; align-items: stretch; gap: 1.5rem; }
   .sw-row { flex: 1 0 auto; display: flex; align-items: center; }
