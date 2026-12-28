@@ -16,7 +16,10 @@ Three levels, so it holds hundreds of pages without a long list anywhere:
 - **Pages** are Markdown files in a group. A new page lists itself; `sidebar.order` sets its place.
 
 The top bar is shuffleplasma.com's own, copied measure for measure so nothing moves between the two
-sites. When the site's bar changes, change `src/components/Header.astro` with it.
+sites. When the site's bar changes, change `src/components/Header.astro` with it. Both bars are solid.
+On the way down a page the site's bar slides away and the wiki's own stays; it comes back on the way up.
+
+Links to GitHub open a new tab; every other link keeps the reader's tab. `astro.config.mjs` sees to it.
 
 A page with no `##` sections sets `tableOfContents: false`, so no empty "On this page" bar shows.
 
