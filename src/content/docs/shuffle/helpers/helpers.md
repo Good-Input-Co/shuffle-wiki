@@ -12,7 +12,9 @@ sidebar:
 
 Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search, type the Helper's name, such as **Free up space**, and tap it. Every Helper opens this way. Your app list has one entry for all of them, **Helpers**.
 
-To see all the Helpers, tap **Ask** in the row along the top of Search. Each Helper has a tile below the question box. **More** shows the rest.
+To see all the Helpers, tap **Ask** in the row along the top of Search. Seven Helpers show below the question box. The button under them, such as **7 more**, shows the rest.
+
+To choose which seven show, tap **Edit**. Tap a Helper to move it between **Shown** and **One click below**, or drag it where you want it. **Put back** returns to Shuffle's own order. Tap **Done** when you're finished.
 
 To change to another Helper, tap the Helper's name at the top of its window, or press <kbd>F10</kbd>, and pick one from the list.
 
@@ -28,6 +30,7 @@ To change to another Helper, tap the Helper's name at the top of its window, or 
 | [Restore points](/shuffle/helpers/restore-points/) | Shows the saved copies of the system you can go back to. |
 | **Your apps** | Lists the apps you added, biggest first, with a way to remove each one. |
 | **Install an app** | Finds the app for what you need, such as a PDF editor or a photo editor, or the one you name. |
+| [Backup](/shuffle/helpers/backup/) | Copies your files to another drive every day, and gets them back. |
 | [Bring your things](/shuffle/helpers/bring-your-things/) | Copies your files and setup from Windows or another Linux on a drive in this computer. |
 | [Check this PC](/shuffle/helpers/check-this-pc/) | Tells you which parts of this computer work, such as sound, Wi-Fi and the camera. |
 | **Remove an app** | Removes one app, and shows what goes with it first. See below. |

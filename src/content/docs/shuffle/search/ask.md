@@ -26,7 +26,7 @@ Nothing changes on the computer until you open a Helper or tap **Do it**.
 
 ## The Helpers under Ask
 
-Before you type, Ask shows a tile for each Helper. Tap one to open it. **More** shows the rest, including **Layouts** and **Quick actions**. Every Helper also opens from Search's first screen, by typing its name.
+Before you type, Ask shows seven Helpers. Tap one to open it. The button under them, such as **7 more**, shows the rest, including **Quick actions**. **Edit** lets you choose which ones show first. See [Open a Helper](/shuffle/helpers/helpers/#open-a-helper). Every Helper also opens from Search's first screen, by typing its name.
 
 ## The first time
 

@@ -28,7 +28,7 @@ You can also right-click the desktop. See [Change the wallpaper from the desktop
 - **Theme** chooses **Dark**, **Light**, or **Follow the sun**, which is light during the day and dark after sunset.
 - **Primary** tints the backgrounds, and **How much color** sets how strongly. Text stays easy to read.
 - **Highlight** is the color for selected items.
-- **Color windows** gives apps and their title bars the primary color, including Konsole and Kate. **Color Shuffle** does the same for Search, Files, Status pop-ups and Settings.
+- **Color windows** gives apps and their title bars the primary color, including Konsole and Kate. On a new account it's off until you choose a color. **Color Shuffle** does the same for Search, Files, Status pop-ups and Settings.
 
 **Active window outline** draws a line around the window you're typing in when other windows are beside it: **Soft**, **Accent** or **Off**.
 

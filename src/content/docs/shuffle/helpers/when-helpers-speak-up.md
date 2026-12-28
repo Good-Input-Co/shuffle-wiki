@@ -19,6 +19,8 @@ To see everything at once, tap the two eyes in the bottom-left corner. See [Core
 | Updates have waited 7 days | **Updates** along the top, such as **Updates · 12 waiting** | Check for updates |
 | Updates have waited 21 days | An island | Check for updates |
 | The weekly check finds a problem | **Health** along the top | Health check |
+| No backup for 7 days, once you've set one up | **Backup** along the top | Backup |
+| No backup for 14 days, or the backup is damaged | An island | Backup |
 | The drive is failing | An island | Health check |
 | A change stopped because no restore point could be made | An island: **Restore points have stopped** | **Repair restore points**, unless the drive is full. Then free up space first |
 | You download a Windows program (.exe or .msi) | An island, such as **ZoomInstaller.exe is for Windows** | Install an app, searching for the Linux version |

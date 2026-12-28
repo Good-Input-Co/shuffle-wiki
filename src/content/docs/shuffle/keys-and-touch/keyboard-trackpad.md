@@ -19,7 +19,7 @@ It works wherever arrow keys work, terminals included.
 
 ## Use the keys as a touchpad
 
-Tap the mark at the right end of the space bar. The keys dim and the whole keyboard becomes a touchpad.
+On a touchscreen, tap the mark at the right end of the space bar. The keys dim and the whole keyboard becomes a touchpad.
 
 | To | Do this |
 | --- | --- |

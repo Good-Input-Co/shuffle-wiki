@@ -2,7 +2,7 @@
 title: "Shuffle 1.2"
 description: "One desktop on any display. Your open apps stand in one row, and each display shows as many as it has room for."
 sidebar:
-  order: 1
+  order: 2
 ---
 
 One desktop on any display. Your open apps stand in one row. Each display shows as many as it has room for.

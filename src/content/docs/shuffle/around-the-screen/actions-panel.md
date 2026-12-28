@@ -6,7 +6,7 @@ sidebar:
   order: 2
 ---
 
-The bar along the bottom of the screen is the **Actions Panel**. The row of apps and folders in it is the **dock**. From left to right, it has the [islands](/shuffle/around-the-screen/islands/), the dot that opens Search, buttons for Spread, Table and the on-screen keyboard, and your apps and folders. A small arrow in the bottom-right corner holds **Show desktop**, **Layouts** and the quick note. In the bottom-left corner are [Core's eyes](/shuffle/around-the-screen/core-eyes/), which show what Shuffle's Helpers see and what changed lately.
+The bar along the bottom of the screen is the **Actions Panel**. The row of apps and folders in it is the **dock**. From left to right, it has the [islands](/shuffle/around-the-screen/islands/), the dot that opens Search, a button for Spread, and your apps and folders. You can [add buttons](/shuffle/settings/panel-contents/#the-bottom-panel) for Table and the on-screen keyboard. A small arrow in the bottom-right corner holds **Show desktop**, **Layouts** and the quick note. In the bottom-left corner are [Core's eyes](/shuffle/around-the-screen/core-eyes/), which show what Shuffle's Helpers see and what changed lately.
 
 ## Use an app's icon
 
