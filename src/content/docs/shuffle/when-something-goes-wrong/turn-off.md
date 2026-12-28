@@ -1,8 +1,7 @@
 ---
 title: "Turn Shuffle off or remove it"
-description: "In Shuffle Settings, choose About, then Turn off. Removing it takes one line."
+description: "In Shuffle Settings, choose About, then Turn off. Removing it takes one more line."
 keywords: "turn off remove uninstall undo plain plasma back revert"
-tableOfContents: false
 sidebar:
   order: 3
 ---
@@ -11,7 +10,11 @@ sidebar:
 2. Choose **About** on the left, then tap **Turn off** beside **Shuffle is on for you**.
 3. Sign out when it asks. Plain Plasma is back when you sign in.
 
-To remove Shuffle completely, paste this line into Konsole (see [Paste a line into Konsole](/apps/devices-and-files/konsole/)). Your apps and files are never touched.
+## Remove it completely
+
+First turn Shuffle off and sign out, as above. If other people have accounts on this computer, each of them has to do the same. Until then the removal stops, and says who still has Shuffle on.
+
+Then paste this line into Konsole (see [Paste a line into Konsole](/apps/devices-and-files/konsole/)). Your apps and files are never touched.
 
 ```sh frame="terminal" title="Konsole"
 sudo pacman -Rs shuffle-plasma

@@ -18,10 +18,10 @@ A note can be attached to a window, such as a document you're working on. It com
 
 ## See a window's notes
 
-When the window in front has notes, the Notes island on the Actions Panel shows a dot in the top note's colour, with a count if there are several. Tap the dot to show the notes over the window, each where you last left it. Tap the dot again to hide them.
+When the window in front has notes, the Notes island on the Actions Panel shows a dot in the top note's color, with a count if there are several. Tap the dot to show the notes over the window, each where you last left it. Tap the dot again to hide them.
 
 - Tap a note to type in it. <kbd>Esc</kbd> stops typing and keeps what you wrote.
-- Tap the window around the notes, or go to another window, and they shrink to a small dot where the top note was. Tap that dot to open them again.
+- Tap the window around the notes to work in it. The notes stay open beside your work, so you can read and copy from them. They go away when you tap the dot on the Actions Panel.
 
 ## Move, resize and copy
 

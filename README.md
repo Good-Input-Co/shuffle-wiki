@@ -1,21 +1,33 @@
 # Shuffle Wiki
 
-The source of [wiki.shuffleplasma.com](https://wiki.shuffleplasma.com): how to use Shuffle, what
-changed in every release, and how the open parts work.
+The help pages for [Shuffle for Plasma](https://shuffleplasma.com), a desktop for
+any Linux PC, especially tablets. Read them at [wiki.shuffleplasma.com](https://wiki.shuffleplasma.com).
 
-Every page is a Markdown file under `src/content/docs/`. To suggest a change, use "Suggest a
-change to this page" at the bottom of any page, or open an issue here.
+The wiki explains how to use Shuffle, what changed in each release, and how its open source
+parts work.
 
-## Build it
+## Suggest a change
+
+Found a mistake? Choose **Suggest a change to this page** at the bottom of any page, or open an
+issue here. By sending a change, you agree that Good Input may use it. See
+[LICENSE.md](LICENSE.md).
+
+## Run it on your computer
+
+You need Node.js 22.13 or later.
 
 ```sh
 npm ci
 npm run dev      # a live preview at http://localhost:4321
-npm run build    # the finished site in dist/
+npm run build    # the finished site, in dist/
 ```
 
-## Publish it
+Each page is a Markdown file in `src/content/docs/`. [AGENTS.md](AGENTS.md) explains how the
+pages are organized and the writing rules. A change goes live a minute or two after it is merged
+into `main`.
 
-Merging into `main` publishes: Cloudflare builds the site and puts it live within a minute or two.
+## License
 
-How pages are laid out and the rules every page follows are in [AGENTS.md](AGENTS.md).
+The wiki's words and pictures belong to Good Input. [Astro](https://astro.build) and
+[Starlight](https://starlight.astro.build), which run it, keep their own licenses. See
+[LICENSE.md](LICENSE.md).

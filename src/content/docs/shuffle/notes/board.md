@@ -1,7 +1,7 @@
 ---
 title: "Plan your day on the notes board"
-description: "In Search's Notes, tap Pop out. The board shows today's plan, your ideas and every folder."
-keywords: "notes board planner today plan day agenda schedule ideas strip drag note move note trash all notes window"
+description: "In Search, tap Notes, then Open in Notes. The board shows today's plan, your ideas and every folder."
+keywords: "notes board pop out planner today plan day agenda schedule ideas strip drag note move note trash all notes window"
 sidebar:
   order: 2
 ---
@@ -10,7 +10,7 @@ The **notes board** is Notes in a separate window. It shows your notes beside a 
 
 ## Open the board
 
-Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search, tap or click **Notes** in the row along its top, then tap **Pop out**.
+Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search, tap or click **Notes** in the row along its top, then tap **Open in Notes**, the arrow pointing out of a corner near the right end of that row.
 
 ## Plan the day
 
@@ -18,7 +18,7 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search,
 
 - Tap a day in the strip of days to see that day's notes and the days after it. Days with notes have a dot.
 - Tap a row to open the note.
-- Tap the tick at the end of a row to mark the note done. **Done** replaces its time. Tap the tick again to undo it.
+- Tap the check mark at the end of a row to mark the note done. **Done** replaces its time. Tap the check mark again to undo it.
 
 Your next note today is highlighted. The board always opens on today.
 
@@ -30,7 +30,7 @@ Press and hold a note on the board until it lifts, then drop it where you want i
 
 - On a folder or **Inbox**, to move it there.
 - On **Tucked away**, to tuck it away.
-- On a day in the strip, to plan it for that day. **Undo** removes it from that day.
+- On a day in the strip, to plan it for that day. **Undo** removes it from that day. A day that's already over can't take a note.
 - On **Trash**, which shows at the bottom while you hold a note. **Undo** brings it back.
 
 Drop it anywhere else and nothing changes.

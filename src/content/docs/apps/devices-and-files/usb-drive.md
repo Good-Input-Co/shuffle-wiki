@@ -18,6 +18,7 @@ A newly plugged-in drive may not show until a system update finishes. Restarting
 
 ## Still not there
 
+- If the drive is new, it may have nothing on it yet. See [Format a new drive](/shuffle/files/format-a-drive/).
 - Try another USB port, plugged straight into the computer rather than a hub.
 - A memory card from a camera needs a card reader. Check that the card is pushed all the way in.
 - Plug the drive into another computer. If it doesn't show there either, the drive itself may be faulty.

@@ -9,9 +9,13 @@ sidebar:
 
 1. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search, type **What changed**, and tap it.
 2. Find the change in the list.
-3. Tap **Undo** beside it.
+3. Tap **Undo** beside it. It asks first. Tap **Do it**.
 
-The change is undone. If a file has changed since then, it's left alone and nothing is undone.
+To take back only the latest change, tap **Undo it** at the top. That one doesn't ask.
+
+If a file has changed since then, it's left alone and nothing is undone.
+
+For a quicker look, tap the two eyes in the bottom-left corner. **History** lists the same two weeks, and puts a setting back with one tap. See [Core's eyes](/shuffle/around-the-screen/core-eyes/).
 
 Some rows have more options:
 

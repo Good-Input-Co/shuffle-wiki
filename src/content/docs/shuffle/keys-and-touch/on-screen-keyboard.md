@@ -25,7 +25,7 @@ The keyboard also opens on the lock screen and the sign-in screen, where it's al
 - **Letters:** a key types when you lift your finger. You can type with two thumbs at once, and the letters stay in order.
 - **Capitals:** tap **Shift** for one capital. Double-tap it for Caps Lock, and tap it again to turn Caps Lock off.
 - **Accents:** hold a, e, i, o, u, n, c, s or y. Its accents appear above it. Slide to one and lift your finger.
-- **Numbers and symbols:** flick a key down to type the small grey character above it. Or tap **123** for the symbols, and **ABC** to go back.
+- **Numbers and symbols:** flick a key down to type the small gray character above it. Or tap **123** for the symbols, and **ABC** to go back.
 - **Emoji:** tap **123**, then **Emoji**. Swipe across the panel, or tap a category. **ABC** brings the letters back.
 - **Enter:** tap **Go**. Tap **Shift**, then **Go**, for a new line without sending, in most chat boxes.
 - **Tab** moves to the next field. **Esc** is on the symbols layer, or flick **123** down.
@@ -40,7 +40,7 @@ The keyboard also opens on the lock screen and the sign-in screen, where it's al
 | The bottom row, Z to M | `` ) ~ ` € £ § … `` |
 | Comma, period and slash | `< > ?` |
 
-As your finger moves down, the grey character gets bigger. A short move, or a mostly sideways move, types the key's letter instead.
+As your finger moves down, the gray character gets bigger. A short move, or a mostly sideways move, types the key's letter instead.
 
 ## Ctrl and Alt
 

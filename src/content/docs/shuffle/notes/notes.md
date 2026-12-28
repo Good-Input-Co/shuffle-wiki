@@ -37,18 +37,18 @@ The quick note stays on screen while you work in other windows, so you can read,
 
 Tap a note to open it, or pick one with <kbd>Down</kbd> and <kbd>Up</kbd> and press <kbd>Enter</kbd>. If no note matches what you typed, press <kbd>Enter</kbd> to start a new note with those words.
 
-**Expand**, at the right of the row, makes Search fill the screen. **Pop out** opens the [notes board](/shuffle/notes/board/), with the planner for your day.
+Two buttons sit at the right of the row, before the **×**. **Expand** makes Search fill the screen. The one after it, an arrow pointing out of a corner, is **Open in Notes**. It opens the [notes board](/shuffle/notes/board/), with the planner for your day.
 
 ## Change a note
 
-- **Colour:** tap the colour dot beside the note's words, then a colour. The note's paper changes to that colour. See [Make your own note colours](#make-your-own-note-colours).
+- **Color:** tap the color dot beside the note's words, then a color. The note's paper changes to that color. See [Make your own note colors](/shuffle/notes/note-colors/).
 - **Folder:** tap the folder's name under the note. See [Keep notes in folders](/shuffle/notes/folders/).
 - **Window:** tap the pin, or the window's name, under the note to [attach it to a window](/shuffle/notes/window-notes/).
 - **Checklist:** tap **Checklist** to put a box on each line. See below.
 - **Reminder:** tap **Remind**. See [Set a reminder](/shuffle/notes/reminders/).
-- **More:** tap **⋯** for **Copy all**, **Pin**, **Tuck away** and **Remove**.
+- **More:** tap **⋯** for **Copy all**, **Pin to the Actions Panel**, **Tuck away** and **Remove**.
 
-The folder, the pin, **Remind** and the colour dot each open a short list, with the current choice ticked.
+The folder, the pin, **Remind** and the color dot each open a short list, with the current choice checked.
 
 ## Suggestions as you write
 
@@ -58,27 +58,18 @@ Some words bring up a suggestion just under the note. Tap it to accept.
 - Start lines with **-** and a space to turn them into a checklist.
 - Write a **#word**, such as **#garden**, to move the note into that folder. The folder is created if it doesn't exist yet.
 
-## Make your own note colours
-
-You start with five colours, and you can keep up to 12.
-
-- **Make a colour:** tap the colour dot, then **+** at the end of the list. Drag the ring across the colours, from light at the top to dark at the bottom, or tap **Surprise me**. **Keep it** adds it to the list. You can also type a six-digit colour code, such as **#8FC3F0**.
-- **Arrange or remove:** tap **Edit** in the colour list. Drag a colour to move it, and tap **×** to remove it. You can remove the first five too. Notes already in a removed colour keep it.
-
-A new note takes the first colour in your list.
-
 ## Make a checklist
 
 Tap **Checklist**. Each line becomes an item with a box. If there's more than one line, the first one becomes the list's heading.
 
-- Tap a box to tick the item. Tap it again to untick it.
+- Tap a box to check the item. Tap it again to uncheck it.
 - Press <kbd>Enter</kbd> in an item to start a new one below it.
 - Press <kbd>Backspace</kbd> in an empty item to remove it.
 - Tap **Checklist** again to turn it back into plain text. Nothing is lost.
 
 ## Pin, tuck away and remove
 
-- **Pin** shows the note on the Notes island, replacing the note pinned before. Tap it there to open it. **Unpin** removes it.
+- **Pin to the Actions Panel** shows the note on the Notes island, replacing the note pinned before. Tap it there to open it. **Unpin from the Actions Panel** removes it.
 - **Tuck away** hides the note until you need it. You can still see it under the **Tucked away** filter. To put it back in its folder, open the [notes board](/shuffle/notes/board/), tap **Tucked away**, then the note. To undo it right away, tap **Bring back** in the message that appears.
 - **Remove** moves the note to the Trash. **Undo**, in the message that appears, brings it back.
 

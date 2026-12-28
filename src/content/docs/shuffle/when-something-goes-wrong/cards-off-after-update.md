@@ -7,7 +7,7 @@ sidebar:
   order: 5
 ---
 
-Each version of Cards works with one version of Plasma. Plasma updates come out on their own schedule, so sometimes you get a new Plasma before the matching Cards update is ready.
+**Cards** is the part of Shuffle that shows your windows as cards. Each version of it works with one version of Plasma. Plasma updates come out on their own schedule, so sometimes you get a new Plasma before the matching Cards update is ready.
 
 When that happens, nothing breaks. Your windows open as ordinary Plasma windows and everything else in Shuffle keeps working. Cards stays off until the matching update arrives.
 

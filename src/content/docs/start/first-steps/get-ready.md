@@ -7,4 +7,6 @@ sidebar:
   order: 3
 ---
 
-This answer has its own page on the Shuffle site: [Get your PC ready](https://shuffleplasma.com/ready).
+Follow the steps in [Get your PC ready](https://shuffleplasma.com/ready) on the Shuffle site. They cover saving your files, making a USB stick, turning Secure Boot off and installing Linux. It takes about an hour, and you need a USB stick of 8 GB or more.
+
+Do you already have Arch Linux, CachyOS or another Arch-based Linux with KDE Plasma? Go straight to [Install Shuffle](https://shuffleplasma.com/install).

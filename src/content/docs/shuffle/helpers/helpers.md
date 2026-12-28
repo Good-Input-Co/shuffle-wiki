@@ -10,9 +10,11 @@ sidebar:
 
 ## Open a Helper
 
-Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search, type the Helper's name, such as **Free up space**, and tap it. Every Helper opens this way.
+Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search, type the Helper's name, such as **Free up space**, and tap it. Every Helper opens this way. Your app list has one entry for all of them, **Helpers**.
 
 To see all the Helpers, tap **Ask** in the row along the top of Search. Each Helper has a tile below the question box. **More** shows the rest.
+
+To change to another Helper, tap the Helper's name at the top of its window, or press <kbd>F10</kbd>, and pick one from the list.
 
 **Close**, **Not now**, or closing the window closes a Helper. A Helper that's changing something stays open until it's done.
 
@@ -26,6 +28,10 @@ To see all the Helpers, tap **Ask** in the row along the top of Search. Each Hel
 | [Restore points](/shuffle/helpers/restore-points/) | Shows the saved copies of the system you can go back to. |
 | **Your apps** | Lists the apps you added, biggest first, with a way to remove each one. |
 | **Install an app** | Finds the app for what you need, such as a PDF editor or a photo editor, or the one you name. |
+| [Bring your things](/shuffle/helpers/bring-your-things/) | Copies your files and setup from Windows or another Linux on a drive in this computer. |
+| [Check this PC](/shuffle/helpers/check-this-pc/) | Tells you which parts of this computer work, such as sound, Wi-Fi and the camera. |
+| **Remove an app** | Removes one app, and shows what goes with it first. See below. |
+| **Add the app store** | Adds Discover, if this computer doesn't have an app store. See [Add the app store](/apps/getting-apps/add-app-store/). |
 | [Free up space](/apps/devices-and-files/free-up-space/) | Shows everything it would remove before it removes anything. |
 | **Tidy up Downloads** | Finds old downloads, so you can move them to the Trash. See [Free up space](/apps/devices-and-files/free-up-space/). |
 | [Layouts](/shuffle/cards-and-workspaces/layouts/) | Saves and reopens a set of apps. |
@@ -36,11 +42,11 @@ Touch and hold an app in Search or in [Apps](/shuffle/search/apps/), or right-cl
 
 ## The record of changes
 
-Before a Helper changes anything, it writes down what it will change, and how to undo it, in your **notebook**. The notebook is an ordinary folder, **Notebook**, in your **Documents** folder. The file **This computer** in it is the full record, in plain words. [What changed](/shuffle/helpers/undo-a-change/) uses it, so you can undo a change with one tap.
+Before a Helper changes anything, it writes down the change and how to undo it. To read this, open the **Notebook** folder in **Documents**, then the file **This computer**. To undo a change, open [What changed](/shuffle/helpers/undo-a-change/), or tap [Core's eyes](/shuffle/around-the-screen/core-eyes/) in the bottom-left corner.
 
 ## When the computer needs attention
 
-When space runs low, updates have waited too long, or you connect something new, a Helper tells you along the top or on an island. Tap it to open the right Helper. See [When Helpers speak up](/shuffle/helpers/when-helpers-speak-up/).
+When space runs low, updates have waited too long, or you connect something new, a Helper tells you along the top or on an island. Tap it to open the right Helper. See [Messages from Helpers](/shuffle/helpers/when-helpers-speak-up/).
 
 ## What a Helper never does
 

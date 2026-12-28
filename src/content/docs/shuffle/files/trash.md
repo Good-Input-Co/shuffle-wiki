@@ -12,6 +12,7 @@ sidebar:
 
 ## Get them back
 
+- **Right away:** press <kbd>Ctrl</kbd> + <kbd>Z</kbd>.
 - **The last one:** right-click empty space, or touch and hold it, and choose **Restore last trashed item**. Choose it again for the one before.
 - **Any of them:** tap or click **Trash** among the places on the left. Each file shows the folder it came from. Select the ones you want and tap **Restore**. They go back where they were.
 

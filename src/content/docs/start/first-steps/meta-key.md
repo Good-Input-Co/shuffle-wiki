@@ -30,7 +30,3 @@ So when a guide elsewhere says <kbd>Super</kbd> + <kbd>E</kbd>, it means the sam
 | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd> | Opens Files |
 | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>S</kbd> | Shows every open app at once (Spread) |
 | <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>/</kbd> | Shows every keyboard shortcut |
-
-:::note
-Every Meta key on this wiki links to this page.
-:::

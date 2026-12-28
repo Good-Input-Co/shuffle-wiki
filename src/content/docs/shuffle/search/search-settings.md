@@ -14,7 +14,7 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> 
 
 ## Sections
 
-Before you type, **Recent apps** and **Recent files** show the last eight apps and files you opened. Search gets taller to fit the ones you turn on. With both off, Search is just the search box. Drag them to change which comes first.
+Before you type, **Recent apps** and **Recent files** show the last eight apps and files you opened. Search gets taller to fit the ones you turn on. With [Output Browser](/apps/everyday-apps/output-browser/) installed, **Favorites** and **Shelves** show the sites you saved there. With all of them off, Search is just the search box. Drag them to change which comes first.
 
 **Compact** makes Search shorter, and you scroll to see the rest.
 
@@ -24,7 +24,7 @@ Before you type, **Recent apps** and **Recent files** show the last eight apps a
 
 ## The Search button and its key
 
-Under **Search pearl**:
+Under **Search pearl**, the name Settings uses for the button that opens Search:
 
 - **Looks like** chooses how the button that opens Search looks, at the left end of the Actions Panel: a **Pearl** or a **Magnifier**.
 - **Opens with** adds a second shortcut as well as <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>: **Meta+Space**, **Meta+F**, or **Another key**. For another key, press the keys you want, or <kbd>Esc</kbd> to cancel.

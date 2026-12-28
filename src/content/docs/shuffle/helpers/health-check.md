@@ -37,4 +37,4 @@ If the drive reports a problem, copy your files somewhere safe soon. See [Back u
 
 ## Automatic checks
 
-Once a week, the Helpers check the computer in the background. New problems show along the top of the screen. A failing drive shows on an island. See [When Helpers speak up](/shuffle/helpers/when-helpers-speak-up/).
+Once a week, the Helpers check the computer in the background. New problems show along the top of the screen. A failing drive shows on an island. See [Messages from Helpers](/shuffle/helpers/when-helpers-speak-up/).

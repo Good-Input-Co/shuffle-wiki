@@ -17,5 +17,5 @@ When you build a part yourself, you have to keep it working:
 3. If something breaks after an update, you have to undo it yourself.
 
 :::note
-These projects have no human support. To report a problem, open an issue on the project's GitHub page.
+Good Input doesn't help with building them. To report a problem, open an issue on the project's GitHub page.
 :::

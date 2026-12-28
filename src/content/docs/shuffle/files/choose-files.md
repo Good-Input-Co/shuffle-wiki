@@ -38,4 +38,4 @@ A single tap on a file opens it.
 
 ## What you can do with them
 
-While files are selected, the row above them has **Copy**, **Cut**, **Rename** (for one file) and **Move to Trash**. Right-click a file, or tap **⋯**, for everything else: **Open with**, **Compress**, **Hide**, **Properties** and more. See [Rename, compress and organise](/shuffle/files/organise/).
+While files are selected, the row above them has **Copy**, **Cut**, **Rename** (for one file) and **Move to Trash**. Right-click a file, or tap **⋯**, for everything else: **Open with**, **Compress**, **Hide**, **Properties** and more. See [Rename, compress and organize files](/shuffle/files/organise/).

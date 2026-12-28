@@ -9,10 +9,10 @@ sidebar:
 
 Microsoft Office doesn't install here. ONLYOFFICE opens and saves Office files and looks much like Office. If you picked it in Set up, you already have it.
 
-1. Open **Discover**, the app store: press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Discover** and tap it. Not there at all? See [Add the app store](/apps/getting-apps/add-app-store/).
+1. Open **Discover**, the app store: press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Discover** and tap it. If it isn't there, see [Add the app store](/apps/getting-apps/add-app-store/).
 2. Search for **ONLYOFFICE**, click it, then **Install**.
 3. Now double-click any Word, Excel or PowerPoint file in **Files** (<kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd>), and it opens in ONLYOFFICE.
 
 :::note
-LibreOffice, also in Discover, is the other choice.
+LibreOffice, also in Discover, is the other choice. To use Microsoft's own apps in a browser, see [Use Microsoft 365](/apps/everyday-apps/microsoft-365/). For PDFs, see [PDF files](/apps/everyday-apps/pdf/).
 :::

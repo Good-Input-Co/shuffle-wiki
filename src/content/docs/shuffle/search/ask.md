@@ -11,7 +11,7 @@ sidebar:
 ## Ask a question
 
 1. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search.
-2. Tap or click **Ask** in the row along Search's top. The field reads **Ask a question, or find a Helper**.
+2. Tap or click **Ask** in the row along Search's top. The field reads **Find a Helper or Ask a question**.
 3. Type your question. A question is three words or more, or ends with **?**. When you stop typing, the answer appears above the Helpers it suggests. Press <kbd>Enter</kbd> to ask right away.
 
 An answer can take up to a minute on a computer without a fast graphics card. Until then it says **Looking into it…**.
@@ -30,7 +30,7 @@ Before you type, Ask shows a tile for each Helper. Tap one to open it. **More** 
 
 ## The first time
 
-Ask needs a model, a file it uses to answer, which you download once. The first time you ask, Ask shows the model's name and size, with **Download**. If the computer also needs **llama.cpp**, the program that runs the model, you'll see **Install llama.cpp**. **Not now** hides this until you clear the field.
+Ask needs a model, a file it uses to answer, which you download once. The first time you ask, Ask shows the model's name and size, about 2.5 GB, with **Download**. If the computer also needs **llama.cpp**, the program that runs the model, you'll see **Install llama.cpp**. **Not now** hides this until you clear the field.
 
 ## Codex, for bigger fixes
 

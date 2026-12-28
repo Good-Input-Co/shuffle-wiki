@@ -22,7 +22,7 @@ Open the note and tap **Remind**. Choose one of the times it offers:
 - **This evening**, at 7 PM. You'll see it until 6 PM.
 - **Tomorrow**, at 9 AM.
 - **Next time this opens**, on a note [attached to a window](/shuffle/notes/window-notes/). It reminds you the next time that document opens, so it has no date.
-- **Pick a time**. Use the arrows to choose the day, and the hour or quarter hour. Then tap the button below, which names the time you chose, such as **Remind tomorrow at 9:00 AM**.
+- **Pick a time**. Choose the day with **‹** and **›**. Then set the hour and the minutes: swipe up or down on them, turn the mouse wheel over them, or type the number. **9**, **Noon**, **3** and **6**, below, set the usual times. Then tap the button that names the time you chose, such as **Remind tomorrow at 9:00 AM**. A time that has already passed can't be set.
 
 **Remind** then shows the time. The cross beside it removes the reminder. To change the time, tap **Remind** again and choose another.
 

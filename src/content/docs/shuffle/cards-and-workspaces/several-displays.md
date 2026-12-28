@@ -30,7 +30,7 @@ When you unplug a display, nothing closes. Its cards join the row on another dis
 
 ## When you sign in again
 
-The apps that open again after you sign in go back to the display and workspace you left them on. If a display isn't connected any more, its apps open on another one.
+The apps that open again after you sign in go back to the display and workspace you left them on. If a display isn't connected anymore, its apps open on another one.
 
 To choose which apps open again, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings**, choose **Apps and files**, then **What you had open**.
 

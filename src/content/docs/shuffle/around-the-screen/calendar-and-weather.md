@@ -25,7 +25,7 @@ Shuffle reads a calendar from its private address. It can't change the calendar,
 
 The calendar's events show in the calendar, and today's events scroll past beside the bell along the top. If Shuffle can't read the address, it says **Couldn't read this calendar. Check the address.**
 
-Each linked calendar has a colour, and its events are marked with dots in that colour. To change it, choose a new colour beside the calendar's name. **Remove** unlinks the calendar.
+Each linked calendar has a color, and its events are marked with dots in that color. To change it, choose a new color beside the calendar's name. **Remove** unlinks the calendar.
 
 ## Change the clock
 
@@ -34,7 +34,7 @@ In Shuffle Settings, choose **Context**, then **Clock**. You can choose:
 - **Date**, the way the date shows beside the time, or **None**.
 - **Hours**, **12-hour** or **24-hour**, or **Region** to match your region, and how **AM and PM** show.
 - **Seconds**, to show them.
-- **Clock position**, to put the clock at the **Left**, **Center** or **Right** of the panel.
+- **Clock position**, to put the clock in the **Center** of the panel or at the **Right**.
 - **Size**, and under **Font and size**, the clock's **Font**.
 
 ## The weather

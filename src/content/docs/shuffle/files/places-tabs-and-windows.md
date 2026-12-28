@@ -1,6 +1,6 @@
 ---
 title: "Places, tabs and windows in Files"
-description: "Pin your folders as places, open tabs with Ctrl + T, and pop Files out into a separate window."
+description: "Pin your folders as places, open tabs with Ctrl + T, and open Files in a separate window."
 keywords: "places sidebar favourites bookmarks pin folder tabs new tab window pop out expand sort order size icons bigger hidden files show"
 sidebar:
   order: 6
@@ -12,9 +12,9 @@ The places on the left are your usual folders, such as **Home**, **Documents** a
 
 - **Add one:** tap or click **+** beside **Fold**, then **Add this folder** or **Add a folder…**. Or drag a folder into the empty space under the places.
 - **Rename, hide or remove one:** touch and hold it, or right-click it.
-- **Reorder them:** drag a place up or down with the mouse.
+- **Reorder them:** drag one up or down with the mouse, or touch and hold it and then drag. **Recent**, **Trash**, your drives and your phone move too. A drive keeps its spot for the next time you plug it in.
 - **Show or hide them:** tap **+**, then **Show or hide places**.
-- **Make them wider or narrower:** drag their edge. Tap **Fold** to shrink them to a row of icons.
+- **Make them wider or narrower:** drag their edge. Tap **Fold** to shrink them to icons only, and again to open them. Files remembers which you chose.
 
 Places are shared with Dolphin and with every app's Open and Save windows.
 
@@ -37,4 +37,4 @@ The tab row only shows while two or more tabs are open.
 ## Make Files bigger, or open it in a window
 
 - **Expand**, at the top right, makes Files fill the screen. Tap it again to go back to Search's size.
-- **Pop out**, beside it, opens Files in a separate window, with the same tabs. Each Pop out opens another window. Once Files has a window, <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd> brings that window to the front. The window has [one bar along the top](/shuffle/cards-and-workspaces/window-menu/#files-notes-and-settings), with search in it.
+- **Open Files in its own window**, the arrow beside it, opens Files in a separate window with the same tabs. Each time you use it, another window opens. Once Files has a window, <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd> brings that window to the front. The window has [one bar along the top](/shuffle/cards-and-workspaces/window-menu/#files-notes-and-settings), with search in it.

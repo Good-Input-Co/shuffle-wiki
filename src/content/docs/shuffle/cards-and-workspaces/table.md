@@ -8,17 +8,17 @@ sidebar:
 
 A **workspace** is a separate set of cards, such as one for work and one for home. **Table** shows your workspaces as tabs along the top, with each one's cards under it.
 
-When a workspace has many cards, their names get shorter to fit, then the row shows only icons. If the icons still don't fit, the row scrolls to keep the card you pick in view. Drag it, turn the mouse wheel or use the arrow keys to scroll it.
-
 ## Open Table
 
 - Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>W</kbd>. Press it again to close it.
 - Pull down from the top edge of the screen.
-- Tap or click the workspace's name at the top left of the screen.
+- Tap or click the small house or number at the top left of the screen. It stands for the workspace you're on.
 - Move the pointer into the top-left corner of a display.
 - On a touchscreen, swipe up with three fingers. On a touchpad, use four.
 
 <kbd>Esc</kbd> closes Table without changing anything. So does pushing it back up to the top edge before you let go.
+
+When a workspace has many cards, Table shortens their names, then shows only icons. If the icons still don't fit, the row scrolls. Drag it, turn the mouse wheel or use the arrow keys.
 
 ## Keep Table open as a menu bar
 

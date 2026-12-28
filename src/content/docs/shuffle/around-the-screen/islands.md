@@ -21,7 +21,7 @@ When there isn't room for every island, the extra ones go into a round **bubble*
 
 - **Music and video.** Play, pause and skip right on the island. Open it to skip to a point in the track, switch between players, or tap **Show** to bring the player to the front. If you dismiss it, it comes back the next time something plays.
 - **Copies and downloads.** A ring shows the progress. Tap **×** to cancel. Open it to **Pause transfer** or **Resume**. When a download finishes, the island shows **Show in Files**, which opens [Files](/shuffle/search/files/) with the new file selected.
-- **A drive you plug in.** Tap it, or tap **Open**, to see the drive in Files. See [drives](/shuffle/files/drives/).
+- **A drive you plug in.** Tap it, or tap **Open**, to see the drive in Files. See [drives](/shuffle/files/drives/). A drive with nothing on it says **Format** instead. See [Format a new drive](/shuffle/files/format-a-drive/).
 - **An app that needs you.** When an app in the background asks a question, its island shows the app's name and the question. Tap it to bring the app to the front.
 - **A shared screen.** While an app shares or records your screen, a red dot shows, with who can see it. **Stop** ends the share.
 - **Something a Helper wants you to know,** such as the disk filling up. Tap it to open the [Helper](/shuffle/helpers/helpers/) that fixes it. Some ask a question, such as whether to reopen your apps from last time, and open with the choices. If you dismiss it, you won't hear about it again unless it gets worse.
@@ -29,7 +29,7 @@ When there isn't room for every island, the extra ones go into a round **bubble*
 
 ## Notes, Layouts and Show desktop
 
-Three buttons are always there, because they are shortcuts rather than updates. They wait in the bottom-right corner of the screen, behind a small arrow. Move the pointer into the corner, or tap the arrow, and they slide out.
+Up to three buttons are kept in the bottom-right corner of the screen, behind a small arrow. Move the pointer into the corner, or tap the arrow, and they slide out. To keep them out all the time, turn off **Tuck behind a chevron**. See [Choose what the corners do](/shuffle/settings/panels/#choose-what-the-corners-do).
 
 You can also press the arrow, slide along the buttons and let go on the one you want.
 
@@ -39,9 +39,9 @@ You can also press the arrow, slide along the buttons and let go on the one you 
 
 ## Change which islands show
 
-Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings**, choose **Actions**, then **Islands**.
+Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open Shuffle Settings, choose **Actions**, then **Islands**.
 
 - **Islands**, **Show** or **Hide**, turns them all on or off. When they're hidden, only Search's dot is left.
 - **Notes island**, **Layouts island** and **Show desktop island** show or hide those three. Drag them to reorder them. Notes always stays last.
 - **Island style** chooses **In a pill** or **On the panel**. **Spacing** sets how far apart they are.
-- **Islands show** chooses **Everything**, **Music only** or **All but music**. **Island position** chooses where they go. If your panels have Search's dot in two places, you'll see a line there that says where the islands go instead.
+- **Islands show** chooses **Everything**, **Music only** or **All but music**. **Island position** chooses where they go.

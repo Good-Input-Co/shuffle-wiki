@@ -18,7 +18,7 @@ To have each app open full size instead, press <kbd><a href="/start/first-steps/
 
 ## Put a window where you want it
 
-Drag a window by its title bar over another card. Marks show the places it can go. Rest over one, and it fills with colour and the other cards make room.
+Drag a window by its title bar over another card. Marks show the places it can go. Rest over one, and it fills with color and the other cards make room.
 
 - **The left or right side of a card:** it goes beside that card.
 - **The top or bottom of a card:** it goes above or below it.
