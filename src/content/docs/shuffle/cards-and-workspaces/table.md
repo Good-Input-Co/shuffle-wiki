@@ -71,3 +71,4 @@ The mouse wheel moves across the tabs, or across the selected tab's cards.
 - The first workspace on a new install is called **Home**.
 - A workspace you named is kept. One named after an app isn't.
 - A workspace you didn't name is removed once it's empty and you leave it. The top of the screen tells you this while you're in it. Signing out never removes one.
+- The virtual desktops you made in Plasma before you set up Shuffle stay, even when they're empty.

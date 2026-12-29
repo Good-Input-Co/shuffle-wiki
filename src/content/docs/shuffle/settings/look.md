@@ -69,7 +69,7 @@ Shuffle comes with **Colloid**, a free icon pack by vinceliuice. **Get more…**
 
 - **Font for everything** is used by apps, menus, title bars and Settings.
 - **Font for code and terminals** is the one Konsole uses, with every letter the same width.
-- **Text size** makes all text larger or smaller.
+- **Text size** makes text larger or smaller in your apps, the dock, the top bar, Settings, Search, Files, Notes and Control Center. The Helpers' windows, the lock screen, the sign-in screen and the password box keep their size.
 - **Choose each font** sets a font, size and weight for main text, small text, toolbars, menus, title bars and code separately.
 - **Letter edges** has **Smooth the letters**, **Sharpen the letters** and **Color at the edges**, for screens where letters look jagged or have colored edges.
 
