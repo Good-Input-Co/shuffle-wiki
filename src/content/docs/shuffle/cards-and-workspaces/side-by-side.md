@@ -6,7 +6,7 @@ sidebar:
   order: 4
 ---
 
-Shuffle can show two or more apps next to each other on one screen. Shuffle calls this **Bento**.
+Shuffle can show two or more apps next to each other on one screen.
 
 ## Start
 

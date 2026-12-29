@@ -1,7 +1,7 @@
 ---
 title: "Find the version, the Start page and a problem report"
 description: "Press Meta + I and choose About. It has your version, the Start page, a problem report and Turn off."
-keywords: "about version installed start page tour first hand tips problem report bug report save report turn off shuffle set up"
+keywords: "about version installed start page tour first hand tips problem report bug report save report turn off shuffle set up credits licenses colloid manrope lucide"
 sidebar:
   order: 6
 ---
@@ -21,9 +21,13 @@ The top shows Shuffle's version. **Installed** lists the version of each part.
 
 Under **Help**, tap **Save report**. Shuffle saves a file in your **Downloads** folder with your versions, your Shuffle setup and today's system log. The log may mention apps and files you used. Nothing is sent anywhere. **Show** opens the folder.
 
+## What others made
+
+**Made by others** lists the icons, the font and the sound that Shuffle uses from other people, with their makers and licenses. **Website** opens each one's page.
+
 ## Turn the Workspace off
 
-**Shuffle Workspace** is the name Settings uses for Cards. Under it, tap **Turn off** beside **On**. Windows then open and move the way they do in plain Plasma. Spread, Bento and the Workspace swipes stop working until you turn it back on here. See [Turn Cards off](/shuffle/cards-and-workspaces/plasma-desktop/).
+**Shuffle Workspace** is the name Settings uses for Cards. Under it, tap **Turn off** beside **On**. Windows then open and move the way they do in plain Plasma. Spread, windows side by side and the Workspace swipes stop working until you turn it back on here. See [Turn Cards off](/shuffle/cards-and-workspaces/plasma-desktop/).
 
 ## Turn Shuffle off
 

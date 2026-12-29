@@ -15,7 +15,7 @@ Tap or click the network icon near the top right of the screen.
 ## What is in it
 
 - **Networks** and **Bluetooth.** Each shows what you're connected to. Tap one to open its page. See [Connect to Wi-Fi](/apps/devices-and-files/wi-fi/) and [Connect a Bluetooth device](/apps/devices-and-files/bluetooth/).
-- **Volume and brightness.** Drag the slider. Tap the icon beside it for the full page.
+- **Volume and brightness.** Drag the slider. Tap the icon beside it for the full page. When you change them with keys, the bar along the top shows the percentage for a moment.
 - **[Keep awake](/shuffle/around-the-screen/keep-awake/).** While it's on, the screen doesn't dim and the computer doesn't sleep.
 - **The performance profile,** on computers that support it. Tap it to choose between speed and battery life, and to set the level where charging stops. If your computer doesn't support it, you won't see it.
 
