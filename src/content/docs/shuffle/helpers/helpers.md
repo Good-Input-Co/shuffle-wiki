@@ -1,7 +1,7 @@
 ---
 title: "Helpers: what each one does"
 description: "Each Helper does one job, such as updates or freeing up space, and changes nothing until you tap its button."
-keywords: "helpers split rock shuffle core maintenance update free up space clean install remove app uninstall health check restore point what changed tidy downloads notebook"
+keywords: "helpers split rock shuffle core maintenance update free up space clean install remove app uninstall health check fix a problem repair restore point what changed tidy downloads notebook"
 sidebar:
   order: 1
 ---
@@ -26,6 +26,7 @@ To change to another Helper, tap the Helper's name at the top of its window, or 
 | --- | --- |
 | [Check for updates](/shuffle/helpers/check-for-updates/) | Lists every update before it starts, then installs them, with a restore point first. |
 | [Health check](/shuffle/helpers/health-check/) | Checks the computer and shows what's fine and what needs attention. |
+| [Fix a problem](/shuffle/helpers/fix-a-problem/) | Looks for what has gone wrong with the sound, Wi-Fi, screens, an app and more, and offers a repair. |
 | [What changed](/shuffle/helpers/undo-a-change/) | Shows the last two weeks of changes, with a way to undo each one. |
 | [Restore points](/shuffle/helpers/restore-points/) | Shows the saved copies of the system you can go back to. |
 | **Your apps** | Lists the apps you added, biggest first, with a way to remove each one. |

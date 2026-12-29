@@ -29,6 +29,7 @@ Find what you see, then follow its link. Each page starts with the quickest fix.
 | --- | --- |
 | You can't find the app store | [Add the app store](/apps/getting-apps/add-app-store/) |
 | A Windows program (.exe) won't open | [Run a Windows program](/apps/everyday-apps/windows-programs/) |
+| An app broke after an update | [If one app broke after an update](/shuffle/helpers/fix-a-problem/#if-one-app-broke-after-an-update) |
 | An app is out of date | [Keep the computer up to date](/apps/getting-apps/update-apps/) |
 | You want an app gone | [Remove an app](/apps/getting-apps/remove-app/) |
 
@@ -36,6 +37,7 @@ Find what you see, then follow its link. Each page starts with the quickest fix.
 
 | What you see | Where to go |
 | --- | --- |
+| There's no sound, or a screen stays dark | [Find and fix a fault](/shuffle/helpers/fix-a-problem/) |
 | The disk is nearly full | [Free up space](/apps/devices-and-files/free-up-space/) |
 | A USB drive doesn't show up | [A USB drive doesn't show up](/apps/devices-and-files/usb-drive/) |
 | Wi-Fi doesn't connect | [Connect to Wi-Fi](/apps/devices-and-files/wi-fi/) |
@@ -47,6 +49,8 @@ Find what you see, then follow its link. Each page starts with the quickest fix.
 
 ## Still stuck
 
-Try the [Health check](/shuffle/helpers/health-check/) Helper next. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Health check**, and open it. It checks the computer and shows what needs attention.
+Try the [Fix a problem](/shuffle/helpers/fix-a-problem/) Helper. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Fix a problem**, and open it. Choose what is closest, such as **Sound** or **Screens**. It looks for the fault and offers a repair.
+
+If you don't know what's wrong, open [Health check](/shuffle/helpers/health-check/) the same way. It checks the whole computer and shows what needs attention.
 
 To keep a record of the problem, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings**, choose **About**, then tap **Save report** beside **Save a problem report**. It saves your versions and today's system log in one file in your **Downloads** folder. Nothing is sent anywhere.

@@ -3,7 +3,7 @@ title: "Messages from Helpers"
 description: "The Helpers tell you when space runs low, updates wait too long, or something new turns up. Tap the message to fix it."
 keywords: "helpers notices alerts warnings storage full disk updates waiting problem windows program exe restart sign out new device printer downloads pings speak up less more"
 sidebar:
-  order: 5
+  order: 6
 ---
 
 The Helpers check the computer in the background. When something needs attention, they tell you once, along the top of the screen in the [ticker](/shuffle/around-the-screen/notifications/), or on an [island](/shuffle/around-the-screen/islands/) if it's more urgent. Tap the message to open the right Helper.

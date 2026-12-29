@@ -3,7 +3,7 @@ title: "Go back to a restore point"
 description: "Restore points are saved copies of the system. Open Restore points in Search to see them, go back, or clear old ones."
 keywords: "restore point snapshot snapper go back system restore rollback undo update startup menu limine grub delete restore points"
 sidebar:
-  order: 4
+  order: 5
 ---
 
 A **restore point** is a saved copy of the system, so you can put the computer back the way it was. One is made before each update, before a Helper frees up space, installs or removes an app, and at other times, such as when the computer starts. Old ones are cleared automatically.

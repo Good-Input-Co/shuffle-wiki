@@ -3,7 +3,7 @@ title: "Bring your files and setup from Windows or another Linux"
 description: "Bring your things copies your folders, bookmarks and more from another system on a drive in this computer. It changes nothing on the old drive."
 keywords: "bring your things import migrate migration move transfer files old computer windows from windows bitlocker recovery key bookmarks sticky notes wallpaper ssh dual boot old drive"
 sidebar:
-  order: 8
+  order: 9
 ---
 
 **Bring your things** copies your files and parts of your setup from another system, such as Windows, when its drive is in this computer or plugged into it. It never changes the old drive, and never replaces a file you already have here.

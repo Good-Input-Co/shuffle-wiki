@@ -4,7 +4,7 @@ description: "What changed lists the last two weeks of changes, with Undo beside
 keywords: "undo revert go back change what changed history restore rollback mistake"
 tableOfContents: false
 sidebar:
-  order: 6
+  order: 7
 ---
 
 1. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search, type **What changed**, and tap it.
