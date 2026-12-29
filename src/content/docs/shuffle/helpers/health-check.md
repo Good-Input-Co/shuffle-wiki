@@ -25,6 +25,7 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search,
 - **Installed apps:** whether there's a problem with the list of installed apps.
 - **Restart:** whether the computer needs a restart to finish an update.
 - **Settings files:** new settings files that an update saved next to yours.
+- **Backup:** if you set one up, whether it's up to date. See [Back up your files](/shuffle/helpers/backup/).
 - **Old downloads** and **Old copies:** how much space old downloads and old copies of updates take up.
 
 ## When a row needs attention

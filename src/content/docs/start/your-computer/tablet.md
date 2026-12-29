@@ -26,7 +26,7 @@ On the tablet screen, the Actions Panel along the bottom only shows with Spread 
 
 ## Type
 
-With no keyboard attached, tap a text field and the [on-screen keyboard](/shuffle/keys-and-touch/on-screen-keyboard/) opens. The keyboard button on the Actions Panel opens and closes it too. Hold the space bar to [move the cursor](/shuffle/keys-and-touch/keyboard-trackpad/).
+With no keyboard attached, tap a text field and the [on-screen keyboard](/shuffle/keys-and-touch/on-screen-keyboard/) opens. Drag it up by the line along its top to float it over your windows. **Keyboard** in Control Center opens and closes it too. Hold the space bar to [move the cursor](/shuffle/keys-and-touch/keyboard-trackpad/).
 
 **Tablet mode**, in **Keyboard, mouse and touch** in **Settings**, makes buttons easier to tap and opens the on-screen keyboard. **When needed** turns it on when the keyboard is folded away or detached. See [Change the keyboard](/shuffle/keys-and-touch/keyboard-settings/).
 

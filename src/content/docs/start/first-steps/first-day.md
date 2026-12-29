@@ -26,7 +26,8 @@ The Start page opens when you sign back in. Here you choose your **Theme** and y
 
 ## What Set up changes for you
 
-- **The Actions Panel** keeps the apps pinned to your old bottom panel, and adds **Notes** and **Settings**.
+- **The Actions Panel** keeps the apps pinned to your old bottom panel, and adds **Notes** and **Settings**. If nothing was pinned there, it starts with **Files**, Discover, Firefox and a terminal too.
+- **Your windows** are black and gray until you choose a color.
 - **The wallpaper** changes to one of Shuffle's if you still had the one the computer came with. A picture you chose stays.
 - **The desktop's icons** are hidden. Your files stay in the **Desktop** folder, which you can open in [Files](/shuffle/search/files/).
 - **Keys:** <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> opens [Search](/shuffle/search/search/), <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>E</kbd> opens Files, and <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd> opens System Monitor, unless you had given those keys to something else.

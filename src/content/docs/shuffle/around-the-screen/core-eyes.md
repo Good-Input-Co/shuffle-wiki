@@ -16,6 +16,8 @@ Tap or click the eyes, or press <kbd><a href="/start/first-steps/meta-key/">Meta
 
 **Never** lists what Core can't see, such as your windows, what you type, web pages, your messages, the microphone and the camera.
 
+On a few days of the year, the lake behind the eyes has something special to show. **Not this day** puts the ordinary lake back, that year and every other. To turn them all off, open **Settings**, choose **Panels**, and turn off **Special days at the lake**.
+
 ## History: what changed
 
 **History** lists the last 14 days: settings, updates, apps added or removed, and anything that stopped working.

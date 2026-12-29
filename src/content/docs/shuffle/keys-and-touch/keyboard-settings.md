@@ -27,6 +27,6 @@ Under **Languages you type in**:
 Under **Touch screen and on-screen keyboard**:
 
 - **Tablet mode** makes buttons easier to tap and opens the on-screen keyboard. Choose **When needed**, **Always** or **Never**.
-- **On-screen keyboard** chooses the [Shuffle Keyboard](/shuffle/keys-and-touch/on-screen-keyboard/), or **None** to turn it off. It shows in tablet mode, or when you tap a text field with no keyboard connected.
+- **On-screen keyboard** chooses the [Shuffle Keyboard](/shuffle/keys-and-touch/on-screen-keyboard/), or **None** to turn it off. It shows in tablet mode, or when you tap a text field with no keyboard connected. To use it with a mouse, see [Use it with a mouse](/shuffle/keys-and-touch/on-screen-keyboard/#use-it-with-a-mouse).
 - **Shuffle Keyboard languages** chooses the languages of the on-screen keyboard.
 - **Pens, controllers and more** has the settings for a touch monitor, a pen or drawing tablet, and game controllers.
