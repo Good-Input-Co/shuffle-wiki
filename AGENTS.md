@@ -50,7 +50,15 @@ These come from the product owner. Every page follows them as written.
 
 ## Who edits
 
-Changes come in as pull requests, and the product owner approves each one before it is merged.
+Changes come in as pull requests. Three rules hold for each one:
+
+- Agree with the product owner on what a page says and looks like before you build it. For a new
+  layout, show a picture.
+- Change only what was asked for. Report anything else you find.
+- Nothing merges until the product owner has seen the finished page on their own PC and accepted it,
+  because merging publishes. If they can't see it there, say so, say how you tried it, and wait for
+  a yes.
+
 Readers suggest changes with "Suggest a change to this page", which opens the file on GitHub.
 Nobody edits the live site directly, and this repository doesn't answer support questions.
 
