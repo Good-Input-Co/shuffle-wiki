@@ -3,7 +3,7 @@ title: "Back up your files to another drive"
 description: "Backup copies your files to a USB drive every day while the drive is plugged in, locked with a password you pick."
 keywords: "backup back up backups usb drive external disk restore get files back restic password daily photos documents lost deleted new computer"
 sidebar:
-  order: 9
+  order: 10
 ---
 
 **Backup** keeps a locked copy of your files on another drive. After you set it up, it runs by itself once a day while the drive is plugged in.

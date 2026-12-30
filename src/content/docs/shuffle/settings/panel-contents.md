@@ -22,7 +22,7 @@ Choose **Context**:
 Choose **Actions**:
 
 - **Pearls** are the round buttons at the left end of the panel. Turn **Spread**, **Table** and **Keyboard** on or off here. **Keyboard** opens the [on-screen keyboard](/shuffle/keys-and-touch/on-screen-keyboard/), and works with a mouse too. **Search**, the dot, is always there.
-- **Size and icons** sets the **Panel height** and the **Icon size**. **Running apps** chooses how open apps are marked.
+- **Size and icons** sets the **Panel height** and the **Icon size**. If you choose icons too large for the panel, the panel grows to fit them. **Running apps** chooses how open apps are marked.
 - **Apps and folders** lists your **Pinned apps**. Drag a handle to change the order, or **Unpin** one. **Add apps** pins more. Under **Folders**, **New folder** groups two or more apps, and **Rename** and **Ungroup** change a folder. **Folder look** chooses how folders look on the dock: **Badge**, which shows the first four apps, **Pearl**, or **Shuffle color**, which uses your look's two colors.
 - **Islands** chooses which [islands](/shuffle/around-the-screen/islands/) show.
 

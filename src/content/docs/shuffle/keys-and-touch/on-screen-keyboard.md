@@ -14,7 +14,7 @@ On a touchscreen, the **Shuffle Keyboard** opens when you tap a text field, and 
 - Or tap **Keyboard** in [Control Center](/shuffle/around-the-screen/control-center/) or the [system tray](/shuffle/around-the-screen/system-tray/), or the keyboard button on the Actions Panel, if you've [turned it on](/shuffle/settings/panel-contents/#the-bottom-panel). Tap it again to close the keyboard.
 - Tap **Hide** on the keyboard to close it.
 
-The keyboard only opens when you tap a text field. Tapping the dock or another window doesn't open it. Tapping a field that already has the cursor opens it again.
+The keyboard only opens when you tap a text field. Tapping the dock or another window doesn't open it. Tapping a field that already has the cursor opens it again. So does tapping an empty page in a text editor.
 
 After you type on a physical keyboard, tapping a field doesn't open the on-screen keyboard for 10 minutes. **Keyboard** in Control Center opens it at any time.
 
@@ -22,7 +22,7 @@ The keyboard also opens on the lock screen and the sign-in screen. In a terminal
 
 ## Float it over your windows
 
-The keyboard starts at the bottom edge, and the window you type in makes room for it. You can also let it float. Your windows and the dock then stay as they are.
+On a touchscreen, the keyboard starts at the bottom edge, and the window you type in makes room for it. On a display you can't touch, such as a monitor, it starts floating. You can change either one. While it floats, your windows and the dock stay as they are.
 
 The strip along the top of the keyboard has a short line in the middle. That's where you take hold of it.
 

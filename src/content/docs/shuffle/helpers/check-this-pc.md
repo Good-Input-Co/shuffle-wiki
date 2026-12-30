@@ -3,7 +3,7 @@ title: "Check which parts of this PC work"
 description: "Check this PC looks at the graphics, Wi-Fi, sound, camera and more, and tells you what works. You choose whether to share the result."
 keywords: "check this pc compatible compatibility hardware supported test sound camera touch screen pen wifi bluetooth fingerprint sleep report model list"
 sidebar:
-  order: 7
+  order: 8
 ---
 
 **Check this PC** tells you, part by part, what works on this computer. It only looks, and changes nothing.
