@@ -3,7 +3,7 @@ title: "Change how Search looks and opens"
 description: "Press Meta + I, choose Search and Ask, then Search. Choose its modes, what it shows and the key that opens it."
 keywords: "search settings modes order sections recent apps recent files compact smaller search pearl magnifier opens with meta space meta f shortcut key notes in results"
 sidebar:
-  order: 8
+  order: 9
 ---
 
 Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open Shuffle Settings, choose **Search and Ask**, then **Search**. A picture at the top shows Search as it will look.

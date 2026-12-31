@@ -1,7 +1,7 @@
 ---
 title: "Change what the panels hold"
 description: "Press Meta + I, choose Panels, then Context for the top panel or Actions for the bottom one."
-keywords: "context panel actions panel dock settings pearls spread table keyboard pinned apps folders icon size panel height running apps workspaces on the bar workspace glyph pinned workspaces app name"
+keywords: "context panel actions panel dock settings pearls spread table keyboard voice microphone order pinned apps folders icon size panel height running apps workspaces on the bar workspace glyph pinned workspaces app name"
 sidebar:
   order: 4
 ---
@@ -21,7 +21,7 @@ Choose **Context**:
 
 Choose **Actions**:
 
-- **Pearls** are the round buttons at the left end of the panel. Turn **Spread**, **Table** and **Keyboard** on or off here. **Keyboard** opens the [on-screen keyboard](/shuffle/keys-and-touch/on-screen-keyboard/), and works with a mouse too. **Search**, the dot, is always there.
+- **Pearls** are the round buttons at the left end of the panel. Turn **Spread**, **Table**, **Keyboard** and **Voice** on or off here. **Keyboard** opens the [on-screen keyboard](/shuffle/keys-and-touch/on-screen-keyboard/), and works with a mouse too. **Voice** lets you [search by voice](/shuffle/search/voice/). **Search**, the dot, is always there. Drag a row to change the order of the buttons, Search too.
 - **Size and icons** sets the **Panel height** and the **Icon size**. If you choose icons too large for the panel, the panel grows to fit them. **Running apps** chooses how open apps are marked.
 - **Apps and folders** lists your **Pinned apps**. Drag a handle to change the order, or **Unpin** one. **Add apps** pins more. Under **Folders**, **New folder** groups two or more apps, and **Rename** and **Ungroup** change a folder. **Folder look** chooses how folders look on the dock: **Badge**, which shows the first four apps, **Pearl**, or **Shuffle color**, which uses your look's two colors.
 - **Islands** chooses which [islands](/shuffle/around-the-screen/islands/) show.
