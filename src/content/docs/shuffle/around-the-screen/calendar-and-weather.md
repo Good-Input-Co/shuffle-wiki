@@ -43,6 +43,7 @@ Tap or click the weather icon near the top right of the screen. The weather page
 
 To change it, open Shuffle Settings, choose **Context**, then **Weather**:
 
-- **Show the weather** shows or hides the icon in the panel.
+- **Show in the top bar** shows or hides the icon in the panel.
+- **Show on Core's page** shows or hides the temperature on the page that [Core's eyes](/shuffle/around-the-screen/core-eyes/) open. Until you change it, it follows the switch above it.
 - **Temperature** chooses **Fahrenheit** or **Celsius**.
 - **Use online weather** gets the forecast from the internet when the computer doesn't have a weather source. It sends your rough location to the weather service.
