@@ -11,7 +11,7 @@ Once Shuffle is [installed](/start/first-steps/install/), the **Set up Shuffle**
 ## Set up Shuffle
 
 1. **Welcome to Shuffle** shows a picture of your desktop. Drag the line across it to see it with Shuffle on. Then tap **Set up Shuffle**.
-2. **Pack your bag** lists apps this computer doesn't have yet, such as [**Output**](/apps/everyday-apps/output-browser/), Shuffle's web browser, **Ghostty** and **ONLYOFFICE**. The **App store** is already in the bag if you don't have one. Tap an app to add it or take it out. All of them are optional.
+2. **Pack your bag** lists apps this computer doesn't have yet, such as [**Output**](/apps/everyday-apps/output-browser/), Shuffle's web browser, **Ghostty** and **ONLYOFFICE**. The **App store** is already in the bag if you don't have one. Tap an app to add it or take it out. All of them are optional, and the Start page offers them again.
 3. Tap **Set up Shuffle**, or **Set up and add** if there are apps in the bag. If the apps need your password, you enter it once, before anything changes.
 4. Wait while Shuffle is set up. Any apps you picked arrive after that, one by one. Your open windows stay open.
 5. Save your work, then tap **Sign out now**. Signing out closes your apps.
@@ -22,7 +22,7 @@ If an app doesn't arrive, Set up names it. Tap **Try again**, or add it later fr
 
 The Start page opens when you sign back in. Here you choose your **Theme** and your two colors, choose a picture of your own, and pick what your panels, Search and Control Center hold.
 
-**Apps** is about your dock. Under **On your dock**, drag an app to move it, or drop one app on another to make a folder. With a finger, rest on the app for a moment before you drag. Under **Ready to add**, tap an app to put it on the dock. **Start a folder** adds a folder of apps you have, such as **Create** or **Play**. **Hide what you won't open** takes system apps out of your list of apps. Search still finds them.
+**Apps** is about your dock. Under **On your dock**, drag an app to move it, or drop one app on another to make a folder. With a finger, rest on the app for a moment before you drag. Under **Ready to add**, tap an app to put it on the dock. An app with a download arrow isn't on this computer yet. Tap it to download it, or tap **More to download** to see them all. **Start a folder** adds a folder of apps you have, such as **Create** or **Play**. **Hide what you won't open** takes system apps out of your list of apps. Search still finds them.
 
 **Start the tour** teaches five moves on your own desktop, in about two minutes: **Find anything**, **Step back**, **Side by side**, **Every workspace** and **This computer**. **Show me** does a move for you. The Start page opens each time you sign in until you've done the tour, or until you turn off **Show when I sign in**.
 

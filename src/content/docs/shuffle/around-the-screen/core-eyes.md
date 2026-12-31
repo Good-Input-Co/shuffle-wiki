@@ -1,22 +1,28 @@
 ---
 title: "Core's eyes: what Shuffle sees, and what changed"
-description: "Tap the two eyes in the bottom-left corner, or press Meta + H. See what needs you, look through two weeks of changes, and put one back."
-keywords: "core eyes bottom left corner history undo put back sees what changed setting changed back privacy watching look through its eyes close meta h"
+description: "Tap the two eyes in the bottom-left corner, or press Meta + H. See what's worth a look, look through two weeks of changes, and put one back."
+keywords: "core eyes bottom left corner history undo put back sees watching worth a look got it what changed setting changed back privacy watching look through its eyes close meta h"
 sidebar:
   order: 3.5
 ---
 
 The two small eyes in the bottom-left corner belong to **Core**, the part of Shuffle that runs the [Helpers](/shuffle/helpers/helpers/). They show what it's looking at and what changed on this computer. Core follows fixed rules. It isn't an AI, and everything it notes stays on this computer.
 
-Tap or click the eyes, or press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>H</kbd>. Do the same again to close them. **Sees** and **History**, at the top, switch between the two pages.
+Tap or click the eyes, or press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>H</kbd>. Do the same again to close them. **Watching** and **History** switch between the two pages.
 
-## Sees: what needs you now
+At the top, under the picture of the lake, are the date and the temperature. To show or hide the temperature, see [the weather](/shuffle/around-the-screen/calendar-and-weather/#the-weather).
 
-**Sees** lists what Core knows about, such as space, updates and problems. If something needs you, it's at the top, under **Needs you**, and a mark shows beside the eyes until you've answered it. Tap a line with an arrow to open the Helper that deals with it.
+## Watching: what's worth a look now
 
-**Never** lists what Core can't see, such as your windows, what you type, web pages, your messages, the microphone and the camera.
+**Watching** lists what Core knows about, such as space, updates and problems. It shows the same things as the [Health check](/shuffle/helpers/health-check/).
 
-On a few days of the year, the lake behind the eyes has something special to show. **Not this day** puts the ordinary lake back, that year and every other. To turn them all off, open **Settings**, choose **Panels**, and turn off **Special days at the lake**.
+- **Needs you** comes first, if something can't wait. A mark shows beside the eyes until you've answered it.
+- **Worth a look** has a button beside each thing. The button opens the Helper that deals with it. **Turn it off** is for something that still starts when you sign in, although its program is gone. [What changed](/shuffle/helpers/undo-a-change/) can undo it.
+- **Everything else is fine** lists the rest. Tap a line with an arrow to open its Helper.
+
+**What it never sees**, at the end, opens the list of what Core can't see, such as your windows, what you type, web pages, your messages, the microphone and the camera.
+
+On a few days of the year, the lake has something special to show. **Not this day** puts the ordinary lake back, that year and every other. To turn them all off, open **Settings**, choose **Panels**, and turn off **Special days at the lake**.
 
 ## History: what changed
 
@@ -25,6 +31,7 @@ On a few days of the year, the lake behind the eyes has something special to sho
 - Tap a change to see exactly what changed. Tap it again to fold it.
 - **Put back** gives a setting its old value again, right away. **Undo** shows for a few seconds in case you didn't mean it, and stays on its row in the list after that.
 - Changes to apps, updates and services open [What changed](/shuffle/helpers/undo-a-change/), where you decide.
+- **Core looked at**, at the top, opens what Core checked today and what it found.
 - To find a change, type in **Find a change**. You can type a setting, an app, a version or a day.
 - Tap a day in the row of days, or slide across several, to see only those. **Day** and **Cause** choose how the list is grouped.
 

@@ -20,7 +20,7 @@ When there isn't room for every island, the extra ones go into a round **bubble*
 ## What each island shows
 
 - **Music and video.** Play, pause and skip right on the island. Open it to skip to a point in the track, switch between players, or tap **Show** to bring the player to the front. If you dismiss it, it comes back the next time something plays.
-- **Copies and downloads.** A ring shows the progress. Tap **×** to cancel. Open it to **Pause transfer** or **Resume**. When a download finishes, the island shows **Show in Files**, which opens [Files](/shuffle/search/files/) with the new file selected.
+- **Copies and downloads.** A ring shows the progress. Tap **×** to cancel. Open it to **Pause transfer** or **Resume**. When a download finishes, the island shows **Show in Files**, which opens [Files](/shuffle/search/files/) with the new file selected. After a browser finishes a download, its island stays for a minute. Then it waits under the bell, with your other [notifications](/shuffle/around-the-screen/notifications/).
 - **A drive you plug in.** Tap it, or tap **Open**, to see the drive in Files. See [drives](/shuffle/files/drives/). A drive with nothing on it says **Format** instead. See [Format a new drive](/shuffle/files/format-a-drive/).
 - **An app that needs you.** When an app in the background asks a question, its island shows the app's name and the question. Tap it to bring the app to the front.
 - **A shared screen.** While an app shares or records your screen, a red dot shows, with who can see it. **Stop** ends the share.
@@ -29,12 +29,12 @@ When there isn't room for every island, the extra ones go into a round **bubble*
 
 ## Notes, Layouts and Show desktop
 
-Up to three buttons are kept in the bottom-right corner of the screen, behind a small arrow. Move the pointer into the corner, or tap the arrow, and they slide out. To keep them out all the time, turn off **Tuck behind a chevron**. See [Choose what the corners do](/shuffle/settings/panels/#choose-what-the-corners-do).
+Up to three buttons are kept in the bottom-right corner of the screen, behind a small arrow. Move the pointer into the corner, or tap the arrow, and they slide out. To keep them out all the time, rest the pointer on them, or tap the arrow, then tap the second arrow that shows beside them. Tap it again to tuck them away. The same switch is **Tuck behind a chevron** in Settings. See [Choose what the corners do](/shuffle/settings/panels/#choose-what-the-corners-do).
 
 You can also press the arrow, slide along the buttons and let go on the one you want.
 
 - **Notes.** Tap the **+** to open the [quick note](/shuffle/notes/notes/), ready to type. A note you pin in Notes shows as an island beside the dock, and tapping it opens it. When the window in front has [notes attached](/shuffle/notes/window-notes/), a dot shows on the Notes island. Tap it to see those notes.
-- **Layouts.** The disc opens your saved [Layouts](/shuffle/cards-and-workspaces/layouts/). Tap **Open** beside one to open it, or **Save what's open** to save what's on screen now as a new Layout. Tap a saved Layout anywhere except its **Open** button for **Pin to dock** and **Remove**. This button only shows when you have a Layout that fits the displays you have connected.
+- **Layouts.** The disc opens your saved [Layouts](/shuffle/cards-and-workspaces/layouts/). Tap **Open** beside one to open it, or **Save what's open** to save what's on screen now as a new Layout. Tap a saved Layout anywhere except its **Open** button for **Pin to dock** and **Remove**.
 - **Show desktop.** Tap the disc to move every window out of the way and see the desktop. The arrow is lit while the desktop shows. Tap it again, or bring any window to the front, and everything comes back.
 
 ## Change which islands show

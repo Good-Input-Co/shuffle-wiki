@@ -12,9 +12,9 @@ sidebar:
 
 You can add it while you set up Shuffle, where it's called **Output**. To add it later:
 
-1. Open [goodinput.co/output](https://goodinput.co/output) in the browser you have, and tap **Download the alpha**. It's about 113 MB.
-2. Open [Files](/shuffle/search/files/), then **Downloads**, and open the file that starts with **Output**. Files asks whether to run it. Tap **Run**.
-3. Tap **Install**. It needs no password.
+1. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings** and choose **About**.
+2. Tap **Open** beside **Start page**, then **Apps**.
+3. Under **Ready to add**, tap **Output**. If you don't see it, tap **More to download** first. It's a download of about 110 MB, and it needs no password.
 4. When it's done, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Output Browser** and tap it.
 
 ## Tabs
