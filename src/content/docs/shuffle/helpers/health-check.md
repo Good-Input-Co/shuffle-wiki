@@ -14,7 +14,7 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search,
 
 ## What it checks
 
-- **Space:** how much space is left on the disk. If it's low, you can open [Free up space](/apps/devices-and-files/free-up-space/).
+- **Space:** how much space is left on the disk. If less than 50 GB is free, or a quarter of a disk smaller than 200 GB, it needs attention. You can [choose another number](/shuffle/helpers/when-helpers-speak-up/#change-what-they-tell-you-about). If space is low, you can open [Free up space](/apps/devices-and-files/free-up-space/).
 - **Updates:** whether updates are waiting. You can open [Check for updates](/shuffle/helpers/check-for-updates/).
 - **Services:** whether everything that runs in the background has started.
 - **Restore points:** whether [restore points](/shuffle/helpers/restore-points/) are being made, and how old the newest one is. If one couldn't be made, **Repair them** gets them working again.

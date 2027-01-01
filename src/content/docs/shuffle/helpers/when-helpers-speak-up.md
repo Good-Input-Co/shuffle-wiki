@@ -14,8 +14,8 @@ To see everything at once, tap the two eyes in the bottom-left corner. See [Core
 
 | When | What you see | Tap it to open |
 | --- | --- | --- |
-| The disk is 75% full | **Storage** along the top, such as **Storage · 76% full** | Free up space |
-| The disk is 90% full, or filling fast | An island | Free up space |
+| The disk has less than 50 GB free, or a quarter of a disk smaller than 200 GB | **Storage** along the top, such as **Storage · 84% full** | Free up space |
+| The disk has less than 20 GB free, or a tenth of a smaller disk, or it's filling fast | An island | Free up space |
 | Updates have waited 7 days | **Updates** along the top, such as **Updates · 12 waiting** | Check for updates |
 | Updates have waited 21 days | An island | Check for updates |
 | The weekly check finds a problem | **Health** along the top | Health check |
@@ -44,5 +44,6 @@ Nothing restarts or signs out without your OK. Tapping the message only asks.
 Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open Shuffle Settings and choose **Helpers**.
 
 - **Show reminders** turns the messages about a filling drive, waiting updates and problems on or off. When it's off, you can still open every Helper from Search.
-- **Pings for** sets how soon you hear about things. **Less** waits until the disk is fuller and updates are further behind. **More** tells you sooner. The line below shows the current levels.
+- **Pings for** sets how soon you hear about things. **Less** waits until updates and backups are further behind. **More** tells you sooner. The line below shows the current level.
+- **Low space warning** sets how much free space is too little. The Health check goes by the same number.
 - **Health check**, **Windows programs**, **Tidy up Downloads**, **New devices** and **After Do Not Disturb** each turn one kind of message on or off.

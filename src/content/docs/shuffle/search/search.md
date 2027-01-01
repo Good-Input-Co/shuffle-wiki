@@ -14,6 +14,8 @@ Search is how you open apps, files and settings in Shuffle. What you type stays 
 - Or tap or click the dot at the left end of the Actions Panel, along the bottom of the screen.
 - In [Spread](/shuffle/cards-and-workspaces/spread/), just start typing. Search opens inside Spread with what you typed.
 
+You can also [search by voice](/shuffle/search/voice/).
+
 You can add a second key, such as <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>Space</kbd>. See [Change how Search looks and opens](/shuffle/search/search-settings/).
 
 ## Find something
