@@ -6,7 +6,7 @@ sidebar:
   order: 2.5
 ---
 
-The **Desktop and wallpaper** window has every choice for the picture behind your windows, and for the files on your desktop, and for what a click on it does. Changes show right away.
+The **Desktop and wallpaper** window has every choice for the picture behind your windows, the files on your desktop, and what a click on it does. Changes show right away.
 
 ## Open it
 
