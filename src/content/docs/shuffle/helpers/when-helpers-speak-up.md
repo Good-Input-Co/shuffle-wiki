@@ -16,6 +16,7 @@ To see everything at once, tap the two eyes in the bottom-left corner. See [Core
 | --- | --- | --- |
 | The disk has less than 50 GB free, or a quarter of a disk smaller than 200 GB | **Storage** along the top, such as **Storage · 84% full** | Free up space |
 | The disk has less than 20 GB free, or a tenth of a smaller disk, or it's filling fast | An island | Free up space |
+| Updates are waiting | A yellow dot beside [Core's eyes](/shuffle/around-the-screen/core-eyes/), unless they're tucked away | Core's eyes, then **Open** |
 | Updates have waited 7 days | **Updates** along the top, such as **Updates · 12 waiting** | Check for updates |
 | Updates have waited 21 days | An island | Check for updates |
 | The weekly check finds a problem | **Health** along the top | Health check |

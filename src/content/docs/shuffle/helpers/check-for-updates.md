@@ -8,6 +8,12 @@ sidebar:
 
 **Check for updates** updates the system, your apps and Shuffle together. It shows what it will install before it starts.
 
+## Know when updates are waiting
+
+Shuffle looks for updates by itself: soon after you sign in, every 3 hours, and after the computer wakes. When some are waiting, a yellow dot shows beside [Core's eyes](/shuffle/around-the-screen/core-eyes/) in the bottom-left corner. Tap the eyes to see how many, such as **3 updates waiting**, and tap **Open** to see them. Nothing is installed until you tap **Update**.
+
+If you've tucked the eyes away, no dot shows. You still get a [message](/shuffle/helpers/when-helpers-speak-up/) when updates have waited 7 days.
+
 ## Update
 
 1. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search, type **Check for updates**, and tap it.

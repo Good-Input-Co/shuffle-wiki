@@ -1,7 +1,7 @@
 ---
 title: "Places, tabs and windows in Files"
 description: "Pin your folders as places, open tabs with Ctrl + T, and open Files in a separate window."
-keywords: "places sidebar favourites bookmarks pin folder tabs new tab window pop out expand sort order size icons bigger hidden files show"
+keywords: "places sidebar favourites bookmarks pin folder tabs new tab window pop out expand sort order size icons bigger hidden files show hide drive sidebar fold collapse recent trash"
 sidebar:
   order: 6
 ---
@@ -11,12 +11,14 @@ sidebar:
 The places on the left are your usual folders, such as **Home**, **Documents** and **Downloads**, then your drives.
 
 - **Add one:** tap or click **+** beside **Fold**, then **Add this folder**. For another folder, choose **Add a folder…**, go to it, and tap **Add**. Or right-click any folder and choose **Add to places**, or drag it into the empty space under the places.
-- **Rename, hide or remove one:** touch and hold it, or right-click it.
+- **Rename or remove one:** touch and hold it, or right-click it.
+- **Hide one:** touch and hold it, or right-click it, and choose **Hide**. This works for everything but **Home**: folders, **Recent**, **Trash**, your drives and your phone.
 - **Reorder them:** drag one up or down with the mouse, or touch and hold it and then drag. **Recent**, **Trash**, your drives and your phone move too. A drive keeps its spot for the next time you plug it in.
-- **Show or hide them:** tap **+**, then **Show or hide places**. Adding a hidden place also brings it back.
+- **Bring one back:** tap **+**, then **Show or hide places…**. It lists everything, hidden items too. Tap the eye beside one to show or hide it. You can also drag items into order there.
+- **Fold a group:** tap the line that says **Places** or **Drives** to fold that group away, and tap it again to open it. **Home** always stays. Files remembers what you folded.
 - **Make them wider or narrower:** drag their edge. Tap **Fold** to shrink them to icons only, and again to open them. Files remembers which you chose.
 
-Places are shared with Dolphin and with every app's Open and Save windows.
+Your folders are shared with Dolphin and with every app's Open and Save windows, so a folder you hide here is hidden there too. If you hide **Recent**, a drive or a phone, it's hidden only in Files. A drive you hid in Dolphin starts hidden here, and you can show it with its eye.
 
 ## Tabs
 

@@ -16,7 +16,7 @@ At the top, under the picture of the lake, are the date and the temperature. To 
 
 **Watching** lists what Core knows about, such as space, updates and problems. It shows the same things as the [Health check](/shuffle/helpers/health-check/).
 
-- **Needs you** comes first, if something can't wait. A mark shows beside the eyes until you've answered it.
+- **Needs you** comes first, if something can't wait. A yellow dot shows beside the eyes until you've answered it. Waiting updates are listed here too, such as **3 updates waiting**, and the dot stays until they're installed.
 - **Worth a look** has a button beside each thing. The button opens the Helper that deals with it. **Turn it off** is for something that still starts when you sign in, although its program is gone. [What changed](/shuffle/helpers/undo-a-change/) can undo it.
 - **Everything else is fine** lists the rest. Tap a line with an arrow to open its Helper.
 
@@ -48,5 +48,5 @@ Hold the eyes, or tap **Look through its eyes**. Your windows go out of sight, b
 ## Close them or move them away
 
 - **Close its eyes** stops Core from looking until you tap **Open its eyes**. While they're closed, the Helpers won't tell you about new problems. You can still open every Helper yourself.
-- **Tuck the eyes away** hides them behind a small arrow at the screen's edge. Reach for the arrow to bring them out. They also come out when something needs you. **Keep the eyes out** brings them back for good.
+- **Tuck the eyes away** hides them behind a small arrow at the screen's edge. Reach for the arrow to bring them out. While they're tucked away, no dot shows. What can't wait still shows on an [island](/shuffle/around-the-screen/islands/). **Keep the eyes out** brings them back for good.
 - To use the corner for something else, see [Choose what the corners do](/shuffle/settings/panels/#choose-what-the-corners-do). <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>H</kbd> still opens this page.

@@ -21,6 +21,7 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search,
 3. In the startup menu, open **Snapshots**, then pick the one the Helper named.
 4. Check that everything looks right. Nothing is kept until you confirm. If you restart normally, you're back where you started.
 5. If it's right, open **Restore points** again and tap **Keep this**. If not, tap **Restart normally**.
+6. On a computer with the Limine startup menu, type your password, then tap **Restart now** to finish. On other computers, the Helper tells you which tool keeps it.
 
 If the computer's startup menu doesn't list restore points, the Helper tells you, because there's no safe way to go back from there.
 
