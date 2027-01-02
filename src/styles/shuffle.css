@@ -183,3 +183,12 @@ header.header .site-title { position: absolute; width: 1px; height: 1px; overflo
 .sl-markdown-content tr:has(.part-name) td {
   vertical-align: middle;
 }
+
+/* A picture and the one-line caption under it. */
+.sl-markdown-content p:has(> img:only-child) > img { border-radius: 0.5rem; }
+.sl-markdown-content p:has(> img:only-child) + p:has(> em:only-child) {
+  margin-top: 0.5rem;
+  color: var(--sl-color-gray-3);
+  font-size: var(--sl-text-sm);
+}
+.sl-markdown-content p:has(> img:only-child) + p > em:only-child { font-style: normal; }

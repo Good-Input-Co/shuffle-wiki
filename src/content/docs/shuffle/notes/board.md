@@ -8,6 +8,10 @@ sidebar:
 
 The **notes board** is Notes in a separate window. It shows your notes beside a planner for the day, with all your folders along the top. It opens like any other window, so it can go beside another one as a card.
 
+![The notes board on Friday, January 15. The planner lists Call the cabin at 11 AM, Lunch with Robin at 12:30 PM and Pack the car at 4 PM, then a note for Monday. Three ideas are listed beside it, and a strip of days is along the top.](../../../../assets/shots/11-notes-board.webp)
+
+*The board opens on today, with the planner on the left and ideas beside it.*
+
 ## Open the board
 
 Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search, tap or click **Notes** in the row along its top, then tap **Open in Notes**, the arrow pointing out of a corner near the right end of that row.

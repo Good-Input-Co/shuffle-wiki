@@ -8,6 +8,10 @@ sidebar:
 
 **Islands** are the small pills beside the dock on the [Actions Panel](/shuffle/around-the-screen/actions-panel/). Each one shows something that's happening now, and goes away when it's over.
 
+![A whole Shuffle screen with the Music island open at the bottom left. It shows the track First Snow with its album picture, a bar for the place in the track, and the buttons Show Elisa, Close, previous, pause and next.](../../../../assets/shots/08-islands.webp)
+
+*The Music island, open.*
+
 ## Use an island
 
 - **Tap or click** an island to open it. An open island shows its title, details and buttons, with **Close** at the end.

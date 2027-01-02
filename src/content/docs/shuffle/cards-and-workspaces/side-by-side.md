@@ -8,6 +8,10 @@ sidebar:
 
 Shuffle can show two or more apps next to each other on one screen.
 
+![Two cards side by side, each filling half of the screen. Notes is on the left and a page about walks by a lake is on the right.](../../../../assets/shots/07-side-by-side.webp)
+
+*Notes and a document side by side.*
+
 ## Start
 
 - Drag a window by its title bar over the left or right side of another card. Marks show the places it can go. Rest there a moment, and the place fills with color and the other card moves aside. Let go.

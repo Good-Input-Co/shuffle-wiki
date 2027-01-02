@@ -8,6 +8,10 @@ sidebar:
 
 A **workspace** is a separate set of cards, such as one for work and one for home. **Table** shows your workspaces as tabs along the top, with each one's cards under it.
 
+![Table open at the top of the screen. Tabs for three workspaces, Home, Cabin trip and Reading, are beside a plus button. Under them are the four cards in Home.](../../../../assets/shots/06-table.webp)
+
+*Three workspaces along the top, with the cards of the selected one under them.*
+
 ## Open Table
 
 - Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>W</kbd>. Press it again to close it.

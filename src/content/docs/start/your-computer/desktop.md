@@ -14,6 +14,10 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> 
 2. **Main display** chooses where the Actions Panel, the Context Panel and new windows go.
 3. Choose a display to tune it: **Resolution**, **Size of everything**, **Refresh rate**, **Adaptive sync**, **HDR** and **Brightness**.
 
+![The Screens page in Settings. Two displays are side by side in the picture at the top, a larger one named Monitor and a smaller Built-in display. Under it are Resolution, Size of everything, Refresh rate and Rotation for the monitor.](../../../../assets/shots/13-screens.webp)
+
+*Two displays in Screens. Drag either one to match where it is on your desk.*
+
 After a change, Shuffle asks **Keep these display settings?** Choose **Keep**. If you can't see the screen, the old settings come back automatically after a few seconds.
 
 ## The panels on monitors

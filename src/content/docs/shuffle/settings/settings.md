@@ -14,6 +14,10 @@ Its window is called **Settings**, because it has all of the computer's settings
 
 You can also press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Shuffle Settings**, and tap it.
 
+![Shuffle Settings open on its Home page. A list of sections is on the left. On the right are tiles for Appearance, Panels, Context, Actions, Workspace, Notifications, Search and Ask, and Helpers, with This Computer starting below.](../../../../assets/shots/12-settings.webp)
+
+*The first page of Settings. Every section is in the list on the left too.*
+
 ## Find a setting
 
 Type in **Search settings** at the top. Settings lists every match. Tap one to go straight to it. With a keyboard, press <kbd>Ctrl</kbd> + <kbd>F</kbd> to go to the box, pick a match with <kbd>Down</kbd> and <kbd>Up</kbd>, and press <kbd>Enter</kbd>. <kbd>Esc</kbd> goes back out of a page.
