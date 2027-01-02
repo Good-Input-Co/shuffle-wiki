@@ -20,6 +20,14 @@ Then paste this line into Konsole (see [Paste a line into Konsole](/apps/devices
 sudo pacman -Rs shuffle-plasma
 ```
 
+### If you were on the free trial
+
+One small part stays, which counts the days. Remove it with this line too:
+
+```sh frame="terminal" title="Konsole"
+sudo pacman -Rns shuffle-trial
+```
+
 ### If Meta + I does nothing afterwards
 
 <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> opens Plasma's own **System Settings** again once Shuffle is off. If you turned Shuffle off before the update of 29 December 2026, it may do nothing. To bring it back:

@@ -19,7 +19,7 @@ The top shows Shuffle's version. **Installed** lists the version of each part.
 
 ## Save a problem report
 
-Under **Help**, tap **Save report**. Shuffle saves a file in your **Downloads** folder with your versions, your Shuffle setup and today's system log. The log may mention apps and files you used. Nothing is sent anywhere. **Show** opens the folder.
+Under **Help**, tap **Save report**. Shuffle saves a file in your **Downloads** folder with your versions, your Shuffle setup and today's system log. The log may mention apps and files you used. Nothing is sent anywhere. **Show** opens the folder. To ask for help, email the file to [support@shuffleplasma.com](mailto:support@shuffleplasma.com).
 
 ## What others made
 
