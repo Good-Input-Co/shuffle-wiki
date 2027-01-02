@@ -27,7 +27,7 @@ They start the first time you sign in to Shuffle after **Set up**. If you haven'
 1. Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> to open Search, type **System Settings**, and open it.
 2. Choose **Shuffle**. Beside **Status**, it shows the days left. The date your trial ends appears within an hour of your first sign-in.
 
-Core, the eyes on your dock, also tells you when two weeks are left, and again nearer the end.
+[Core](/shuffle/around-the-screen/core-eyes/), the two eyes in the bottom-left corner, also tells you when two weeks are left, and again nearer the end.
 
 ## Keep Shuffle
 
