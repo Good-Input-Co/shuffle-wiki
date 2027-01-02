@@ -6,7 +6,7 @@ sidebar:
   order: 3
 ---
 
-1. Open **Shuffle Settings**: press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd>, or press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Shuffle Settings** and tap it.
+1. Open **Shuffle Settings**: press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd>, or press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Settings** and tap it.
 2. Choose **About** on the left, then tap **Turn off** beside **Shuffle is on for you**.
 3. Sign out when it asks. Plain Plasma is back when you sign in.
 

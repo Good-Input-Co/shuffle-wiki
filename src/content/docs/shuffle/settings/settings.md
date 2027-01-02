@@ -12,7 +12,7 @@ Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd>.
 
 Its window is called **Settings**, because it has all of the computer's settings in one place. This wiki also calls it **Shuffle Settings**. Both mean the same window.
 
-You can also press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Shuffle Settings**, and tap it.
+You can also press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd>, type **Settings**, and tap it.
 
 ![Shuffle Settings open on its Home page. A list of sections is on the left. On the right are tiles for Appearance, Panels, Context, Actions, Workspace, Notifications, Search and Ask, and Helpers, with This Computer starting below.](../../../../assets/shots/12-settings.webp)
 
