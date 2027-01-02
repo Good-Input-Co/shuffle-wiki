@@ -59,4 +59,7 @@ On the same page:
 - **Ticker** chooses whether the line beside the bell **Scrolls** or stays **Fixed**.
 - **Urgent banner** turns the banners on or off, and **Banner time** sets how long one stays: **Until dismissed**, or from one second to two minutes.
 - **Quiet while sharing** hides notifications while an app shares your screen. See [Do not disturb](/shuffle/around-the-screen/do-not-disturb/).
+- **Quiet while mirroring** keeps notifications in the bell while two displays show the same picture, as with a projector.
+- **Show urgent banners during Do not disturb** chooses whether urgent banners still show then.
+- **Show badges on dock apps** turns the unread counts on the dock's icons on or off.
 - **Show volume and brightness changes on screen** turns the small pop-up for those changes on or off.
