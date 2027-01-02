@@ -8,6 +8,10 @@ sidebar:
 
 On a touchscreen, the **Shuffle Keyboard** opens when you tap a text field, and closes when you leave it.
 
+![The Shuffle Keyboard along the bottom half of the screen, with a text file above it. Each letter key has a smaller number or symbol above the letter.](../../../../assets/shots/10-keyboard.webp)
+
+*The small characters above the letters are the ones you get by flicking a key down.*
+
 ## Open or close it
 
 - Tap a text field. The keyboard slides up from the bottom of the screen.

@@ -8,6 +8,10 @@ sidebar:
 
 Search is how you open apps, files and settings in Shuffle. What you type stays on this computer.
 
+![Search open over Notes. Along the top are Apps, Files, Notes and Ask, then a box that says Just type. Under it are five recent apps and four recent files.](../../../../assets/shots/09-search.webp)
+
+*Search, before you type. The row along the top has Apps, Files, Notes and Ask.*
+
 ## Open Search
 
 - Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> on its own. Press it again to close Search.

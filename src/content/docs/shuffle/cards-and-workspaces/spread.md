@@ -8,6 +8,10 @@ sidebar:
 
 **Spread** shows all your cards in a row, minimized ones too, so you can see what's open and pick one.
 
+![Spread, with cards in a row over the wallpaper. A document is in the middle with a white outline, a Stack of two cards is on its left and a text file is on its right.](../../../../assets/shots/05-spread.webp)
+
+*Spread shows every card in a row. The two cards behind each other on the left are a Stack.*
+
 ## Open and close Spread
 
 - Press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>S</kbd>. Press it again to go back to where you were.

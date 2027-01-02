@@ -8,6 +8,10 @@ sidebar:
 
 **Control Center** has the everyday switches and sliders.
 
+![A whole Shuffle screen with Control Center open at the top right. It has buttons for restart, shut down and more, sliders for volume at 55 percent and brightness at 70 percent, and tiles for Networks, KDE Connect, Cards and Keep awake.](../../../../assets/shots/04-control-center.webp)
+
+*Control Center opens under the network icon. Restart, Shut down and More are along its top.*
+
 ## Open it
 
 Tap or click the network icon near the top right of the screen.

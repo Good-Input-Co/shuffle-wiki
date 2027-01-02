@@ -8,6 +8,10 @@ sidebar:
 
 The bar along the bottom of the screen is the **Actions Panel**. The row of apps and folders in it is the **dock**. From left to right, it has the [islands](/shuffle/around-the-screen/islands/), the dot that opens Search, a button for Spread, and your apps and folders. You can [add buttons](/shuffle/settings/panel-contents/#the-bottom-panel) for Table, the on-screen keyboard and your voice, and change their order. A small arrow in the bottom-right corner holds **Show desktop**, **Layouts** and the quick note. In the bottom-left corner are [Core's eyes](/shuffle/around-the-screen/core-eyes/), which show what Shuffle's Helpers see and what changed lately.
 
+![A whole Shuffle screen with a picture open. Along the bottom are Core’s eyes, an island for a download at 62 percent, an island for a song with a pause button, Search’s dot, the Spread button, a row of app icons and a folder.](../../../../assets/shots/02-actions-panel.webp)
+
+*The Actions Panel along the bottom. From left to right: Core’s eyes, two islands, the dot that opens Search, the button for Spread, then apps and a folder.*
+
 ## Use an app's icon
 
 - **Tap or click** an app to bring it forward, or start it. Tap the app in front to minimize it.
