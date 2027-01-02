@@ -54,3 +54,7 @@ Try the [Fix a problem](/shuffle/helpers/fix-a-problem/) Helper. Press <kbd><a h
 If you don't know what's wrong, open [Health check](/shuffle/helpers/health-check/) the same way. It checks the whole computer and shows what needs attention.
 
 To keep a record of the problem, press <kbd><a href="/start/first-steps/meta-key/">Meta</a></kbd> + <kbd>I</kbd> to open **Settings**, choose **About**, then tap **Save report** beside **Save a problem report**. It saves your versions and today's system log in one file in your **Downloads** folder. Nothing is sent anywhere.
+
+## Ask a person
+
+Email [support@shuffleplasma.com](mailto:support@shuffleplasma.com) and say what you did and what you saw. Add the problem report from your **Downloads** folder if you have one. It names your versions, and may name apps and files you used.
